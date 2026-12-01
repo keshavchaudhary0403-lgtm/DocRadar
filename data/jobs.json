@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -2664,6 +2664,27 @@
       "addedOn": "2026-11-30"
     },
     {
+      "id": "zp-dharashiv-adhoc-mo-phc-walkin-2026-12-01",
+      "title": "Contractual (ad hoc) Medical Officer, PHCs – walk-in (1st of every month)",
+      "org": "District Health Officer, Zilla Parishad Dharashiv",
+      "category": "mo",
+      "location": "Dharashiv, Maharashtra",
+      "state": "Maharashtra",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-01",
+      "eventDate": "2026-12-01",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice dated 30.11.2026 (Marathi scan): merit-based counselling for vacant MO posts at PHCs; MBBS gets preference over BAMS. Applications and document check 10 AM–1 PM at the DHO office, ZP Dharashiv. The notice says this walk-in is held on the 1st of every month during 2026-27 (next working day if a holiday), so the next one is 1 Jan 2027. Separate from the NHM walk-in on the 15th.",
+      "officialUrl": "https://zpdharashiv.maharashtra.gov.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/11/17960449711399.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/zilla-parishad-dharashiv-contractual-ad-hoc-medical-recruitment-2026-3086102",
+      "addedOn": "2026-12-01",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate"
+      }
+    },
+    {
       "id": "crpf-gdmo-contract-walkin-2026-12-02",
       "title": "General Duty Medical Officer (contractual) – 15 posts, walk-in",
       "org": "Central Reserve Police Force (CRPF)",
@@ -3232,6 +3253,26 @@
       "addedOn": "2026-11-30"
     },
     {
+      "id": "aiims-jodhpur-rs1-medical-vrdl-walkin-2026-12-04",
+      "title": "Research Scientist-I (Medical), DHR-ICMR VRDL project – 1 post, walk-in",
+      "org": "AIIMS Jodhpur (Dept. of Microbiology)",
+      "category": "other",
+      "location": "Jodhpur, Rajasthan",
+      "state": "Rajasthan",
+      "posts": 1,
+      "salary": "₹67,000 + HRA",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-04",
+      "eventDate": "2026-12-04",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Walk-in 04.12.2026, reporting 9–10 AM, Dept. of Microbiology, Administration Building (online interview can be requested by email until 03.12.2026, 5 PM). MBBS per the aggregator summary. Unverified: the official PDF on aiimsjodhpur.edu.in could not be opened from the cloud.",
+      "officialUrl": "https://aiimsjodhpur.edu.in/",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-laboratory-technician-research-scientist-and-more-posts-3085012",
+      "addedOn": "2026-12-01",
+      "verified": false,
+      "requirements": {}
+    },
+    {
       "id": "umc-navi-mumbai-rmo-dec-2026",
       "title": "Resident Medical Officer (fresher) – 1 post",
       "org": "UMC Hospitals, Nerul",
@@ -3323,6 +3364,57 @@
       "verified": true,
       "requirements": {
         "maxAge": 40
+      }
+    },
+    {
+      "id": "gmc-mahabubnagar-jr-walkin-2026-12-07",
+      "title": "Junior Resident (contract) – 10 posts, walk-in",
+      "org": "Government Medical College, Mahabubnagar (DME Telangana)",
+      "category": "jr",
+      "location": "Mahabubnagar, Telangana",
+      "state": "Telangana",
+      "posts": 10,
+      "salary": "₹46,000/month consolidated",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-07",
+      "eventDate": "2026-12-07",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notification No. 03/GMC-MBNR/2026 dated 28.11.2026: walk-in 07.12.2026, 9 AM–3 PM, Office of the Director, GMC Mahabubnagar (Edira campus). MBBS with Telangana State Medical Council registration (outside-state candidates must register within 1 week of selection); selection on MBBS marks, local candidates preferred; age below 45. Contract up to 31.03.2027; bond on ₹100 stamp paper. Application form on gmcmbnr-ts.org; bring originals and 2 sets of copies.",
+      "officialUrl": "https://www.gmcmbnr-ts.org",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3e00da03b685a0dd18fb6a08af0923de0/uploads/2026/11/17958574665543.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/gmc-mahabubnagar-recruitment-2026-3085735",
+      "addedOn": "2026-12-01",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Telangana State Medical Council"
+        ],
+        "maxAge": 44,
+        "ageOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "cnci-kolkata-jr-paediatric-walkin-2026-12-07",
+      "title": "Junior Resident (Paediatric Department, 44 days) – 1 post, walk-in",
+      "org": "Chittaranjan National Cancer Institute (CNCI), Kolkata",
+      "category": "jr",
+      "location": "Kolkata, West Bengal",
+      "state": "West Bengal",
+      "posts": 1,
+      "salary": "Pay Level 10 (₹56,100) + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-07",
+      "eventDate": "2026-12-07",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. H/10/2026 dated 27.11.2026 (Hazra campus): 44-day engagement, renewable on performance. Recognised medical qualification under the IMC Act; 1 year of experience in the discipline desirable. Walk-in 07.12.2026 from 11 AM, 1st-floor Conference Room, CNCI Hazra Campus, 37 S.P. Mukherjee Road; bring the filled form, fee proof (₹200 UR/EWS/OBC; nil for SC/ST/female/PwBD) and originals with copies. Age limit 37 with relaxation.",
+      "officialUrl": "https://cnci.ac.in/doctors-faculties-positions-1",
+      "noticePdf": "https://cnci.ac.in/backend/uploads/2026/11/30/ADvt%20Jr%20Resident%20Paediatric%20Oncology.pdf",
+      "sourceUrl": "https://cnci.ac.in/doctors-faculties-positions-1",
+      "addedOn": "2026-12-01",
+      "verified": true,
+      "requirements": {
+        "maxAge": 37,
+        "ageRelax": true
       }
     },
     {
@@ -3469,6 +3561,26 @@
       }
     },
     {
+      "id": "iit-kgp-prs2-medical-pragaticar-2026-12-09",
+      "title": "Project Research Scientist-II (Medical), ICMR PRAGATICAR project – 1 post (Advt 105)",
+      "org": "IIT Kharagpur (Dept. of Mechanical Engineering)",
+      "category": "other",
+      "location": "Kharagpur, West Bengal",
+      "state": "West Bengal",
+      "posts": 1,
+      "salary": "Up to ₹80,000/month consolidated",
+      "mode": "Apply online",
+      "lastDate": "2026-12-09",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Companion post to the PRS-I (Medical) on the same project. MBBS/BVSc/BDS with 3 years' experience, or MD/MDS/MPH/PhD. Unverified: details from an aggregator; the official advertisement on iitkgp.ac.in could not be opened from the cloud.",
+      "officialUrl": "https://www.iitkgp.ac.in",
+      "sourceUrl": "https://govtjobsalert.in/iit-kharagpur-project-research-scientist-recruitment-2026/",
+      "addedOn": "2026-12-01",
+      "verified": false,
+      "requirements": {}
+    },
+    {
       "id": "icmr-nirwh-mrhru-vani-prs2-medical-2026-12-10",
       "title": "Project Research Scientist-II (Medical / Non-Medical), Model Rural Health Research Unit – 1 post",
       "org": "ICMR-National Institute for Research on Women's Health (NIRWH) – MRHRU Vani",
@@ -3556,6 +3668,36 @@
         "registration": "any"
       },
       "addedOn": "2026-11-30"
+    },
+    {
+      "id": "vmmc-sjh-jr-nonpg-mbbs-408-2026-12-11",
+      "title": "Junior Resident (Non-PG) MBBS – 408 posts, regular 1-year tenure (Jan 2027 batch)",
+      "org": "Vardhman Mahavir Medical College & Safdarjung Hospital (VMMC & SJH)",
+      "category": "jr",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 408,
+      "salary": "Pay Level 10 (₹56,100) + NPA and allowances",
+      "mode": "Apply online",
+      "lastDate": "2026-12-11",
+      "eventDate": "2027-01-01",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice dated 30.11.2026: selection on NEET-PG 2026 All India Rank, no test or interview. Internship completed between 01.01.2024 and 11.12.2026; not open to those who have already done 1 year of JR (Non-PG). Delhi Medical Council registration (or DMC acknowledgement) needed by 11.12.2026; no upper age limit stated. Apply only through the link on the hospital website; portal closes 11.12.2026 at 4 PM; joining 01.01.2027. 20 further posts are for BDS.",
+      "officialUrl": "https://vmmc-sjh.mohfw.gov.in/",
+      "noticePdf": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2030.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Junior%20Resident%20(Non-PG)%20MBBS%20&%20BDS%20on%20Regular%20basis.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-recruitment-2026-junior-resident-mbbs-3086052",
+      "addedOn": "2026-12-01",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "2026-12-11",
+        "registration": "any",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "neetPg": [
+          2026
+        ]
+      }
     },
     {
       "id": "afmc-pune-prs1-medical-icmr-2026-12-12",
@@ -3651,6 +3793,30 @@
       "verified": true,
       "requirements": {},
       "addedOn": "2026-11-30"
+    },
+    {
+      "id": "aiims-delhi-prs1-medical-apeal2-2026-12-12",
+      "title": "Project Research Scientist-I (Medical), ICMR APEAL-2 project – 1 post",
+      "org": "AIIMS New Delhi (Dept. of Pulmonary, Critical Care and Sleep Medicine)",
+      "category": "other",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 1,
+      "salary": "₹67,000 + 30% HRA",
+      "mode": "Apply by email",
+      "lastDate": "2026-12-12",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "ICMR-funded 3-year project on adolescent lung function and air pollution. MBBS/BVSc/BDS with field-work experience. Email resume (with date of birth) to pulmonaryproject2021@gmail.com with the post name in the subject by 12 Dec 2026, 5 PM; shortlisted candidates interviewed. Age limit 35 (SC/ST +5, OBC +3).",
+      "officialUrl": "https://www.aiims.edu",
+      "noticePdf": "https://www.aiims.edu/images/pdf/recruitment/advertisement/pulmed-30-11-26.pdf",
+      "sourceUrl": "https://24x7jobalerts.com/jobs/aiims-project-research-scientist-recruitment-2026-1-post-55033210-df6d-42af-8d66-2c0a97df3449",
+      "addedOn": "2026-12-01",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
+      }
     },
     {
       "id": "mbmc-mira-bhayandar-mo-walkin-2026-12-14",
@@ -3752,6 +3918,29 @@
         "registration": "any",
         "maxAge": 32,
         "ageOn": "2026-11-01"
+      }
+    },
+    {
+      "id": "aiims-delhi-prs2-medical-rpc-retinoblastoma-2026-12-23",
+      "title": "Project Research Scientist-II (Medical), ICMR retinoblastoma project – 1 post",
+      "org": "AIIMS New Delhi (Dr. R.P. Centre for Ophthalmic Sciences)",
+      "category": "other",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 1,
+      "salary": "₹1,02,400/month incl. HRA",
+      "mode": "Apply by email",
+      "lastDate": "2026-12-23",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice dated 25.11.2026. MBBS with 3 years' post-qualification experience, or MBBS + MD/MS/MPH or PhD; PG in Ophthalmology or Community Medicine desirable. Age limit 40. Email CV and documents to bhavna2424@aiims.edu by 23 Dec 2026, 4 PM; shortlisted candidates interviewed.",
+      "officialUrl": "https://www.aiims.edu",
+      "noticePdf": "https://www.aiims.edu/images/pdf/recruitment/advertisement/RPC-26-11-26.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-delhi-project-research-scientist-ii-recruitment-2026-apply-online-3084889",
+      "addedOn": "2026-12-01",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40
       }
     },
     {
@@ -4358,5 +4547,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-11-30T02:00:55.811Z"
+  "updatedAt": "2026-12-01T01:41:00.671Z"
 }

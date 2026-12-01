@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "total": 788,
- "ok": 538,
+ "ok": 537,
  "failed": [
   {
    "i": 1,
@@ -380,14 +380,6 @@
    "status": "503"
   },
   {
-   "i": 125,
-   "name": "NIT Goa",
-   "url": "https://www.nitgoa.ac.in/recruitment.html",
-   "state": "Goa",
-   "group": "Central Govt",
-   "status": "timeout"
-  },
-  {
    "i": 126,
    "name": "Ahmedabad Cantonment Board",
    "url": "https://ahmedabad.cantt.gov.in/doc_category/careers/",
@@ -412,12 +404,12 @@
    "status": "503"
   },
   {
-   "i": 136,
-   "name": "Central University of Himachal Pradesh",
-   "url": "https://www.cuhimachal.ac.in/",
-   "state": "Himachal Pradesh",
+   "i": 135,
+   "name": "NIT Kurukshetra",
+   "url": "https://nitkkr.ac.in/jobs-nit-kkr/",
+   "state": "Haryana",
    "group": "Central Govt",
-   "status": "timeout"
+   "status": "503"
   },
   {
    "i": 138,
@@ -425,7 +417,7 @@
    "url": "https://nith.ac.in/advertisement-recruitments",
    "state": "Himachal Pradesh",
    "group": "Central Govt",
-   "status": "500"
+   "status": "EAI_AGAIN"
   },
   {
    "i": 142,
@@ -620,6 +612,14 @@
    "status": "503"
   },
   {
+   "i": 205,
+   "name": "NIT Nagaland",
+   "url": "https://www.nitnagaland.ac.in/index.php/recruitment",
+   "state": "Nagaland",
+   "group": "Central Govt",
+   "status": "timeout"
+  },
+  {
    "i": 214,
    "name": "NIT Puducherry",
    "url": "https://www.nitpy.ac.in/recruitment",
@@ -708,6 +708,14 @@
    "status": "503"
   },
   {
+   "i": 242,
+   "name": "EFL University",
+   "url": "https://www.efluniversity.ac.in/",
+   "state": "Telangana",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
    "i": 247,
    "name": "Secunderabad Cantonment Board",
    "url": "https://secunderabad.cantt.gov.in/doc_category/careers/",
@@ -734,10 +742,10 @@
   {
    "i": 252,
    "name": "BBAU Lucknow",
-   "url": "https://www.bbau.ac.in/CareerNonTeaching25.aspx",
+   "url": "https://bbau.ac.in/career/non-teaching/?menu=Career",
    "state": "Uttar Pradesh",
    "group": "Central Govt",
-   "status": "404"
+   "status": "500"
   },
   {
    "i": 253,
@@ -996,14 +1004,6 @@
    "status": "503"
   },
   {
-   "i": 335,
-   "name": "Andhra Pradesh HMFW",
-   "url": "https://hmfw.ap.gov.in",
-   "state": "Andhra Pradesh",
-   "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  {
    "i": 336,
    "name": "Andhra Pradesh PSC",
    "url": "https://psc.ap.gov.in",
@@ -1161,7 +1161,7 @@
    "url": "https://dhsr.hp.gov.in/",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 363,
@@ -1185,7 +1185,7 @@
    "url": "https://jkpsc.nic.in",
    "state": "Jammu and Kashmir",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "timeout"
   },
   {
    "i": 368,
@@ -1193,7 +1193,7 @@
    "url": "https://jrhms.jharkhand.gov.in",
    "state": "Jharkhand",
    "group": "State Govt",
-   "status": "timeout"
+   "status": "503"
   },
   {
    "i": 370,
@@ -1201,7 +1201,7 @@
    "url": "https://dme.karnataka.gov.in",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 371,
@@ -1209,7 +1209,7 @@
    "url": "https://nhm.karnataka.gov.in",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 372,
@@ -1217,7 +1217,7 @@
    "url": "https://kpsc.karnataka.gov.in/",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 380,
@@ -1404,14 +1404,6 @@
    "status": "503"
   },
   {
-   "i": 416,
-   "name": "UPPSC",
-   "url": "https://uppsc.up.nic.in",
-   "state": "Uttar Pradesh",
-   "group": "State Govt",
-   "status": "503"
-  },
-  {
    "i": 418,
    "name": "DGMH Uttar Pradesh",
    "url": "https://dgmhup.gov.in/",
@@ -1460,6 +1452,14 @@
    "status": "503"
   },
   {
+   "i": 429,
+   "name": "ACSR Govt Medical College Nellore / GGH Nellore (district portal notices)",
+   "url": "https://spsnellore.ap.gov.in/past-notices/recruitment/",
+   "state": "Andhra Pradesh",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
    "i": 432,
    "name": "DME Andhra Pradesh (SR/JR notifications)",
    "url": "https://dme.ap.nic.in/",
@@ -1481,7 +1481,7 @@
    "url": "https://gmcrajamahendravaram.ap.gov.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 442,
@@ -1489,15 +1489,15 @@
    "url": "https://gmcvizianagaram.ap.gov.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
-   "i": 444,
-   "name": "Govt Medical College Kadapa / GGH Kadapa (district portal notices)",
-   "url": "https://kadapa.ap.gov.in/past-notices/recruitment/",
+   "i": 443,
+   "name": "Govt Medical College Anantapur / GGH Anantapur (district portal notices)",
+   "url": "https://ananthapuramu.ap.gov.in/past-notices/recruitment/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 452,
@@ -1505,7 +1505,7 @@
    "url": "https://svimstpt.ap.nic.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 455,
@@ -1644,6 +1644,14 @@
    "status": "503"
   },
   {
+   "i": 502,
+   "name": "PDU Government Medical College, Rajkot",
+   "url": "https://pdumcrajkot.org/latest-updates/",
+   "state": "Gujarat",
+   "group": "Medical colleges",
+   "status": "403"
+  },
+  {
    "i": 510,
    "name": "Haryana DMER recruitment (all state GMCs)",
    "url": "https://dmer.haryana.gov.in/site/Dmer/recruitment",
@@ -1666,6 +1674,14 @@
    "state": "Himachal Pradesh",
    "group": "Medical colleges",
    "status": "403"
+  },
+  {
+   "i": 519,
+   "name": "Indira Gandhi Medical College, Shimla",
+   "url": "https://www.igmcshimla.edu.in/",
+   "state": "Himachal Pradesh",
+   "group": "Medical colleges",
+   "status": "522"
   },
   {
    "i": 527,
@@ -1708,6 +1724,14 @@
    "status": "503"
   },
   {
+   "i": 565,
+   "name": "Government Medical College, Datia",
+   "url": "https://datiamedicalcollege.edu.in/category/notice/",
+   "state": "Madhya Pradesh",
+   "group": "Medical colleges",
+   "status": "404"
+  },
+  {
    "i": 578,
    "name": "Armed Forces Medical College, Pune",
    "url": "https://afmc.nic.in/",
@@ -1740,14 +1764,6 @@
    "status": "503"
   },
   {
-   "i": 588,
-   "name": "Government Medical College & Hospital, Akola",
-   "url": "https://www.gmcakola.in/",
-   "state": "Maharashtra",
-   "group": "Medical colleges",
-   "status": "522"
-  },
-  {
    "i": 595,
    "name": "Government Medical College, Chandrapur",
    "url": "https://gmcchandrapur.org/advertisement.php",
@@ -1756,28 +1772,12 @@
    "status": "503"
   },
   {
-   "i": 596,
-   "name": "Government Medical College, Chhatrapati Sambhajinagar (Aurangabad)",
-   "url": "https://www.gmcaurangabad.com/",
-   "state": "Maharashtra",
-   "group": "Medical colleges",
-   "status": "522"
-  },
-  {
    "i": 597,
    "name": "Government Medical College, Gadchiroli",
    "url": "https://gmcgadchiroli.com/pages/news/advertisement.php",
    "state": "Maharashtra",
    "group": "Medical colleges",
    "status": "503"
-  },
-  {
-   "i": 600,
-   "name": "Government Medical College, Jalgaon",
-   "url": "https://gmcjalgaon.org/",
-   "state": "Maharashtra",
-   "group": "Medical colleges",
-   "status": "522"
   },
   {
    "i": 614,
@@ -1793,7 +1793,7 @@
    "url": "https://sbhgmcdhule.org/",
    "state": "Maharashtra",
    "group": "Medical colleges",
-   "status": "522"
+   "status": "503"
   },
   {
    "i": 619,
@@ -1890,6 +1890,14 @@
    "state": "Odisha",
    "group": "Medical colleges",
    "status": "503"
+  },
+  {
+   "i": 650,
+   "name": "Mahatma Gandhi Medical College & Hospital, Jaipur (MGUMST)",
+   "url": "https://www.mgumst.org/careers",
+   "state": "Rajasthan",
+   "group": "Medical colleges",
+   "status": "523"
   },
   {
    "i": 668,

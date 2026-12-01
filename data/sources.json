@@ -4515,7 +4515,7 @@
     },
     {
       "name": "Government Medical College, Datia",
-      "url": "https://datiamedicalcollege.edu.in/category/notice/",
+      "url": "https://datiamedicalcollege.edu.in/notices?section=notice",
       "group": "Medical colleges",
       "state": "Madhya Pradesh",
       "priority": 2,
@@ -6195,7 +6195,7 @@
     },
     {
       "name": "Max Healthcare Careers",
-      "url": "https://www.maxhealthcare.in/careers",
+      "url": "https://maxhealthcarecareers.peoplestrong.com/",
       "group": "Private",
       "state": "All India",
       "priority": 2,
@@ -6304,6 +6304,94 @@
       "state": "Kerala",
       "priority": 2,
       "why": "JR / MO walk-in notices"
+    },
+    {
+      "name": "Rajasthan University of Health Sciences (RUHS)",
+      "url": "https://ruhsraj.org/",
+      "group": "State Govt",
+      "state": "Rajasthan",
+      "priority": 2,
+      "why": "Medical Officer direct recruitment exam (MODRE) notices for Rajasthan Medical & Health Dept"
+    },
+    {
+      "name": "RUHS Medical Officer recruitment portal",
+      "url": "https://ruhsmomedical.com/",
+      "group": "State Govt",
+      "state": "Rajasthan",
+      "priority": 2,
+      "why": "Online applications and updates for Rajasthan MO recruitment"
+    },
+    {
+      "name": "OJAS Gujarat (govt recruitment portal)",
+      "url": "https://ojas.gujarat.gov.in/",
+      "group": "State Govt",
+      "state": "Gujarat",
+      "priority": 2,
+      "why": "Municipal and state Medical Officer Class-2 applications"
+    },
+    {
+      "name": "Surat Municipal Corporation – recruitment",
+      "url": "https://www.suratmunicipal.gov.in/information/recruitment",
+      "group": "State Govt",
+      "state": "Gujarat",
+      "priority": 2,
+      "why": "Municipal Medical Officer recruitments"
+    },
+    {
+      "name": "Thane Municipal Corporation",
+      "url": "https://thanecity.gov.in/",
+      "group": "State Govt",
+      "state": "Maharashtra",
+      "priority": 2,
+      "why": "Medical Officer / RMO walk-ins"
+    },
+    {
+      "name": "Navi Mumbai Municipal Corporation",
+      "url": "https://www.nmmc.gov.in/",
+      "group": "State Govt",
+      "state": "Maharashtra",
+      "priority": 2,
+      "why": "Medical Officer walk-ins"
+    },
+    {
+      "name": "Mira Bhayandar Municipal Corporation",
+      "url": "https://mbmc.gov.in/",
+      "group": "State Govt",
+      "state": "Maharashtra",
+      "priority": 2,
+      "why": "Medical Officer (MBBS) walk-ins"
+    },
+    {
+      "name": "Pimpri Chinchwad MC – jobs (YCMH)",
+      "url": "https://www.pcmcindia.gov.in/jobspcmc",
+      "group": "State Govt",
+      "state": "Maharashtra",
+      "priority": 2,
+      "why": "YCMH JR and MO walk-ins"
+    },
+    {
+      "name": "Nagpur Municipal Corporation",
+      "url": "https://www.nmcnagpur.gov.in/",
+      "group": "State Govt",
+      "state": "Maharashtra",
+      "priority": 2,
+      "why": "Medical Officer recruitments"
+    },
+    {
+      "name": "DNH administration – job notices",
+      "url": "https://dnh.gov.in/notice_category/job",
+      "group": "State Govt",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "priority": 2,
+      "why": "Health dept MO and contract doctor notices"
+    },
+    {
+      "name": "Goa Government – recruitment",
+      "url": "https://goa.gov.in/recruitment",
+      "group": "State Govt",
+      "state": "Goa",
+      "priority": 2,
+      "why": "DHS Goa walk-ins for Medical Officers"
     }
   ]
 }
