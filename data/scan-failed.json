@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01",
- "total": 788,
- "ok": 537,
+ "date": "2026-12-02",
+ "total": 799,
+ "ok": 549,
  "failed": [
   {
    "i": 1,
@@ -300,6 +300,14 @@
    "status": "503"
   },
   {
+   "i": 92,
+   "name": "Assam University Silchar",
+   "url": "https://www.aus.ac.in/recruitment-nonteaching/",
+   "state": "Assam",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
    "i": 96,
    "name": "Northeast Frontier Railway",
    "url": "https://nfr.indianrailways.gov.in/offerings/vacancies",
@@ -404,20 +412,12 @@
    "status": "503"
   },
   {
-   "i": 135,
-   "name": "NIT Kurukshetra",
-   "url": "https://nitkkr.ac.in/jobs-nit-kkr/",
-   "state": "Haryana",
-   "group": "Central Govt",
-   "status": "503"
-  },
-  {
    "i": 138,
    "name": "NIT Hamirpur",
    "url": "https://nith.ac.in/advertisement-recruitments",
    "state": "Himachal Pradesh",
    "group": "Central Govt",
-   "status": "EAI_AGAIN"
+   "status": "500"
   },
   {
    "i": 142,
@@ -554,6 +554,14 @@
    "state": "Maharashtra",
    "group": "Central Govt",
    "status": "503"
+  },
+  {
+   "i": 186,
+   "name": "ICMR-NITVAR (NARI) Pune",
+   "url": "https://www.nari-icmr.res.in/Nari/Career",
+   "state": "Maharashtra",
+   "group": "Central Govt",
+   "status": "522"
   },
   {
    "i": 188,
@@ -738,14 +746,6 @@
    "state": "Uttar Pradesh",
    "group": "Central Govt",
    "status": "503"
-  },
-  {
-   "i": 252,
-   "name": "BBAU Lucknow",
-   "url": "https://bbau.ac.in/career/non-teaching/?menu=Career",
-   "state": "Uttar Pradesh",
-   "group": "Central Govt",
-   "status": "500"
   },
   {
    "i": 253,
@@ -1185,7 +1185,7 @@
    "url": "https://jkpsc.nic.in",
    "state": "Jammu and Kashmir",
    "group": "State Govt",
-   "status": "timeout"
+   "status": "503"
   },
   {
    "i": 368,
@@ -1225,7 +1225,7 @@
    "url": "https://health.mp.gov.in/",
    "state": "Madhya Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 381,
@@ -1233,7 +1233,7 @@
    "url": "https://www.nhmmp.gov.in",
    "state": "Madhya Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 382,
@@ -1241,7 +1241,7 @@
    "url": "https://mppsc.mp.gov.in",
    "state": "Madhya Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 390,
@@ -1249,7 +1249,7 @@
    "url": "https://health.mizoram.gov.in",
    "state": "Mizoram",
    "group": "State Govt",
-   "status": "403"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 393,
@@ -1257,7 +1257,7 @@
    "url": "https://health.odisha.gov.in/or/tenders-advertisement",
    "state": "Odisha",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 394,
@@ -1265,7 +1265,7 @@
    "url": "https://nhmodisha.gov.in",
    "state": "Odisha",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 396,
@@ -1273,7 +1273,7 @@
    "url": "https://health.py.gov.in",
    "state": "Puducherry",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 398,
@@ -1492,14 +1492,6 @@
    "status": "503"
   },
   {
-   "i": 443,
-   "name": "Govt Medical College Anantapur / GGH Anantapur (district portal notices)",
-   "url": "https://ananthapuramu.ap.gov.in/past-notices/recruitment/",
-   "state": "Andhra Pradesh",
-   "group": "Medical colleges",
-   "status": "503"
-  },
-  {
    "i": 452,
    "name": "SVIMS Tirupati",
    "url": "https://svimstpt.ap.nic.in/",
@@ -1628,6 +1620,14 @@
    "status": "503"
   },
   {
+   "i": 494,
+   "name": "GMERS Medical College, Porbandar",
+   "url": "http://gmersporbandar.com/",
+   "state": "Gujarat",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
    "i": 496,
    "name": "GMERS Medical College, Vadnagar",
    "url": "http://gmersmchvadnagar.com/",
@@ -1676,14 +1676,6 @@
    "status": "403"
   },
   {
-   "i": 519,
-   "name": "Indira Gandhi Medical College, Shimla",
-   "url": "https://www.igmcshimla.edu.in/",
-   "state": "Himachal Pradesh",
-   "group": "Medical colleges",
-   "status": "522"
-  },
-  {
    "i": 527,
    "name": "SKIMS Medical College & Hospital, Bemina",
    "url": "https://www.skimsmc.edu.in/index.php?option=com_content&view=category&id=99&Itemid=648",
@@ -1722,14 +1714,6 @@
    "state": "Madhya Pradesh",
    "group": "Medical colleges",
    "status": "503"
-  },
-  {
-   "i": 565,
-   "name": "Government Medical College, Datia",
-   "url": "https://datiamedicalcollege.edu.in/category/notice/",
-   "state": "Madhya Pradesh",
-   "group": "Medical colleges",
-   "status": "404"
   },
   {
    "i": 578,
@@ -1772,6 +1756,14 @@
    "status": "503"
   },
   {
+   "i": 596,
+   "name": "Government Medical College, Chhatrapati Sambhajinagar (Aurangabad)",
+   "url": "https://www.gmcaurangabad.com/",
+   "state": "Maharashtra",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
    "i": 597,
    "name": "Government Medical College, Gadchiroli",
    "url": "https://gmcgadchiroli.com/pages/news/advertisement.php",
@@ -1786,14 +1778,6 @@
    "state": "Maharashtra",
    "group": "Medical colleges",
    "status": "403"
-  },
-  {
-   "i": 617,
-   "name": "Shri Bhausaheb Hire Government Medical College, Dhule",
-   "url": "https://sbhgmcdhule.org/",
-   "state": "Maharashtra",
-   "group": "Medical colleges",
-   "status": "503"
   },
   {
    "i": 619,
@@ -1892,14 +1876,6 @@
    "status": "503"
   },
   {
-   "i": 650,
-   "name": "Mahatma Gandhi Medical College & Hospital, Jaipur (MGUMST)",
-   "url": "https://www.mgumst.org/careers",
-   "state": "Rajasthan",
-   "group": "Medical colleges",
-   "status": "523"
-  },
-  {
    "i": 668,
    "name": "Saveetha Medical College and Hospital, Chennai",
    "url": "https://smc.saveetha.com/",
@@ -1988,14 +1964,6 @@
    "status": "403"
   },
   {
-   "i": 775,
-   "name": "Max Healthcare Careers",
-   "url": "https://www.maxhealthcare.in/careers",
-   "state": "All India",
-   "group": "Private",
-   "status": "403"
-  },
-  {
    "i": 780,
    "name": "Jamnagar Municipal Corporation – recruitment",
    "url": "https://www.mcjamnagar.com/information/recruitment.aspx",
@@ -2009,6 +1977,30 @@
    "url": "https://sjmch.odisha.gov.in/whats-new/",
    "state": "Odisha",
    "group": "Medical colleges",
+   "status": "503"
+  },
+  {
+   "i": 791,
+   "name": "OJAS Gujarat (govt recruitment portal)",
+   "url": "https://ojas.gujarat.gov.in/",
+   "state": "Gujarat",
+   "group": "State Govt",
+   "status": "503"
+  },
+  {
+   "i": 793,
+   "name": "Thane Municipal Corporation",
+   "url": "https://thanecity.gov.in/",
+   "state": "Maharashtra",
+   "group": "State Govt",
+   "status": "503"
+  },
+  {
+   "i": 796,
+   "name": "Pimpri Chinchwad MC – jobs (YCMH)",
+   "url": "https://www.pcmcindia.gov.in/jobspcmc",
+   "state": "Maharashtra",
+   "group": "State Govt",
    "status": "503"
   }
  ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -699,13 +699,13 @@
       "category": "jr",
       "location": "Shillong, Meghalaya",
       "state": "Meghalaya",
-      "posts": 14,
+      "posts": 17,
       "salary": "₹56,100 (Level 10) + NPA and allowances",
       "mode": "Apply online",
       "lastDate": "2026-11-18",
-      "eventDate": null,
+      "eventDate": "2026-12-09",
       "eligibility": "after-internship",
-      "eligibilityNote": "MBBS with internship completed and medical council registration; email the Annexure-I form and scanned documents to the recruitment address in the notice by 5:30 PM on 18 Nov. Not open to those who have already done a 1-year JR/house job; interview date to be announced.",
+      "eligibilityNote": "MBBS with internship completed and medical council registration; email the Annexure-I form and scanned documents to the recruitment address in the notice by 5:30 PM on 18 Nov. Not open to those who have already done a 1-year JR/house job; interview date to be announced. Addendum (18.11.2026): vacancies raised from 14 to 17; interview of eligible applicants 09.12.2026, 9:30 AM, NEIGRIHMS Guest House.",
       "officialUrl": "https://neigrihms.gov.in/adsnotification.html",
       "noticePdf": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/061126/Rolling%20Advertisement%20for%20recruitment%20of%20Junior%20Resident%20Doctor%20(6th%20Cut-Off%20date).pdf",
       "sourceUrl": "https://indiangovtjobs.co.in/neigrihms-junior-resident-doctors-recruitment-2026/",
@@ -2459,54 +2459,6 @@
       }
     },
     {
-      "id": "gims-greater-noida-vrdl-prs1-medical-2026-11-30",
-      "title": "Project Research Scientist-I (Medical), VRDL – 1 post",
-      "org": "Government Institute of Medical Sciences (GIMS), Greater Noida",
-      "category": "other",
-      "location": "Greater Noida, Uttar Pradesh",
-      "state": "Uttar Pradesh",
-      "posts": 1,
-      "salary": "₹67,000 + HRA",
-      "mode": "Apply online",
-      "lastDate": "2026-11-30",
-      "eventDate": null,
-      "eligibility": "after-internship",
-      "eligibilityNote": "Advt GIMS/2026/Vacancy Misc./16 dated 25.11.2026: 11-month contract. MBBS (BDS/BVSc also accepted), MD preferred. Apply online by 30.11.2026, 5 PM and post a printed copy to the Director, GIMS; fee ₹1,180. Max age 35 (ICMR-DHR relaxation).",
-      "officialUrl": "https://www.gims.ac.in/recruitment.html",
-      "noticePdf": "https://www.gims.ac.in/assets/pdf/Notices/VRDL%20Recruitment%20Nov%202026.pdf",
-      "sourceUrl": "https://govtjobsalert.in/gims-greater-noida-vrdl-recruitment-2026/",
-      "verified": true,
-      "requirements": {
-        "maxAge": 35,
-        "ageRelax": true
-      },
-      "addedOn": "2026-11-30"
-    },
-    {
-      "id": "gims-greater-noida-mru-rs1-2026-11-30",
-      "title": "Research Scientist-I (Scientist 'B'), MRU – 1 post",
-      "org": "Government Institute of Medical Sciences (GIMS), Greater Noida",
-      "category": "other",
-      "location": "Greater Noida, Uttar Pradesh",
-      "state": "Uttar Pradesh",
-      "posts": 1,
-      "salary": "₹56,000 + HRA",
-      "mode": "Apply online",
-      "lastDate": "2026-11-30",
-      "eventDate": null,
-      "eligibility": "after-internship",
-      "eligibilityNote": "Advt GIMS/2026/Manpower dated 17.11.2026: MBBS with at least 1 year's research experience in Pathology, Genetics or biomedical subjects (PhD/MSc routes also open); Research Scientist-II in the same notice needs 2 years. Apply online by 30.11.2026, 5 PM and post a printed copy; fee ₹1,180. Max age 35 (ICMR-DHR relaxation).",
-      "officialUrl": "https://www.gims.ac.in/recruitment.html",
-      "noticePdf": "https://www.gims.ac.in/assets/pdf/Notices/Post%20MRU.pdf",
-      "sourceUrl": "https://govtjobsalert.in/gims-greater-noida-mru-recruitment-2026/",
-      "verified": true,
-      "requirements": {
-        "maxAge": 35,
-        "ageRelax": true
-      },
-      "addedOn": "2026-11-30"
-    },
-    {
       "id": "kvafsu-vch-hebbal-mo-walkin-2026-12-01",
       "title": "Medical Officer (full time, contract) – 1 post, walk-in",
       "org": "Karnataka Veterinary, Animal and Fisheries Sciences University (KVAFSU) – Veterinary College, Hebbal",
@@ -2853,6 +2805,56 @@
         "maxAge": 45
       },
       "addedOn": "2026-11-30"
+    },
+    {
+      "id": "amc-visakhapatnam-mru-scientist-b-walkin-2026-12-02",
+      "title": "Scientist-B (Medical/Non-medical), Multidisciplinary Research Unit – 1 post, walk-in",
+      "org": "Andhra Medical College, Visakhapatnam – Multidisciplinary Research Unit (DHR/ICMR)",
+      "category": "other",
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "state": "Andhra Pradesh",
+      "posts": 1,
+      "salary": "₹56,000/month + HRA",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-02",
+      "eventDate": "2026-12-02",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MRU notification dated 19/11/2026 (1 UR post, 1 year). Requires MBBS with 5 years research & development experience after MBBS (or M.Sc + PhD Biotechnology with 5 years). Walk-in 02.12.2026 from 9:00 AM at Principal Office, Panagal Building, AMC; application forms issued 9–10 AM. Upper age 44 years (relaxations as per rules).",
+      "officialUrl": "https://amc.edu.in/recruitment/",
+      "noticePdf": "https://amc.edu.in/wp-content/uploads/2026/11/Notification_19112026.pdf",
+      "sourceUrl": "https://amc.edu.in/recruitment/",
+      "addedOn": "2026-12-02",
+      "verified": true,
+      "requirements": {
+        "maxAge": 44,
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "nhm-idukki-mo-walkin-2026-12-02",
+      "title": "Medical Officer (NHM contract) – walk-in",
+      "org": "Arogyakeralam (National Health Mission), Idukki",
+      "category": "mo",
+      "location": "Idukki, Kerala",
+      "state": "Kerala",
+      "salary": "₹54,000/month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-02",
+      "eventDate": "2026-12-02",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Order No. NHM/IDK/784/2026-A3 dated 27-11-2026: walk-in interview on 02-12-2026 at 11:00 AM; report by 10:30 AM at the District Programme Manager's office, Arogyakeralam Idukki, with original certificates and copies. Qualification MBBS with TCMC registration; age below 62 years as of 01-11-2026. Number of posts not stated.",
+      "officialUrl": "https://arogyakeralam.gov.in/2020/04/07/idukki-2/",
+      "noticePdf": "https://arogyakeralam.gov.in/wp-content/uploads/2026/11/document-72.pdf",
+      "sourceUrl": "https://arogyakeralam.gov.in/2020/04/07/idukki-2/",
+      "addedOn": "2026-12-02",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "TCMC"
+        ],
+        "maxAge": 62,
+        "ageOn": "2026-11-01"
+      }
     },
     {
       "id": "esic-tinsukia-sr-against-gdmo-2026-12-08",
@@ -3316,6 +3318,29 @@
       "addedOn": "2026-11-30"
     },
     {
+      "id": "tvvp-khammam-cas-gdmo-walkin-2026-12-05",
+      "title": "Civil Assistant Surgeon (GDMO, contract) – 1 post, walk-in",
+      "org": "Telangana Vaidya Vidhana Parishad – District Hospitals, Khammam",
+      "category": "mo",
+      "location": "Khammam, Telangana",
+      "state": "Telangana",
+      "posts": 1,
+      "salary": "₹52,351/month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-05",
+      "eventDate": "2026-12-05",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Press note of the Superintendent, District Hospitals Head Office, Khammam: walk-in 05.12.2026, 11:00 AM, Room F2, 1st floor, IDOC, V. Venkatayapalem, Khammam. Bring MBBS certificates and MCI permanent registration with latest renewal. Same notice has 6 Civil Assistant Surgeon Specialist posts (PG needed).",
+      "officialUrl": "https://khammam.telangana.gov.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s31c383cd30b7c298ab50293adfecb7b18/uploads/2026/11/17960332776290.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/tvvp-recruitment-2026-civil-assistant-surgeon-3086205",
+      "addedOn": "2026-12-02",
+      "verified": true,
+      "requirements": {
+        "registration": "permanent"
+      }
+    },
+    {
       "id": "tmc-hbch-varanasi-med-onc-mo-2026-12-06",
       "title": "Medical Officer / Senior Resident, Medical Oncology (tenure) – 2 posts",
       "org": "Homi Bhabha Cancer Hospital & MPMMCC, Varanasi (Tata Memorial Centre)",
@@ -3342,6 +3367,54 @@
         ]
       },
       "addedOn": "2026-11-30"
+    },
+    {
+      "id": "esic-joka-jr-39-2026-12-06",
+      "title": "Junior Resident (contract, 1 year) – 39 posts (plus 19 Tutor/Demonstrator)",
+      "org": "ESI-PGIMSR & ESIC Medical College & Hospital, Joka",
+      "category": "jr",
+      "location": "Kolkata, West Bengal",
+      "state": "West Bengal",
+      "posts": 39,
+      "salary": "₹1,24,542/month (consolidated)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-06",
+      "eventDate": "2026-12-11",
+      "eligibility": "after-internship",
+      "eligibilityNote": "ESIC Advt No. 10 of 2026; 18 departments. MBBS, internship completed, MCI/NMC/West Bengal Medical Council registration; age max 35 on advt date. Apply via Google Form by 6 Dec 2026, 23:59; eligible list 09.12.2026; interview 11.12.2026, 9:30 AM (MCQ screening if many applicants). Fee ₹500 (nil SC/ST/female/ESIC/ex-servicemen). Unverified: ESIC PDF could not be opened from the cloud.",
+      "officialUrl": "https://www.esic.gov.in/recruitments",
+      "noticePdf": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Junior_Residents_at_ESIC_Joka_1796103619.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/esi-pgimsr-recruitment-2026-junior-resident-tutor-demonstrator-3086291",
+      "addedOn": "2026-12-02",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "maxAge": 35,
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "aiims-nagpur-prs1-medical-tb-trial-2026-12-06",
+      "title": "Project Research Scientist-I (Medical), CCRAS TB trial – 1 post",
+      "org": "AIIMS Nagpur (Dept. of Community Medicine)",
+      "category": "other",
+      "location": "Nagpur, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA",
+      "mode": "Apply online",
+      "lastDate": "2026-12-06",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice No. AIIMS/NGP/DCM/2026/1047 dated 27.11.2026; CCRAS (AYUSH-DBT) TB trial, 6 months extendable. MBBS/BDS; public-health research experience preferred; max age 35. Upload Annexure-1 form and documents via Google Form by 06.12.2026; written test if needed, interview date by email. Unverified: notice read from an aggregator copy; not found on aiimsnagpur.edu.in.",
+      "officialUrl": "https://aiimsnagpur.edu.in/recruitment",
+      "sourceUrl": "https://govtjobsalert.in/aiims-nagpur-project-research-scientist-recruitment-2026/",
+      "addedOn": "2026-12-02",
+      "verified": false,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
+      }
     },
     {
       "id": "tmc-mumbai-assistant-research-fellow-medonc-2026-12-07",
@@ -3558,7 +3631,8 @@
       "verified": true,
       "requirements": {
         "maxAge": 35
-      }
+      },
+      "noticePdf": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/AdvertisePDFOutSide.jsp?projectCode=%279350%27&adv_serial_no=%274%27"
     },
     {
       "id": "iit-kgp-prs2-medical-pragaticar-2026-12-09",
@@ -3568,17 +3642,45 @@
       "location": "Kharagpur, West Bengal",
       "state": "West Bengal",
       "posts": 1,
-      "salary": "Up to ₹80,000/month consolidated",
+      "salary": "₹80,000/month consolidated (depending on qualification and experience)",
       "mode": "Apply online",
       "lastDate": "2026-12-09",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Companion post to the PRS-I (Medical) on the same project. MBBS/BVSc/BDS with 3 years' experience, or MD/MDS/MPH/PhD. Unverified: details from an aggregator; the official advertisement on iitkgp.ac.in could not be opened from the cloud.",
-      "officialUrl": "https://www.iitkgp.ac.in",
-      "sourceUrl": "https://govtjobsalert.in/iit-kharagpur-project-research-scientist-recruitment-2026/",
+      "eligibilityNote": "Advt IIT/SRIC/R/CIH/2026/105, ICMR-funded PRAGATICAR project, Dept. of Mechanical Engineering; one year, extendable up to four. Essential: MBBS/BVSc/BDS with 3 years' post-qualification experience, or MBBS/BDS/BVSc with MD/MDS/MVSc/MPH or PhD. Upper age 40. Apply online on the IIT Kharagpur SRIC ERP portal by 09.12.2026; no fee.",
+      "officialUrl": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/AdvertiseView.jsp?serial_no=6164",
+      "sourceUrl": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/AdvertiseView.jsp?serial_no=6164",
       "addedOn": "2026-12-01",
-      "verified": false,
-      "requirements": {}
+      "verified": true,
+      "requirements": {
+        "maxAge": 40
+      },
+      "noticePdf": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/AdvertisePDFOutSide.jsp?projectCode=%279350%27&adv_serial_no=%275%27"
+    },
+    {
+      "id": "ipgmer-kolkata-prs1-medical-icmr-mccd-walkin-2026-12-09",
+      "title": "Project Research Scientist-I (Medical), ICMR project – 1 post, walk-in",
+      "org": "Institute of Post Graduate Medical Education & Research (IPGME&R), Kolkata – MRU-CoRE",
+      "category": "other",
+      "location": "Kolkata, West Bengal",
+      "state": "West Bengal",
+      "posts": 1,
+      "salary": "₹67,000 + 30% HRA (ICMR norms)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-09",
+      "eventDate": "2026-12-09",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Memo No. Inst./6951 dated 28 Nov 2026; ICMR-funded multicentric study on medical certification of cause of death in maternal and child deaths, 18 months. Essential: MBBS (MD in OBG/Paediatrics/Community Medicine preferred). Walk-in 9 Dec 2026, reporting 10:30 AM, interview 11 AM, MRU Seminar Room, Academic Building 5th floor, IPGME&R.",
+      "officialUrl": "https://ipgmer.gov.in",
+      "noticePdf": "https://ipgmer.gov.in/pdf/notice/notice-28112026-6951.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/ipgme-r-project-research-scientist-i-medical-recruitment-2026-3086210",
+      "addedOn": "2026-12-02",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-09",
+        "ageRelax": true
+      }
     },
     {
       "id": "icmr-nirwh-mrhru-vani-prs2-medical-2026-12-10",
@@ -3601,6 +3703,29 @@
       "verified": true,
       "requirements": {
         "maxAge": 40
+      }
+    },
+    {
+      "id": "mmc-chennai-prs1-medical-icmr-mccd-2026-12-10",
+      "title": "Project Research Scientist-I (Medical), ICMR MCCD project – 1 post",
+      "org": "Madras Medical College & Rajiv Gandhi Government General Hospital",
+      "category": "other",
+      "location": "Chennai, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "posts": 1,
+      "salary": "₹67,000 + 30% HRA (₹87,100/month)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-10",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "ICMR-funded multicentric project on Medical Certification of Cause of Death (maternal and child deaths), contract for one year initially. Essential: MBBS/BVSc/BDS and good communication in Tamil and English; one year of research experience is desirable. Email the application to mccd.mmc@gmail.com by 10 December 2026; only shortlisted candidates are called for interview.",
+      "officialUrl": "https://mmc.tn.gov.in/en/latest-news",
+      "noticePdf": "https://mmc.tn.gov.in/media/vacancy/pdfs/Advertisement_notification_for_MCCD_project.pdf",
+      "sourceUrl": "https://mmc.tn.gov.in/en/",
+      "addedOn": "2026-12-02",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate"
       }
     },
     {
@@ -3697,6 +3822,34 @@
         "neetPg": [
           2026
         ]
+      }
+    },
+    {
+      "id": "cdmpho-bhadrak-nhm-mo-walkin-2026-12-11",
+      "title": "MO MBBS (NUHM UPHC / NCD day care) – 2 posts, walk-in",
+      "org": "Office of the CDM & PHO, Bhadrak (NHM Odisha)",
+      "category": "mo",
+      "location": "Bhadrak, Odisha",
+      "state": "Odisha",
+      "posts": 2,
+      "salary": "₹72,337/month + performance incentive",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. 23/2026; walk-in 11 Dec 2026, 10:00 AM. MO MBBS (NUHM) at UPHC 1 and MO MBBS (NCD) at day care under NPCDCS 1: MBBS, internship done, Odisha Council of Medical Registration; age 21–68 on 01.11.2026. Same notice: MO SNCU (2, needs 2 yrs experience or MD/DCH) and Paediatrician (DEIC). Unverified: district PDF could not be opened from the cloud.",
+      "officialUrl": "https://bhadrak.odisha.gov.in",
+      "noticePdf": "https://bhadrak.odisha.gov.in/sites/default/files/2026-12/Detailed_notification.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/cdm-pho-recruitment-2026-paediatrician-3086268",
+      "addedOn": "2026-12-02",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "councils": [
+          "Odisha Council of Medical Registration"
+        ],
+        "maxAge": 68,
+        "ageOn": "2026-11-01"
       }
     },
     {
@@ -3847,6 +4000,78 @@
       "addedOn": "2026-11-30"
     },
     {
+      "id": "abvims-rml-project-associate-1-strabismus-2026-12-14",
+      "title": "Project Associate-I, DBT strabismus genomics project – 1 post",
+      "org": "Atal Bihari Vajpayee Institute of Medical Sciences & Dr. RML Hospital (ABVIMS)",
+      "category": "other",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 1,
+      "salary": "₹31,000 + 30% HRA (NET/GATE) or ₹25,000 + 30% HRA",
+      "mode": "Apply online",
+      "lastDate": "2026-12-14",
+      "eventDate": "2026-12-18",
+      "eligibility": "after-internship",
+      "eligibilityNote": "DBT project 'Functional Genomics of Primary Concomitant Strabismus'. Bachelor's in Medicine (or Engineering/Technology), MVSc, or Master's in Natural/Agricultural Sciences; age max 35 on 14.12.2026. Apply by email by 14.12.2026 midnight; interview 18.12.2026, 9:30 AM. Unverified: official PDF on rmlh.mohfw.gov.in could not be opened from the cloud.",
+      "officialUrl": "https://rmlh.mohfw.gov.in/",
+      "noticePdf": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/advweba9cfc198-9d13-4876-93b0-b5131edc6fc7.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/abvims-project-associate-pa-level-1-recruitment-2026-3086108",
+      "addedOn": "2026-12-02",
+      "verified": false,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-14"
+      }
+    },
+    {
+      "id": "gims-greater-noida-vrdl-prs1-medical-2026-11-30",
+      "title": "Project Research Scientist-I (Medical), VRDL – 1 post",
+      "org": "Government Institute of Medical Sciences (GIMS), Greater Noida",
+      "category": "other",
+      "location": "Greater Noida, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": "₹67,000 + HRA",
+      "mode": "Apply online",
+      "lastDate": "2026-12-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "VRDL notice (Advt GIMS/2026/Manpower, dated 23.11.2026; PDF re-uploaded 30.11.2026): 11-month contract. MBBS (BDS/BVSc also accepted); MD preferred. Apply online by 15 December 2026, 5 PM, and post a printed copy to the Director, GIMS; fee ₹1,180. Maximum age 35, with ICMR-DHR relaxation.",
+      "officialUrl": "https://www.gims.ac.in/recruitment.html",
+      "noticePdf": "https://www.gims.ac.in/assets/pdf/Notices/VRDL%20Recruitment%20Nov%202026.pdf",
+      "sourceUrl": "https://govtjobsalert.in/gims-greater-noida-vrdl-recruitment-2026/",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
+      },
+      "addedOn": "2026-11-30"
+    },
+    {
+      "id": "gims-greater-noida-mru-rs1-2026-11-30",
+      "title": "Research Scientist-I (Scientist 'B'), MRU – 1 post",
+      "org": "Government Institute of Medical Sciences (GIMS), Greater Noida",
+      "category": "other",
+      "location": "Greater Noida, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": "₹56,000 + HRA",
+      "mode": "Apply online",
+      "lastDate": "2026-12-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt GIMS/2026/Manpower dated 17.11.2026 (PDF re-uploaded 30.11.2026): MBBS with at least 1 year's research experience in Pathology, Genetics or biomedical subjects (PhD/MSc routes also open); Research Scientist-II in the same notice needs 2 years. Apply online by 15 December 2026, 5 PM, and post a printed copy; fee ₹1,180. Maximum age 35, with ICMR-DHR relaxation.",
+      "officialUrl": "https://www.gims.ac.in/recruitment.html",
+      "noticePdf": "https://www.gims.ac.in/assets/pdf/Notices/Post%20MRU.pdf",
+      "sourceUrl": "https://govtjobsalert.in/gims-greater-noida-mru-recruitment-2026/",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
+      },
+      "addedOn": "2026-11-30"
+    },
+    {
       "id": "zp-dharashiv-nhm-mo-walkin-2026-12-15",
       "title": "Medical Officer (MBBS), NHM / 15th FC contract – monthly walk-in (15th of each month)",
       "org": "District Health Officer, Zilla Parishad Dharashiv (NHM)",
@@ -3921,6 +4146,82 @@
       }
     },
     {
+      "id": "gcc-ccuhm-ntep-mo-2026-12-15",
+      "title": "Medical Officer (NTEP: DTC / Medical College) & Senior MO (DR-TB Centre) – 6 posts",
+      "org": "Chennai City Urban Health Mission & National TB Elimination Programme, Greater Chennai Corporation",
+      "category": "mo",
+      "location": "Chennai, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "posts": 6,
+      "salary": "₹63,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "11-month contract. NTEP posts: Medical Officer-DTC (2), Medical Officer-Medical College (3), Senior Medical Officer-DR-TB Centre (1); MBBS with NMC/MCI registration. Send prescribed form by post or in person to the Member Secretary, CCUHM, Public Health Dept, Ripon Buildings, Chennai-600003 by 15.12.2026, 5 PM; shortlisted called for interview. Same notice has specialist and NTEP support posts (153 total).",
+      "officialUrl": "https://www.chennaicorporation.gov.in",
+      "noticePdf": "https://chennaicorporation.gov.in/gcc/pdf/Application_NTEP.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/ccuhm-recruitment-2026-deo-lab-technician-accountant-3086429",
+      "addedOn": "2026-12-02",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate"
+      }
+    },
+    {
+      "id": "aiims-jammu-prs2-medical-palliative-2026-12-15",
+      "title": "Project Research Scientist-II (Medical), ICMR palliative care project – 1 post",
+      "org": "AIIMS Vijaypur, Jammu",
+      "category": "other",
+      "location": "Jammu, Jammu and Kashmir",
+      "state": "Jammu and Kashmir",
+      "posts": 1,
+      "salary": "₹80,000 + 10% HRA",
+      "mode": "Apply online",
+      "lastDate": "2026-12-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "ICMR NHRP project on palliative care; 12 months, extendable to 36. MBBS/BVSc/BDS with 3 years' post-qualification experience, or with MD/MPH/PhD; max age 40 on last date (5 yrs relaxation per ICMR). Apply online under 'Open Jobs' on aiimsjammu.edu.in by 15.12.2026, 5 PM; interview at AIIMS Jammu for shortlisted.",
+      "officialUrl": "https://www.aiimsjammu.edu.in",
+      "noticePdf": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/12/final-adv_draft.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-jammu-recruitment-2026-project-research-scientist-3086520",
+      "addedOn": "2026-12-02",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40,
+        "ageOn": "2026-12-15",
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "dshm-delhi-pmabhim-mo-300-2026-12-16",
+      "title": "Medical Officer (PM-ABHIM, contract) – 300 posts",
+      "org": "Delhi State Health Mission (State Health Society Delhi)",
+      "category": "mo",
+      "location": "Delhi",
+      "state": "Delhi",
+      "posts": 300,
+      "salary": "₹71,550/month (consolidated)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-16",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. 5-2026 (800 posts: 300 MO, 250 Pharmacist, 250 MPHW) under PM-ABHIM; contract up to 31.03.2027. MBBS with Delhi Medical Council registration; public-health experience desirable; age up to 45 on 16.12.2026; online registration 02–16 Dec 2026, no fee. Unverified: official PDF on dshm.delhi.gov.in could not be opened from the cloud; details from aggregator.",
+      "officialUrl": "https://dshm.delhi.gov.in",
+      "noticePdf": "https://dshm.delhi.gov.in/mis/PDF/052026_PMABHIM.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/dshm-recruitment-2026-pharmacist-medical-officer-3086540",
+      "addedOn": "2026-12-02",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 45,
+        "ageOn": "2026-12-16"
+      }
+    },
+    {
       "id": "aiims-delhi-prs2-medical-rpc-retinoblastoma-2026-12-23",
       "title": "Project Research Scientist-II (Medical), ICMR retinoblastoma project – 1 post",
       "org": "AIIMS New Delhi (Dr. R.P. Centre for Ophthalmic Sciences)",
@@ -3941,6 +4242,35 @@
       "verified": true,
       "requirements": {
         "maxAge": 40
+      }
+    },
+    {
+      "id": "opsc-imo-esi-odisha-58-2026-12-24",
+      "title": "Insurance Medical Officer (ESI Scheme, Odisha) – 58 posts",
+      "org": "Odisha Public Service Commission (OPSC)",
+      "category": "exam",
+      "location": "Odisha",
+      "state": "Odisha",
+      "posts": 58,
+      "salary": "₹56,100 (Level 12) + DA",
+      "mode": "Apply online",
+      "lastDate": "2026-12-24",
+      "eventDate": "2027-02-21",
+      "eligibility": "after-internship",
+      "eligibilityNote": "OPSC Advt. No. 16 of 2026-27 dated 01.12.2026: 58 (20 women) Insurance Medical Officer posts, Group-A (JB), Odisha ESI Medical Service. Online applications 09.12.2026–24.12.2026 (5 PM); objective written exam 21.02.2027. MBBS with internship done and permanent Odisha medical registration by the last date.",
+      "officialUrl": "https://www.opsc.gov.in/Public/OPSC/Default.aspx",
+      "sourceUrl": "https://www.freejobalert.com/articles/opsc-insurance-medical-officer-recruitment-2026-3086482",
+      "addedOn": "2026-12-02",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "permanent",
+        "councils": [
+          "Odisha Council of Medical Registration"
+        ],
+        "maxAge": 42,
+        "ageOn": "2026-01-01",
+        "ageRelax": true
       }
     },
     {
@@ -4547,5 +4877,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-01T01:41:00.671Z"
+  "updatedAt": "2026-12-02T01:59:08.300Z"
 }
