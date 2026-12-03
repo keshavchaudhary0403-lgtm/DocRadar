@@ -81,7 +81,7 @@
       "lastDate": "2026-11-13",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "MBBS; Advt Ad-20/1747/2026/ADMIN dated 02.11.2026. Apply by email or by hand at Room No. 9, Academic Block, ESIC MC&H Faridabad; fee ₹500 (SC/ST/female/ExSM/PH exempt); written test if applicants exceed vacancies. Details from aggregators; official PDF not readable.",
+      "eligibilityNote": "MBBS; Advt Ad-20/1747/2026/ADMIN dated 02.11.2026. Apply by email or by hand at Room No. 9, Academic Block, ESIC MC&H Faridabad; fee ₹500 (SC/ST/female/ExSM/PH exempt); written test if applicants exceed vacancies. Cancelled: ESIC Faridabad notice of 30.11.2026 (administrative and technical reasons); a fresh notification may follow.",
       "officialUrl": "https://www.esic.gov.in/recruitments",
       "sourceUrl": "https://www.mysarkarinaukri.com/find/employees-state-insurance-corporation-jobs/167810",
       "addedOn": "2026-11-13",
@@ -3244,12 +3244,15 @@
       "lastDate": "2026-12-04",
       "eventDate": "2026-12-04",
       "eligibility": "after-internship",
-      "eligibilityNote": "Walk-in 04.12.2026, reporting 9–10 AM, Dept. of Microbiology, Administration Building (online interview can be requested by email until 03.12.2026, 5 PM). MBBS per the aggregator summary. Unverified: the official PDF on aiimsjodhpur.edu.in could not be opened from the cloud.",
-      "officialUrl": "https://aiimsjodhpur.edu.in/",
+      "eligibilityNote": "Walk-in 04.12.2026, reporting 9–10 AM, Dept. of Microbiology, Administration Building (online interview can be requested by email until 03.12.2026, 5 PM). MBBS or BDS; MD in a related subject and 2 years' R&D/teaching experience desirable. Six months, extendable; age up to 35.",
+      "officialUrl": "https://aiimsjodhpur.edu.in/research-rec.php",
+      "noticePdf": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1795690624_1948.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-laboratory-technician-research-scientist-and-more-posts-3085012",
       "addedOn": "2026-12-01",
-      "verified": false,
-      "requirements": {}
+      "verified": true,
+      "requirements": {
+        "maxAge": 35
+      }
     },
     {
       "id": "sjri-bengaluru-prs1-medical-birac-tb-cachexia-2026-12-04",
@@ -3304,12 +3307,13 @@
       "salary": "₹67,000 + HRA",
       "mode": "Apply online",
       "lastDate": "2026-12-05",
-      "eventDate": null,
+      "eventDate": "2026-12-11",
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt C Med-22/3/2022-C Med-Dr. RMLH-Part(1)/1706: MBBS (BDS/MVSc also accepted); apply by email by 5 Dec 2026. Age up to 35 on the last date. Shortlisting, written test if over 30 applicants, interview. Unverified: the official PDF on rmlh.mohfw.gov.in could not be opened from the cloud (TLS chain error); details from an aggregator.",
+      "eligibilityNote": "Notice dated 28.11.2026 (DengiAll dengue vaccine trial; replaces the 25.09.2026 advert): MBBS (BDS/MVSc also accepted); apply by email by 5 Dec 2026, 5:00 PM. Age limit 35. Shortlisted candidates are told by email; written test/interview 11 Dec 2026 (written test at 10 AM if over 30 candidates). Initial tenure 10 months.",
       "officialUrl": "https://rmlh.mohfw.gov.in/",
+      "noticePdf": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/Notice%20Inviting%20Application%20for%20the%20post%20of%20Project%20Research%20Scientist%20I%20(Medical)53d06266-77c5-4559-821a-81f4957949e4.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/abvims-project-research-scientist-i-medical-recruitment-2026-3085597",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 35,
         "ageOn": "2026-12-05"
@@ -3447,12 +3451,12 @@
       "lastDate": "2026-12-06",
       "eventDate": "2026-12-11",
       "eligibility": "after-internship",
-      "eligibilityNote": "ESIC Advt No. 10 of 2026; 18 departments. MBBS, internship completed, MCI/NMC/West Bengal Medical Council registration; age max 35 on advt date. Apply via Google Form by 6 Dec 2026, 23:59; eligible list 09.12.2026; interview 11.12.2026, 9:30 AM (MCQ screening if many applicants). Fee ₹500 (nil SC/ST/female/ESIC/ex-servicemen). Unverified: ESIC PDF could not be opened from the cloud.",
+      "eligibilityNote": "ESIC Advt No. 10 of 2026; 18 departments. MBBS, internship completed, MCI/NMC/West Bengal Medical Council registration; age max 35 on advt date. Apply via Google Form by 6 Dec 2026, 23:59; eligible list 09.12.2026; interview 11.12.2026, 9:30 AM (MCQ screening if many applicants). Fee ₹500 by demand draft (nil SC/ST/female/ESIC/ex-servicemen); ₹32,000 refundable security deposit at joining.",
       "officialUrl": "https://www.esic.gov.in/recruitments",
       "noticePdf": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Junior_Residents_at_ESIC_Joka_1796103619.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/esi-pgimsr-recruitment-2026-junior-resident-tutor-demonstrator-3086291",
       "addedOn": "2026-12-02",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "internshipBy": "lastDate",
         "maxAge": 35,
@@ -3480,6 +3484,30 @@
       "requirements": {
         "maxAge": 35,
         "ageRelax": true
+      }
+    },
+    {
+      "id": "cusb-gaya-medical-officer-female-2026-12-07",
+      "title": "Medical Officer (Female), regular – 1 post",
+      "org": "Central University of South Bihar (CUSB)",
+      "category": "mo",
+      "location": "Gaya, Bihar",
+      "state": "Bihar",
+      "posts": 1,
+      "salary": "Pay Level 10 (7th CPC)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-07",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt CUSB/Advt./50/2026 dated 06.11.2026, 1 UR post, direct recruitment. MBBS with 3 years' experience in a hospital attached to a medical college or a corporate hospital, including at least 1 year in an Obstetrics & Gynaecology ward; PG desirable. Apply online by 7 Dec 2026, 5:00 PM; fee ₹1,000 (female, SC/ST and PwBD candidates exempt). Applicants to Advt 46/2026 must apply afresh.",
+      "officialUrl": "https://www.cusb.ac.in/index.php?option=com_content&view=article&id=1131:recruitment-of-teaching-and-non-teaching&catid=48&Itemid=587",
+      "noticePdf": "https://www.cusb.ac.in/images/2026/recruit_26/nt/nt_50.pdf",
+      "sourceUrl": "https://www.cusb.ac.in/",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40,
+        "gender": "female"
       }
     },
     {
@@ -3693,12 +3721,16 @@
       "lastDate": "2026-12-08",
       "eventDate": "2026-12-08",
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt 3781/NHM/2026 dated 01.12.2026: MO needs MBBS with Odisha medical registration; the Physician/Consultant (NPHCE) post prefers MD Medicine or PG Diploma in Geriatrics. 12-month contract; walk-in 8 Dec 2026, 11 AM, CDM&PHO office. Details from an aggregator summary; the district PDF could not be opened from the cloud.",
+      "eligibilityNote": "Advt 3781/NHM/2026 dated 01.12.2026: MO needs MBBS with Odisha medical registration; the Physician/Consultant (NPHCE, ₹90,422) post needs MBBS with Odisha registration, MD Medicine or PG Diploma in Geriatrics preferred. 12-month contract; walk-in 8 Dec 2026, 11 AM, CDM&PHO office, with application form and self-attested copies.",
       "officialUrl": "https://balangir.odisha.gov.in/",
+      "noticePdf": "https://balangir.odisha.gov.in/sites/default/files/2026-12/3781.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/nhm-balangir-recruitment-2026-physician-consultant-medicine-3086631",
       "addedOn": "2026-12-03",
-      "verified": false,
+      "verified": true,
       "requirements": {
+        "councils": [
+          "Odisha Council of Medical Registration"
+        ],
         "maxAge": 65
       }
     },
@@ -3977,12 +4009,12 @@
       "lastDate": "2026-12-11",
       "eventDate": "2026-12-11",
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt No. 23/2026; walk-in 11 Dec 2026, 10:00 AM. MO MBBS (NUHM) at UPHC 1 and MO MBBS (NCD) at day care under NPCDCS 1: MBBS, internship done, Odisha Council of Medical Registration; age 21–68 on 01.11.2026. Same notice: MO SNCU (2, needs 2 yrs experience or MD/DCH) and Paediatrician (DEIC). Unverified: district PDF could not be opened from the cloud.",
+      "eligibilityNote": "Advt No. 23/2026; walk-in 11 Dec 2026, 10:00 AM. MO MBBS (NUHM) at UPHC 1 and MO MBBS (NCD) at day care under NPCDCS 1: MBBS, internship done, Odisha Council of Medical Registration; age 21–68 on 01.11.2026. Same notice: MO SNCU (2, needs 2 yrs experience or MD/DCH) and Paediatrician (DEIC). Interview 10 AM–1 PM, CDM & PHO's office chamber; 11-month contract.",
       "officialUrl": "https://bhadrak.odisha.gov.in",
       "noticePdf": "https://bhadrak.odisha.gov.in/sites/default/files/2026-12/Detailed_notification.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/cdm-pho-recruitment-2026-paediatrician-3086268",
       "addedOn": "2026-12-02",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "internshipBy": "eventDate",
         "councils": [
@@ -4137,6 +4169,29 @@
       }
     },
     {
+      "id": "aiims-jodhpur-project-coordinator-silicosis-walkin-2026-12-14",
+      "title": "Project Coordinator, silicosis genetics project – 1 post, walk-in",
+      "org": "AIIMS Jodhpur (Dept. of Community Medicine & Family Medicine)",
+      "category": "other",
+      "location": "Jodhpur, Rajasthan",
+      "state": "Rajasthan",
+      "posts": 1,
+      "salary": "₹79,365/month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-14",
+      "eventDate": "2026-12-14",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt AIIMS/JDH/CMFM/PRR-Res-Adv/46 dated 28.11.2026. MBBS/BDS/PhD in health sciences with 5 years' experience and demonstrated interest or experience in clinical/translational research or health innovation. One-year tenure; age limit 45. Walk-in 14.12.2026, reporting 9:00–10:00 AM, Room 211, 2nd floor, Medical College Building, with the filled form, originals and one set of copies.",
+      "officialUrl": "https://aiimsjodhpur.edu.in/research-rec.php",
+      "noticePdf": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1796015622_PRR_RES_Adv.46.pdf",
+      "sourceUrl": "https://aiimsjodhpur.edu.in/research-rec.php",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "maxAge": 45
+      }
+    },
+    {
       "id": "mbmc-mira-bhayandar-mo-walkin-2026-12-14",
       "title": "Medical Officer (MBBS) – 7 posts, walk-in",
       "org": "Mira Bhayandar Municipal Corporation (Public Health Department)",
@@ -4177,12 +4232,12 @@
       "lastDate": "2026-12-14",
       "eventDate": "2026-12-18",
       "eligibility": "after-internship",
-      "eligibilityNote": "DBT project 'Functional Genomics of Primary Concomitant Strabismus'. Bachelor's in Medicine (or Engineering/Technology), MVSc, or Master's in Natural/Agricultural Sciences; age max 35 on 14.12.2026. Apply by email by 14.12.2026 midnight; interview 18.12.2026, 9:30 AM. Unverified: official PDF on rmlh.mohfw.gov.in could not be opened from the cloud.",
+      "eligibilityNote": "DBT project 'Functional Genomics of Primary Concomitant Strabismus'. Bachelor's in Medicine (or Engineering/Technology), MVSc, or Master's in Natural/Agricultural Sciences; age max 35 on 14.12.2026. Apply by email by 14.12.2026 midnight; interview 18.12.2026, 9:30 AM, Room 104 Seminar Room, 1st floor, PGIMER building; NET/GATE candidates preferred.",
       "officialUrl": "https://rmlh.mohfw.gov.in/",
       "noticePdf": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/advweba9cfc198-9d13-4876-93b0-b5131edc6fc7.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/abvims-project-associate-pa-level-1-recruitment-2026-3086108",
       "addedOn": "2026-12-02",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 35,
         "ageOn": "2026-12-14"
@@ -4395,13 +4450,14 @@
       "lastDate": "2026-12-16",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt No. 5-2026 (800 posts: 300 MO, 250 Pharmacist, 250 MPHW) under PM-ABHIM; contract up to 31.03.2027. MBBS with Delhi Medical Council registration; public-health experience desirable; age up to 45 on 16.12.2026; online registration 02–16 Dec 2026, no fee. Unverified: official PDF on dshm.delhi.gov.in could not be opened from the cloud; details from aggregator.",
+      "eligibilityNote": "Advt No. 5-2026 (800 posts: 300 MO, 250 Pharmacist, 250 MPHW) under PM-ABHIM; contract up to 31.03.2027. MBBS with Delhi Medical Council registration; public-health experience desirable; age up to 45 on 16.12.2026; online registration 02–16 Dec 2026 (till 5:00 PM), no fee. MO posts: UR 51, OBC 115, SC 58, ST 32, EWS 44. Document verification and interview schedule will be posted on the DSHM website; no individual call letters.",
       "officialUrl": "https://dshm.delhi.gov.in",
       "noticePdf": "https://dshm.delhi.gov.in/mis/PDF/052026_PMABHIM.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/dshm-recruitment-2026-pharmacist-medical-officer-3086540",
       "addedOn": "2026-12-02",
-      "verified": false,
+      "verified": true,
       "requirements": {
+        "ageRelax": true,
         "internshipBy": "lastDate",
         "councils": [
           "Delhi Medical Council"
@@ -4446,13 +4502,18 @@
       "lastDate": "2026-12-16",
       "eventDate": "2026-12-16",
       "eligibility": "after-internship",
-      "eligibilityNote": "MBBS with two years' experience, one of them in the concerned specialty at a govt or private hospital (not a clinic), and internship completed; NMC or Tamil Nadu Medical Council registration. Unfilled-vacancy walk-in (after Advt 04/2026), reporting 9–10:30 AM, Conference Hall, ESIC Hospital Vannarpettai. Unverified: esic.gov.in could not be reached from the cloud.",
+      "eligibilityNote": "MBBS with two years' experience, one of them in the concerned specialty at a govt or private hospital (not a clinic), and internship completed; NMC or Tamil Nadu Medical Council registration. Rolling Advt 05/2026: A&E 3, ICU 1; 2 candidates were provisionally selected for A&E on 27.11.2026, so fewer posts may remain (check esic.gov.in for the current vacancies). Age up to 30 on the interview date. Registration 8:00–10:30 AM (corrigendum), Conference Hall, ESIC Hospital Vannarpettai.",
       "officialUrl": "https://esic.gov.in/recruitments",
+      "noticePdf": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_for_Full_Time_Specialist_Part_Time_Specialist_Senior_Resident_at_ESIC_Hospital_Tirunelveli_1795013583.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/esic-tirunelveli-recruitment-2026-specialist-senior-resident-3082547",
       "addedOn": "2026-12-03",
-      "verified": false,
+      "verified": true,
       "requirements": {
-        "internshipBy": "eventDate"
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 30,
+        "ageOn": "2026-12-16",
+        "ageRelax": true
       }
     },
     {
@@ -5158,5 +5219,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-03T01:53:05.573Z"
+  "updatedAt": "2026-12-03T08:11:32.403Z"
 }
