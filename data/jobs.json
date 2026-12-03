@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -1330,28 +1330,6 @@
       "requirements": {
         "maxAge": 35,
         "ageOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "sjri-bengaluru-prs2-medical-icmr-ascribe-2026-11-23",
-      "title": "Project Research Scientist-II (Medical), ICMR ASCRIBE project – 1 post",
-      "org": "St. John's National Academy of Health Sciences (St. John's Medical College / SJRI)",
-      "category": "other",
-      "location": "Bengaluru, Karnataka",
-      "state": "Karnataka",
-      "posts": 1,
-      "salary": "₹1,04,000/month",
-      "mode": "Apply online",
-      "lastDate": "2026-11-23",
-      "eventDate": null,
-      "eligibility": "after-internship",
-      "eligibilityNote": "Contract post (posted 12 Nov 2026) on an ICMR-funded multicentre study of an online diagnostic-reasoning course for MBBS students. Preferred qualifications: MBBS, MD, MPH, BDS or BAMS; freshers or experienced; age limit 40 years; English and Kannada preferred. Email a cover letter and CV with 3 references to suneetha.nl@stjohns.in (cc hr@sjri.res.in) by 23 Nov 2026; tentative joining 1 Dec 2026.",
-      "officialUrl": "https://www.stjohns.in/careers/project-research-scientist-ii-medical-icmr-ascribe-project",
-      "sourceUrl": "https://www.stjohns.in/careers",
-      "addedOn": "2026-11-16",
-      "verified": true,
-      "requirements": {
-        "maxAge": 40
       }
     },
     {
@@ -2906,29 +2884,6 @@
       "noticePdf": "https://cdn.s3waas.gov.in/s3f7e6c85504ce6e82442c770f7c8606f0/uploads/2026/11/17944737563680.pdf"
     },
     {
-      "id": "gsvm-kanpur-mru-rs1-2026-12-03",
-      "title": "Research Scientist-I, MRU – 1 post",
-      "org": "GSVM Medical College, Kanpur",
-      "category": "other",
-      "location": "Kanpur, Uttar Pradesh",
-      "state": "Uttar Pradesh",
-      "posts": 1,
-      "salary": "₹56,000 + HRA",
-      "mode": "Apply offline",
-      "lastDate": "2026-12-03",
-      "eventDate": null,
-      "eligibility": "after-internship",
-      "eligibilityNote": "Multi-Disciplinary Research Unit contract post. MBBS (or BE/B.Tech Biotech, first-class Master's in life sciences, or M.Sc + PhD); MD/PhD desirable. Applications by 3 Dec 2026; age limit 35. Notice is a scanned Hindi/English PDF — check fee and submission details there.",
-      "officialUrl": "https://gsvmmedicalcollege.com",
-      "noticePdf": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/New-Doc-11-13-2026-10.24.pdf",
-      "sourceUrl": "https://www.freejobalert.com/articles/gsvm-medical-college-recruitment-2026-research-scientist-i-3080868",
-      "verified": true,
-      "requirements": {
-        "maxAge": 35
-      },
-      "addedOn": "2026-11-13"
-    },
-    {
       "id": "aiims-madurai-jr-nonacad-2026-12-03",
       "title": "Junior Resident (Non-Academic) – 36 posts",
       "org": "AIIMS Madurai",
@@ -3052,6 +3007,28 @@
         "ageOn": "2026-12-03"
       },
       "addedOn": "2026-11-30"
+    },
+    {
+      "id": "sjri-bengaluru-prs2-medical-icmr-ascribe-2026-11-23",
+      "title": "Project Research Scientist-II (Medical), ICMR ASCRIBE project – 1 post",
+      "org": "St. John's National Academy of Health Sciences (St. John's Medical College / SJRI)",
+      "category": "other",
+      "location": "Bengaluru, Karnataka",
+      "state": "Karnataka",
+      "posts": 1,
+      "salary": "₹1,04,000/month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-04",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Contract post (posted 12 Nov 2026) on an ICMR-funded multicentre study of an online diagnostic-reasoning course for MBBS students. Preferred qualifications: MBBS, MD, MPH, BDS or BAMS; freshers or experienced; age limit 40 years; English and Kannada preferred. Email a cover letter and CV with 3 references to suneetha.nl@stjohns.in (cc hr@sjri.res.in) by 4 Dec 2026 (deadline extended on the official page); tentative joining 15 Dec 2026.",
+      "officialUrl": "https://www.stjohns.in/careers/project-research-scientist-ii-medical-icmr-ascribe-project",
+      "sourceUrl": "https://www.stjohns.in/careers",
+      "addedOn": "2026-11-16",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40
+      }
     },
     {
       "id": "iit-roorkee-gdmo-walkin-2026-12-04",
@@ -3275,6 +3252,28 @@
       "requirements": {}
     },
     {
+      "id": "sjri-bengaluru-prs1-medical-birac-tb-cachexia-2026-12-04",
+      "title": "Project Research Scientist-I (Medical), BIRAC TB-Cachexia project – 1 post",
+      "org": "St. John's National Academy of Health Sciences (St. John's Research Institute)",
+      "category": "other",
+      "location": "Bengaluru, Karnataka",
+      "state": "Karnataka",
+      "posts": 1,
+      "salary": "₹87,100/month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-04",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Preferred: MBBS with MD (Community Health/Family Medicine) or MPH, with research and clinical experience; freshers or experienced may apply. Email cover letter, CV and 3 references by 4 Dec 2026; tentative joining 15 Dec 2026.",
+      "officialUrl": "https://www.stjohns.in/careers/project-research-scientist-i-medical-birac-tb-cachexia-project",
+      "sourceUrl": "https://www.stjohns.in/careers",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35
+      }
+    },
+    {
       "id": "umc-navi-mumbai-rmo-dec-2026",
       "title": "Resident Medical Officer (fresher) – 1 post",
       "org": "UMC Hospitals, Nerul",
@@ -3339,6 +3338,73 @@
       "requirements": {
         "registration": "permanent"
       }
+    },
+    {
+      "id": "nimhans-non-pg-jr-neurophysiology-2026-12-05",
+      "title": "Non-PG Junior Resident (Neurophysiology), contract – 1 post, walk-in",
+      "org": "National Institute of Mental Health and Neuro Sciences (NIMHANS)",
+      "category": "jr",
+      "location": "Bengaluru, Karnataka",
+      "state": "Karnataka",
+      "posts": 1,
+      "salary": "₹56,100 (Level 10)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-05",
+      "eventDate": "2026-12-05",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with one-year rotating internship completed. Six-month contract, likely renewable for six more months; processing fee ₹1,180 (PwBD exempt). Walk-in 5 Dec 2026, 9 AM, Seminar Hall, Director's Office (Advt-10 dated 25.11.2026).",
+      "officialUrl": "https://www.nimhans.ac.in/careers",
+      "noticePdf": "https://nimhansbkt.demo-appiness.com/prodnimhans/documents/announcements/fb0c5715dc90436cb28d2effa76f34a3.pdf",
+      "sourceUrl": "https://www.nimhans.ac.in/careers",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 32,
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "echs-bengdubi-raiganj-mo-2026-12-05",
+      "title": "Medical Officer, ECHS Polyclinics Bengdubi (3) & Raiganj (1) (contract) – 4 posts",
+      "org": "ECHS, Station Cell (ECHS) Bengdubi",
+      "category": "mo",
+      "location": "Bengdubi (Siliguri) & Raiganj, West Bengal",
+      "state": "West Bengal",
+      "posts": 4,
+      "salary": "₹95,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-05",
+      "eventDate": "2026-12-10",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with at least 3 years after internship; additional qualification in Medicine/Surgery preferred. Applications in duplicate to OIC, Station HQ (ECHS Cell) Bengdubi by 5 Dec 2026; interview 10 Dec 2026, reporting 08:30.",
+      "officialUrl": "https://www.echs.gov.in/advertisement",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/kolkata.pdf",
+      "sourceUrl": "https://www.echs.gov.in/advertisement",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {}
+    },
+    {
+      "id": "echs-lucknow-mo-lakhimpur-kheri-2026-12-05",
+      "title": "Medical Officer, ECHS Polyclinic Lakhimpur Kheri (contract) – 1 post",
+      "org": "ECHS, Station HQ Cell (ECHS) Lucknow",
+      "category": "mo",
+      "location": "Lakhimpur Kheri, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": null,
+      "mode": "Apply offline",
+      "lastDate": "2026-12-05",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "The notice (dated 25 Nov 2026) gives only the vacancy table and refers to echs.gov.in for qualifications and pay. Applications to OIC ECHS Cell, Station HQ Lucknow by 5 Dec 2026; interview date intimated by phone.",
+      "officialUrl": "https://www.echs.gov.in/advertisement",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/DocScanner%20Nov%2020%2C%202026%201-48%20PM_removed.pdf",
+      "sourceUrl": "https://www.echs.gov.in/advertisement",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {}
     },
     {
       "id": "tmc-hbch-varanasi-med-onc-mo-2026-12-06",
@@ -3588,6 +3654,55 @@
       "addedOn": "2026-11-30"
     },
     {
+      "id": "srhc-narela-jr-mbbs-walkin-2026-12-08",
+      "title": "Junior Resident (MBBS, ad hoc 89 days) – 2 posts, walk-in",
+      "org": "Satyawadi Raja Harishchander Hospital (SRHC), Narela, Govt of NCT of Delhi",
+      "category": "jr",
+      "location": "Narela, Delhi",
+      "state": "Delhi",
+      "posts": 2,
+      "salary": "₹56,100 (Level 10) + NPA + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-08",
+      "eventDate": "2026-12-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with valid medical council registration; compulsory rotating internship completed on or after 08.12.2024; candidates who have already done one year of JR in a govt hospital are considered only if fresh candidates are unavailable. Registration 9–11 AM, Conference Room, SRHC; hostel stay compulsory. The notice says 5 more posts are likely to fall vacant in the 2nd–3rd week of December.",
+      "officialUrl": "https://health.delhi.gov.in/vacancy",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsrhc_35.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/srhc-junior-resident-mbbs-recruitment-2026-3086971",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 30,
+        "ageOn": "2026-12-08",
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "cdmpho-balangir-mo-uhwc-walkin-2026-12-08",
+      "title": "MO (MBBS), UHWC under PM-ABHIM (NHM contract) – walk-in (with 1 Physician/Consultant post)",
+      "org": "Office of the CDM & PHO, Balangir (NHM Odisha)",
+      "category": "mo",
+      "location": "Balangir, Odisha",
+      "state": "Odisha",
+      "posts": 2,
+      "salary": "MO ₹74,463/month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-08",
+      "eventDate": "2026-12-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt 3781/NHM/2026 dated 01.12.2026: MO needs MBBS with Odisha medical registration; the Physician/Consultant (NPHCE) post prefers MD Medicine or PG Diploma in Geriatrics. 12-month contract; walk-in 8 Dec 2026, 11 AM, CDM&PHO office. Details from an aggregator summary; the district PDF could not be opened from the cloud.",
+      "officialUrl": "https://balangir.odisha.gov.in/",
+      "sourceUrl": "https://www.freejobalert.com/articles/nhm-balangir-recruitment-2026-physician-consultant-medicine-3086631",
+      "addedOn": "2026-12-03",
+      "verified": false,
+      "requirements": {
+        "maxAge": 65
+      }
+    },
+    {
       "id": "gkciet-malda-mo-2026-12-09",
       "title": "Medical Officer (part-time contract) – 1 post",
       "org": "Ghani Khan Choudhury Institute of Engineering & Technology (GKCIET)",
@@ -3729,6 +3844,31 @@
       }
     },
     {
+      "id": "dmho-vikarabad-mlhp-nhm-2026-12-10",
+      "title": "Mid-Level Health Provider (MLHP), NHM/CPHC contract – 6 posts (also District Epidemiologist, 1)",
+      "org": "District Medical & Health Officer, Vikarabad (NHM Telangana)",
+      "category": "mo",
+      "location": "Vikarabad, Telangana",
+      "state": "Telangana",
+      "posts": 6,
+      "salary": "₹40,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-10",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MLHP: MBBS registered with the Telangana State Medical Council (BAMS and B.Sc Nursing also eligible). The same notice (Rc.No 2054/EST/DMHO/VKB/2026, dated 01.12.2026) has 1 District Epidemiologist post (any medical graduate with 2 years' public-health experience, ₹50,000). Submit the form with certificates at the DMHO office, IDOC/Collectorate Complex, Vikarabad, 3–10 Dec 2026, 10:30 AM–5 PM on working days.",
+      "officialUrl": "https://vikarabad.telangana.gov.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3d3d9446802a44259755d38e6d163e820/uploads/2026/12/17962082786478.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/dmho-vikarabad-recruitment-2026-staff-nurse-lab-technician-3086969",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Telangana State Medical Council"
+        ]
+      }
+    },
+    {
       "id": "cuj-medical-officer-walkin-2026-12-11",
       "title": "Medical Officer (contract) – 1 post, walk-in",
       "org": "Central University of Jammu",
@@ -3850,6 +3990,31 @@
         ],
         "maxAge": 68,
         "ageOn": "2026-11-01"
+      }
+    },
+    {
+      "id": "nimhans-duty-mo-2026-12-11",
+      "title": "Duty Medical Officer (contract) – 4 posts, walk-in",
+      "org": "National Institute of Mental Health and Neuro Sciences (NIMHANS)",
+      "category": "mo",
+      "location": "Bengaluru, Karnataka",
+      "state": "Karnataka",
+      "posts": 4,
+      "salary": "₹66,000/month consolidated",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS; one year of hospital experience after MBBS is desirable, not mandatory. One-year contract likely renewable; fee ₹1,180 (SC/ST ₹885, PwBD exempt); an eligibility test may be held before the interview. Walk-in 11 Dec 2026, 9 AM (Advt-9 dated 25.11.2026).",
+      "officialUrl": "https://www.nimhans.ac.in/careers",
+      "noticePdf": "https://nimhansbkt.demo-appiness.com/prodnimhans/documents/announcements/56834a5b591d4719a4e69c4a1875ad80.pdf",
+      "sourceUrl": "https://www.nimhans.ac.in/careers",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 40,
+        "ageRelax": true
       }
     },
     {
@@ -4194,6 +4359,30 @@
       }
     },
     {
+      "id": "kcgmc-karnal-mru-rs1-2026-12-15",
+      "title": "Research Scientist-I (Scientist 'B', Medical/Non-Medical), MRU – 1 post",
+      "org": "Kalpana Chawla Government Medical College (KCGMC), Karnal – MRU (DHR-ICMR)",
+      "category": "other",
+      "location": "Karnal, Haryana",
+      "state": "Haryana",
+      "posts": 1,
+      "salary": "₹56,000 + HRA",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS from an NMC-recognised institute (or BE/B.Tech / master's in related sciences). One-year contract, extendable. Application with attested documents to the Director, KCGMC by 15 Dec 2026, 5 PM (Advt MRU/12/2026 dated 02.12.2026); fee ₹1,000 (women ₹500).",
+      "officialUrl": "https://kcgmc.edu.in/Tender/Advertisement",
+      "noticePdf": "https://kcgmc.edu.in/KCGMCEnglishAttch/11007.pdf",
+      "sourceUrl": "https://kcgmc.edu.in/Tender/Advertisement",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "maxAge": 42,
+        "ageRelax": true
+      }
+    },
+    {
       "id": "dshm-delhi-pmabhim-mo-300-2026-12-16",
       "title": "Medical Officer (PM-ABHIM, contract) – 300 posts",
       "org": "Delhi State Health Mission (State Health Society Delhi)",
@@ -4219,6 +4408,51 @@
         ],
         "maxAge": 45,
         "ageOn": "2026-12-16"
+      }
+    },
+    {
+      "id": "echs-bhusawal-mo-jalgaon-buldana-2026-12-16",
+      "title": "Medical Officer, ECHS Polyclinics Jalgaon & Buldana (contract) – 2 posts",
+      "org": "ECHS, Station HQ ECHS Cell Bhusawal",
+      "category": "mo",
+      "location": "Jalgaon, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 2,
+      "salary": "₹95,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-16",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with at least 3 years' experience after internship; additional qualification in Medicine/Surgery preferred; preference to ex-servicemen. One post each at Jalgaon and Buldana. Apply by Speed Post to ECHS Cell, Stn HQ Bhusawal by 16 Dec 2026; interview date to be intimated.",
+      "officialUrl": "https://www.echs.gov.in/advertisement",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/ADVT1.pdf",
+      "sourceUrl": "https://www.echs.gov.in/advertisement",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "maxAge": 66
+      }
+    },
+    {
+      "id": "esic-tirunelveli-sr-1yr-mbbs-walkin-2026-12-16",
+      "title": "Senior Resident (1 year, Pay Level 10) – 4 posts, walk-in (MBBS + 2 years)",
+      "org": "ESIC Hospital, Tirunelveli",
+      "category": "jr",
+      "location": "Tirunelveli, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "posts": 4,
+      "salary": "₹1,19,082/month consolidated",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with two years' experience, one of them in the concerned specialty at a govt or private hospital (not a clinic), and internship completed; NMC or Tamil Nadu Medical Council registration. Unfilled-vacancy walk-in (after Advt 04/2026), reporting 9–10:30 AM, Conference Hall, ESIC Hospital Vannarpettai. Unverified: esic.gov.in could not be reached from the cloud.",
+      "officialUrl": "https://esic.gov.in/recruitments",
+      "sourceUrl": "https://www.freejobalert.com/articles/esic-tirunelveli-recruitment-2026-specialist-senior-resident-3082547",
+      "addedOn": "2026-12-03",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "eventDate"
       }
     },
     {
@@ -4442,6 +4676,30 @@
       "verified": false
     },
     {
+      "id": "icmr-champ-keylong-scientist-c-medical-2027-01-04",
+      "title": "Scientist-C (Medical), ICMR-CHAMP – 1 post, regular",
+      "org": "ICMR – Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP)",
+      "category": "other",
+      "location": "Keylong, Himachal Pradesh",
+      "state": "Himachal Pradesh",
+      "posts": 1,
+      "salary": "Level 11 (₹67,700–2,08,700)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-04",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS plus 4 years' biomedical R&D experience (MD/MS counts as 3 years, PhD as 4); MD/MS, MPH or PhD desirable. Regular post with all-India transfer liability; apply at recruitment.icmr.org.in by 4 Jan 2027, 5:30 PM; fee ₹1,500 (SC/ST/women/PwBD/EWS exempt).",
+      "officialUrl": "https://www.icmr.gov.in/employment-opportunities",
+      "noticePdf": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
+      "sourceUrl": "https://www.icmr.gov.in/employment-opportunities",
+      "addedOn": "2026-12-03",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40,
+        "ageRelax": true
+      }
+    },
+    {
       "id": "renova-nigl-hyderabad-dmo-jan-2027",
       "title": "Duty Medical Officer – 1 post",
       "org": "Renova NIGL Hospital, Banjara Hills",
@@ -4501,6 +4759,29 @@
         "ageOn": "2027-08-01",
         "ageRelax": true
       }
+    },
+    {
+      "id": "gsvm-kanpur-mru-rs1-2026-12-03",
+      "title": "Research Scientist-I, MRU – 1 post (walk-in postponed, new date awaited)",
+      "org": "GSVM Medical College, Kanpur",
+      "category": "other",
+      "location": "Kanpur, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": "₹56,000 + HRA",
+      "mode": "Apply offline",
+      "lastDate": null,
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Multi-Disciplinary Research Unit contract post. MBBS (or BE/B.Tech Biotech, first-class Master's in life sciences, or M.Sc + PhD); MD/PhD desirable. Applications by 3 Dec 2026; age limit 35. Notice is a scanned Hindi/English PDF — check fee and submission details there. Postponed: notice no. 290 dated 02.12.2026 postpones the Research Scientist-I/II (MRU) walk-in; the new date will be posted on the college website.",
+      "officialUrl": "https://gsvmmedicalcollege.com",
+      "noticePdf": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/New-Doc-11-13-2026-10.24.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/gsvm-medical-college-recruitment-2026-research-scientist-i-3080868",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35
+      },
+      "addedOn": "2026-11-13"
     },
     {
       "id": "neet-pg-2027",
@@ -4682,20 +4963,20 @@
     },
     {
       "id": "mramc-ambedkarnagar-psychiatry-jr-wednesday-walkin-rolling-2026",
-      "title": "Junior Resident (Orthopaedics, Psychiatry, General Surgery) / Tutor (Radiology), contract – walk-in every Wednesday",
+      "title": "Junior Resident (Orthopaedics, Psychiatry, General Surgery), contract – walk-in every Wednesday",
       "org": "Mahamaya Rajkiya Allopathic Medical College (MRAMC), Ambedkar Nagar",
       "category": "jr",
       "location": "Ambedkar Nagar, Uttar Pradesh",
       "state": "Uttar Pradesh",
-      "posts": 5,
+      "posts": 3,
       "salary": "₹56,100/month (Level 10) for JR",
       "mode": "Walk-in",
       "lastDate": null,
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "The November 2026 notice, digitally signed 23.11.2026, invites candidates to a walk-in every Wednesday for contract posts in several departments. Vacant posts: Junior Resident in Orthopaedics (1), Psychiatry (1) and General Surgery (2); Tutor in Radiology (1); plus Senior Resident posts. Qualifications follow NMC norms. The appointment ends on 'Last Come First Go' when bonded residents join. No TA/DA. Updates are posted on mramc.ac.in.",
+      "eligibilityNote": "Fresh notice dated 01.12.2026 invites candidates to a walk-in every Wednesday for contract posts: Junior Resident in Orthopaedics (1), Psychiatry (1) and General Surgery (1), plus Senior Resident posts (Tutor Radiology no longer listed). Qualifications follow NMC norms. The appointment ends on 'Last Come First Go' when bonded residents join. No TA/DA. Updates are posted on mramc.ac.in.",
       "officialUrl": "https://mramc.ac.in/category/vacancies/",
-      "noticePdf": "https://mramc.ac.in/wp-content/uploads/2026/11/New-Doc-11-23-2026-16.18.pdf",
+      "noticePdf": "https://mramc.ac.in/wp-content/uploads/2026/12/6208-17.pdf",
       "sourceUrl": "https://mramc.ac.in/%e0%a4%b5%e0%a4%bf%e0%a4%ad%e0%a4%bf%e0%a4%a8%e0%a5%8d%e0%a4%a8-%e0%a4%b5%e0%a4%bf%e0%a4%ad%e0%a4%be%e0%a4%97%e0%a5%8b%e0%a4%82-%e0%a4%95%e0%a5%87-jr-sr-%e0%a4%b0%e0%a4%bf%e0%a4%95%e0%a5%8d%e0%a4%a4-2/",
       "addedOn": "2026-11-14",
       "verified": true,
@@ -4877,5 +5158,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-02T01:59:08.300Z"
+  "updatedAt": "2026-12-03T01:53:05.573Z"
 }

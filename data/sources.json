@@ -6392,6 +6392,14 @@
       "state": "Goa",
       "priority": 2,
       "why": "DHS Goa walk-ins for Medical Officers"
+    },
+    {
+      "name": "DMHO Vikarabad (district portal recruitment notices)",
+      "url": "https://vikarabad.telangana.gov.in/notice_category/recruitment/",
+      "group": "State Govt",
+      "state": "Telangana",
+      "priority": 2,
+      "why": "District Medical & Health Officer NHM contract posts (MLHP/MO, Palle Dawakhana)"
     }
   ]
 }
