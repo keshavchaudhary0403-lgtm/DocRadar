@@ -3786,6 +3786,31 @@
       "requirements": {}
     },
     {
+      "id": "esis-mulund-mo-contract-walkin-2026-12-09",
+      "title": "Medical Officer (contract) – 3 posts, walk-in",
+      "org": "ESI Society Hospital, Mulund (Maharashtra State ESI Society)",
+      "category": "mo",
+      "location": "Mulund, Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 3,
+      "salary": "₹75,000/month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-09",
+      "eventDate": "2026-12-09",
+      "eligibility": "after-internship",
+      "eligibilityNote": "New round (27 sanctioned, 24 filled, 3 vacant). MBBS degree from a recognised university; upper age limit 69 on the interview date. Posts: 1 UR, 1 OBC, 1 NT. Walk-in 9 Dec 2026, 11:00 AM–1:00 PM at ESI Society Hospital, Mulund (W); fill the form attached to the advertisement and bring originals, two sets of photocopies, registration certificate with valid renewal and two photos. 11-month contract; professional indemnity policy required within 7 days of joining. The same notice also has 1 SR and 1 part-time specialist post in ENT (PG required).",
+      "officialUrl": "https://esic.gov.in/recruitments",
+      "noticePdf": "https://esic.gov.in/attachments/recruitmentfile/Walk_In_Interview_for_appointment_of_contractual_part_time_specialist_Senior_Resident_and_Medical_Officer_on_contract_basis_in_ESI_Society_Hospital_Mulund_1796363382.pdf",
+      "sourceUrl": "https://esic.gov.in/recruitments",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 69,
+        "ageOn": "2026-12-09"
+      }
+    },
+    {
       "id": "gkciet-malda-mo-2026-12-09",
       "title": "Medical Officer (part-time contract) – 1 post",
       "org": "Ghani Khan Choudhury Institute of Engineering & Technology (GKCIET)",
@@ -3893,12 +3918,12 @@
       "lastDate": "2026-12-09",
       "eventDate": "2026-12-09",
       "eligibility": "after-internship",
-      "eligibilityNote": "Cir. Memo No. A2/1589/2026 dated 03-12-2026 (per aggregator): MBBS; 4 hours/day, 11-month contract. Walk-in 9 Dec 2026, 11:00 AM at Dr N.T.R. College of Food Science & Technology, Bapatla, with bio-data, certificate copies, originals and a photo. Unverified: the ANGRAU PDF could not be opened from the cloud (connection reset).",
+      "eligibilityNote": "Cir. Memo No. A2/1589/2026 dated 03-12-2026: MBBS; 4 hours/day, 11-month contract, purely temporary. Walk-in 9 Dec 2026, 11:00 AM at Dr N.T.R. College of Food Science & Technology, Bapatla, with bio-data, certificate copies, originals and a passport-size photo. No TA/DA.",
       "officialUrl": "https://angrau.ac.in/",
       "noticePdf": "https://angrau.ac.in/UPLOADS/CareersPDFs/WII_MOfficer_CFST_BPT.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/angrau-part-time-medical-officer-recruitment-2026-3087381",
       "addedOn": "2026-12-04",
-      "verified": false,
+      "verified": true,
       "requirements": {}
     },
     {
@@ -4715,6 +4740,31 @@
       }
     },
     {
+      "id": "jipmer-prs1-medical-vrdl-2026-12-21",
+      "title": "Project Research Scientist-I (Medical), DHR VRDL project, Microbiology – 1 post",
+      "org": "JIPMER, Puducherry",
+      "category": "other",
+      "location": "Puducherry, Puducherry",
+      "state": "Puducherry",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA per month (consolidated)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-21",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt JIP/MICRO/Recruit/2026/7 dated 27.11.2026, DHR project 'Establishment of Regional Level Viral Research and Diagnostic Laboratory', Dept. of Microbiology; 1 year. Essential: MBBS/BDS/B.V.Sc recognised by MCI/DCI/VCI (BDS/B.V.Sc with one year's experience); MD preferred. Maximum age 35 on the last date, relaxation per GoI rules. Apply only through the Google Form linked in the notice by 4:30 PM, 21 Dec 2026; written test (80 marks, MBBS level) and interview (20 marks).",
+      "officialUrl": "https://jipmer.edu.in/announcement/recruitment-post-project-research-scientist-i-medical-1no-project-%E2%80%9Cestablishment",
+      "noticePdf": "https://jipmer.edu.in/sites/default/files/VRDL%20Recurit%20Project%20Research%20Scientist%20I%20%28Medical%29%20-1no.pdf",
+      "sourceUrl": "https://jipmer.edu.in/announcement/recruitment-post-project-research-scientist-i-medical-1no-project-%E2%80%9Cestablishment",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-21",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "thsti-jr-obg-garbhini-walkin-2026-12-21",
       "title": "Junior Resident (Obs & Gynae), GARBHINI project – 1 post, walk-in",
       "org": "BRIC-Translational Health Science and Technology Institute (THSTI)",
@@ -4737,6 +4787,35 @@
         "registration": "any",
         "maxAge": 35,
         "ageOn": "2026-12-21",
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "dhfws-purulia-nhm-mo-2026-12-22",
+      "title": "Medical Officer (NUHM 2, XV-FC 2) – NHM contract, 4 posts",
+      "org": "District Health & FW Samiti, Purulia (CMOH Purulia, NHM)",
+      "category": "mo",
+      "location": "Purulia, West Bengal",
+      "state": "West Bengal",
+      "posts": 4,
+      "salary": "₹60,000/month consolidated",
+      "mode": "Apply online",
+      "lastDate": "2026-12-22",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Memo CMOH/Samiti/1105 dated 03.12.2026. MBBS with one year's compulsory internship, registered with the West Bengal Medical Council; maximum age 40 on 01.04.2026 (relaxation per WB rules); permanent West Bengal resident who knows the local language. Posts: MO (NUHM) 2 (SC 1, EWS 1), MO (XV-FC) 2 (SC 1, UR 1). Apply online on wbhealth.gov.in (Online Recruitment) from 10:00 AM 8 Dec; online registration closes 22 Dec, applications 23 Dec 2026. Selection: MBBS marks 85 + interview 15.",
+      "officialUrl": "https://www.wbhealth.gov.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17963009378009.pdf",
+      "sourceUrl": "https://www.mysarkarinaukri.com/find/district-health-family-welfare-samiti-jobs/170882",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "councils": [
+          "West Bengal Medical Council"
+        ],
+        "maxAge": 40,
+        "ageOn": "2026-04-01",
         "ageRelax": true
       }
     },
@@ -5487,5 +5566,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-04T01:53:15.778Z"
+  "updatedAt": "2026-12-04T08:08:57.744Z"
 }
