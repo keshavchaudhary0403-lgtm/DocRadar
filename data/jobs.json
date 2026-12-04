@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -3735,6 +3735,57 @@
       }
     },
     {
+      "id": "svbph-delhi-jr-adhoc-walkin-2026-12-08",
+      "title": "Junior Resident (MBBS, ad hoc 89 days) – 1 post, walk-in",
+      "org": "Sardar Vallabh Bhai Patel Hospital (SVBPH), East Patel Nagar, Govt of NCT of Delhi",
+      "category": "jr",
+      "location": "East Patel Nagar, Delhi",
+      "state": "Delhi",
+      "posts": 1,
+      "salary": "₹56,100 basic + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-08",
+      "eventDate": "2026-12-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "1 post (Gen). MBBS with internship completed by the interview date and not more than 2 years before it; FMGs must have cleared FMGE; must not have done one year of JR. Valid Delhi Medical Council registration on the interview date (DMC acknowledgement slip not accepted). Age up to 30 on interview date, relaxable to 40 if candidates are short. Submit form with self-attested documents 9:00–10:30 AM, Conference Hall, 2nd floor, Administration Block. Same notice also has 1 SR (Surgery) post needing PG.",
+      "officialUrl": "https://health.delhi.gov.in/vacancy",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsvpb_7.pdf",
+      "sourceUrl": "https://health.delhi.gov.in/vacancy",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 30,
+        "ageOn": "2026-12-08",
+        "ageRelax": false
+      }
+    },
+    {
+      "id": "echs-chaf-bangalore-mo-2026-12-08",
+      "title": "Medical Officer, ECHS Polyclinic Bangalore (Urban) (contract) – 1 post",
+      "org": "Station HQ ECHS, Command Hospital Air Force Bangalore",
+      "category": "mo",
+      "location": "Bengaluru, Karnataka",
+      "state": "Karnataka",
+      "posts": 1,
+      "salary": "₹95,000/month (fixed)",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-08",
+      "eventDate": "2026-12-11",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Contract up to 31 Mar 2027. Qualifications per the ECHS website (MO: MBBS with experience); ex-servicemen preferred. Submit the application with self-attested copies by hand (0800–1600h, Mon–Sat) or Regd/Speed Post to SO, Stn HQ ECHS, C/O Command Hospital Air Force, Agram Post, Cambridge Road, Bangalore 560007 by close of work on 8 Dec 2026. Shortlisted candidates are called for interview on 11 Dec 2026 at 10:00 AM.",
+      "officialUrl": "https://www.echs.gov.in",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/CCE_009600.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-it-network-technician-medical-officer-3087101",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {}
+    },
+    {
       "id": "gkciet-malda-mo-2026-12-09",
       "title": "Medical Officer (part-time contract) – 1 post",
       "org": "Ghani Khan Choudhury Institute of Engineering & Technology (GKCIET)",
@@ -3828,6 +3879,27 @@
         "ageOn": "2026-12-09",
         "ageRelax": true
       }
+    },
+    {
+      "id": "angrau-bapatla-part-time-mo-walkin-2026-12-09",
+      "title": "Part-time Medical Officer – 1 post, walk-in",
+      "org": "Acharya N.G. Ranga Agricultural University (ANGRAU) – Dr N.T.R. College of Food Science & Technology, Bapatla",
+      "category": "mo",
+      "location": "Bapatla, Andhra Pradesh",
+      "state": "Andhra Pradesh",
+      "posts": 1,
+      "salary": "₹25,000/month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-09",
+      "eventDate": "2026-12-09",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Cir. Memo No. A2/1589/2026 dated 03-12-2026 (per aggregator): MBBS; 4 hours/day, 11-month contract. Walk-in 9 Dec 2026, 11:00 AM at Dr N.T.R. College of Food Science & Technology, Bapatla, with bio-data, certificate copies, originals and a photo. Unverified: the ANGRAU PDF could not be opened from the cloud (connection reset).",
+      "officialUrl": "https://angrau.ac.in/",
+      "noticePdf": "https://angrau.ac.in/UPLOADS/CareersPDFs/WII_MOfficer_CFST_BPT.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/angrau-part-time-medical-officer-recruitment-2026-3087381",
+      "addedOn": "2026-12-04",
+      "verified": false,
+      "requirements": {}
     },
     {
       "id": "icmr-nirwh-mrhru-vani-prs2-medical-2026-12-10",
@@ -4244,6 +4316,33 @@
       }
     },
     {
+      "id": "kcgmc-karnal-jr-2026-12-14",
+      "title": "Junior Resident (6-month tenure, Jan–Jun 2027) – 20 posts",
+      "org": "Kalpana Chawla Government Medical College (KCGMC), Karnal",
+      "category": "jr",
+      "location": "Karnal, Haryana",
+      "state": "Haryana",
+      "posts": 20,
+      "salary": null,
+      "mode": "Apply offline",
+      "lastDate": "2026-12-14",
+      "eventDate": "2026-12-17",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt. No. KCGMC/JR/01/2027 dated 03.12.2026: JR posts in various departments for 01.01.2027–30.06.2027 (MBBS/BDS). Internship must be completed by 14.12.2026; permanent registration with Haryana Medical Council, or an affidavit/NOC and proof of applying for HMC registration. Age 22–45 on the closing date (relaxation for Haryana domiciles only). Selection on MBBS marks. Submit the prescribed form with documents and fee (₹500; ₹250 women; ₹125 Haryana SC/BC) at the R&D Branch by 5 PM on 14.12.2026; counselling 17.12.2026 at 9 AM in the Director's office. ₹25,000 refundable security at joining. Pay as per Haryana Govt.",
+      "officialUrl": "https://kcgmc.edu.in/Tender/Advertisement",
+      "noticePdf": "https://kcgmc.edu.in/KCGMCEnglishAttch/11008.pdf",
+      "sourceUrl": "https://kcgmc.edu.in/Tender/Advertisement",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "2026-12-14",
+        "registration": "permanent",
+        "maxAge": 45,
+        "ageOn": "2026-12-14",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "gims-greater-noida-vrdl-prs1-medical-2026-11-30",
       "title": "Project Research Scientist-I (Medical), VRDL – 1 post",
       "org": "Government Institute of Medical Sciences (GIMS), Greater Noida",
@@ -4517,6 +4616,131 @@
       }
     },
     {
+      "id": "mvh-delhi-jr-mbbs-adhoc-walkin-2026-12-16",
+      "title": "Junior Resident (MBBS, ad hoc 89 days) – 6 posts, walk-in",
+      "org": "Maharishi Valmiki Hospital, Pooth Khurd (Delhi Govt)",
+      "category": "jr",
+      "location": "Pooth Khurd, Delhi",
+      "state": "Delhi",
+      "posts": 6,
+      "salary": "₹56,100 basic (Pay Matrix Level 10) + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice F.1(3-iii)/36/MVH/2026: 6 vacancies (SC 4, ST 1, EWS 1; may vary), ad hoc for 89 days. MBBS with internship completed not before 2 years of the interview date, Delhi Medical Council registration, not already done 1 year of JR in a govt hospital. Age 30 (OBC 33, SC/ST 35) on the interview day; relaxed provisions (age 40, PG doctors) only if fresh candidates unavailable. Report 10:00 AM on 16 Dec 2026 (no entry after 11:30 AM) with the attached form, originals and copies; hostel compulsory.",
+      "officialUrl": "https://health.delhi.gov.in",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wmvh_31.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/mvh-junior-resident-mbbs-recruitment-2026-3087388",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 30,
+        "ageOn": "2026-12-16",
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "cmo-hamirpur-nhm-mo-walkin-2026-12-16",
+      "title": "Female MO / MO (NUHM PM-ABHIM) / EMO / Blood Service MO (NHM contract) – 10 posts, walk-in",
+      "org": "Office of the Chief Medical Officer, Hamirpur (NHM Uttar Pradesh)",
+      "category": "mo",
+      "location": "Hamirpur, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 10,
+      "salary": "₹1,00,000/month (MO PM-ABHIM: ₹80,000 + ₹20,000 PBI)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt C.M.O./N.H.M./Chikitsak/Vigyapan/2026-27/6789 dated 03-12-2026: Female Medical Officer (maternal health, CMO office) 5; Medical Officer NUHM PM-ABHIM 2; EMO at District Hospital 2; Blood Service MO at District Hospital 1. MBBS with medical council registration; experience preferred. Max age 65 on the advert date. Walk-in 16 Dec 2026, 11 AM–2 PM at the CMO office, Hamirpur, with bio-data, originals, registration, 2 photos and one set of self-attested copies; contract for one financial year.",
+      "officialUrl": "https://hamirpur.nic.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3115f89503138416a242f40fb7d7f338e/uploads/2026/12/17962925048433.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/cmo-hamirpur-recruitment-2026-medical-officer-emo-3087279",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "maxAge": 65,
+        "ageOn": "2026-12-03"
+      }
+    },
+    {
+      "id": "sctimst-scientist-c-medical-hta-2026-12-16",
+      "title": "Scientist C (Medical/Non-Medical), DHR Health Technology Assessment project – 1 post",
+      "org": "Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST)",
+      "category": "other",
+      "location": "Thiruvananthapuram, Kerala",
+      "state": "Kerala",
+      "posts": 1,
+      "salary": "₹67,000/month + 18% HRA",
+      "mode": "Apply online",
+      "lastDate": "2026-12-16",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt R&P Cell/48/5355/SCTIMST/2026 for DHR 'Regional Resource Centre for Health Technology Assessment' (P-5355). MBBS with 6 years' experience in epidemiology/evidence synthesis/HTA-related work (or PG diploma + 5 yrs, MD/MS/DNB/MPH + 4 yrs research). Max age 40 on 01.12.2026 (up to 5 years' relaxation for govt research experience). Apply online by 16.12.2026, 5:00 PM.",
+      "officialUrl": "https://www.sctimst.ac.in/Recruitment/",
+      "noticePdf": "https://www.sctimst.ac.in/Recruitment/RESOURCES/H_2026-27_2865.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/sctimst-scientist-c-recruitment-2026-3087198",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40,
+        "ageOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "apex-sawai-madhopur-rmo-dec-2026",
+      "title": "Resident Medical Officer – full-time",
+      "org": "Apex Ranthambore Sevika Hospital (Apex Hospitals)",
+      "category": "private",
+      "location": "Sawai Madhopur, Rajasthan",
+      "state": "Rajasthan",
+      "posts": null,
+      "salary": null,
+      "mode": "Apply online",
+      "lastDate": "2026-12-18",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with valid medical council registration; prior hospital experience preferred but not required. Listing posted 3 Dec 2026; apply via the hospital's job posting (LinkedIn). Not confirmed on an official hospital page.",
+      "sourceUrl": "https://meditechnika.org/medical-officer-job-apex-hospitals-sawai-madhopur/",
+      "addedOn": "2026-12-04",
+      "verified": false,
+      "requirements": {
+        "registration": "any"
+      }
+    },
+    {
+      "id": "thsti-jr-obg-garbhini-walkin-2026-12-21",
+      "title": "Junior Resident (Obs & Gynae), GARBHINI project – 1 post, walk-in",
+      "org": "BRIC-Translational Health Science and Technology Institute (THSTI)",
+      "category": "jr",
+      "location": "Gurugram, Haryana",
+      "state": "Haryana",
+      "posts": 1,
+      "salary": "₹75,000/month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Recruitment Notice THS/RN/26/2026 (3 Dec 2026): MBBS from an MCI/NMC-recognised university, registered with a State Medical Council; one year's ObG/Paediatrics experience desirable. Max age 35 on the interview date (standard relaxations). Work at Civil Hospital, Sector-10, Gurugram (GARBHINI Phase-II project, roster duties). Walk-in 21 Dec 2026, 9:00 AM at THSTI, NCR Biotech Science Cluster, Faridabad.",
+      "officialUrl": "https://www.thsti.res.in",
+      "noticePdf": "https://thsti.res.in/public/upload/news/1796294488img.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/bric-thsti-recruitment-2026-junior-resident-consultant-3087323",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 35,
+        "ageOn": "2026-12-21",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "aiims-delhi-prs2-medical-rpc-retinoblastoma-2026-12-23",
       "title": "Project Research Scientist-II (Medical), ICMR retinoblastoma project – 1 post",
       "org": "AIIMS New Delhi (Dr. R.P. Centre for Ophthalmic Sciences)",
@@ -4668,6 +4892,29 @@
       "verified": false
     },
     {
+      "id": "echs-pulgaon-mo-amravati-wardha-2026-12-30",
+      "title": "Medical Officer, ECHS Polyclinics Amravati & Wardha (contract) – 2 posts",
+      "org": "ECHS, Station HQ (ECHS Cell) CAD Pulgaon",
+      "category": "mo",
+      "location": "Amravati, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 2,
+      "salary": "₹95,000/month (retired govt staff: last pay minus pension)",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-30",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Medical Officer: MBBS with 3 years' experience after internship; PG in Medicine/Surgery preferred; max age 66; one-year contract, renewable. Posts at ECHS Polyclinics Amravati (1) and Wardha (1). Send the ECHS application form with self-attested copies to OIC, Stn HQ (ECHS Cell), CAD Pulgaon, Teh Deoli, Distt Wardha 442303 by 12:00 noon on 30 Dec 2026 (no email applications); interview date by phone/email. Selected MOs do 10 days' unpaid on-the-job training.",
+      "officialUrl": "https://www.echs.gov.in/",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/PUBLICATION%20OF%20ADVERTISEMENT%20NOTICE%20DAINIK%20BHASKAR_removed.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/echs-pulgaon-recruitment-2026-3087202",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {
+        "maxAge": 66
+      }
+    },
+    {
       "id": "nfl-bathinda-doctor-contract-2026-12-31",
       "title": "Doctor (contract, full-time) – 2 posts",
       "org": "National Fertilizers Limited (NFL) – Bathinda Unit",
@@ -4795,6 +5042,27 @@
       "sourceUrl": "https://www.drlogy.com/jobs/hyderabad/duty-medical-officer-6958",
       "addedOn": "2026-11-12",
       "verified": false
+    },
+    {
+      "id": "echs-shimla-mo-2027-01-15",
+      "title": "Medical Officer – 1 post, ECHS Polyclinic Shimla",
+      "org": "ECHS Cell, Station HQ Shimla",
+      "category": "mo",
+      "location": "Shimla, Himachal Pradesh",
+      "state": "Himachal Pradesh",
+      "posts": 1,
+      "salary": "₹95,000/month fixed",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with minimum 3 years' experience after internship (additional qualification in Medicine/Surgery preferred). Contract for one year (ESM) / 11 months (civilians). Application in duplicate on the ECHS format to OIC ECHS Cell, Stn HQ Shimla by 15 Jan 2027. Preference to ex-servicemen. Advertised in Times of India, Chandigarh, 20 Nov 2026.",
+      "officialUrl": "https://www.echs.gov.in/advertisement.php",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/Screenshot_3-12-2026_113941_.pdf",
+      "sourceUrl": "https://www.echs.gov.in/advertisement.php",
+      "addedOn": "2026-12-04",
+      "verified": true,
+      "requirements": {}
     },
     {
       "id": "upsc-cms-2027",
@@ -4987,7 +5255,7 @@
       "lastDate": null,
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "NHM Uttarakhand holds walk-in interviews for Medical Officers and Specialists on the second Friday of each month at the Office of the Mission Director, Danda Lakhond, Sahastradhara Road, Dehradun; the latest was on 13 Nov 2026 and the next date (expected 11 Dec 2026) has not been notified yet. The vacancy list dated 12-11-2026 shows 16 MO posts (SNCU 9, NPCDCS 4, DEIC 1, NUHM 1, Skill Lab 1) in Chamoli, Bageshwar, Nainital, Pauri, Rudraprayag, Uttarkashi, Almora, Haridwar and Pithoragarh; vacancies may change on the interview day. Registration with the Uttarakhand Medical Council is mandatory; the application form is submitted on the day of the interview.",
+      "eligibilityNote": "NHM Uttarakhand holds walk-in interviews for Medical Officers and Specialists on the second Friday of each month at the Office of the Mission Director, Danda Lakhond, Sahastradhara Road, Dehradun; the latest was on 13 Nov 2026. A notice dated 03 Dec 2026 says the next interview has been postponed for now; a new date has not been announced. The vacancy list dated 12-11-2026 shows 16 MO posts (SNCU 9, NPCDCS 4, DEIC 1, NUHM 1, Skill Lab 1) in Chamoli, Bageshwar, Nainital, Pauri, Rudraprayag, Uttarkashi, Almora, Haridwar and Pithoragarh; vacancies may change on the interview day. Registration with the Uttarakhand Medical Council is mandatory; the application form is submitted on the day of the interview.",
       "officialUrl": "https://nhm.uk.gov.in/notice-category/recruitments/",
       "noticePdf": "https://cdnbbsr.s3waas.gov.in/s37993e11204b215b27694b6f139e34ce8/uploads/2026/11/20261112421897206.pdf",
       "sourceUrl": "https://nhm.uk.gov.in/notice-category/recruitments/",
@@ -5219,5 +5487,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-03T08:11:32.403Z"
+  "updatedAt": "2026-12-04T01:53:15.778Z"
 }
