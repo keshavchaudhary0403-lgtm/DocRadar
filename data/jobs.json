@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -276,7 +276,7 @@
       "lastDate": "2026-11-16",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "MBBS (Allopathy); 1-year contract. Application with API sheet must reach the CEO, Tripura ESI Society, Shram Bhawan, Agartala by hand or post by 16 Nov; shortlisting by API, then DV and interview. Details from aggregator; official PDF not readable.",
+      "eligibilityNote": "MBBS (Allopathy); 1-year contract. Application with API sheet must reach the CEO, Tripura ESI Society, Shram Bhawan, Agartala by hand or post by 16 Nov; shortlisting by API, then DV and interview. Details from aggregator; official PDF not readable. Follow-up notice dated 01.12.2026 schedules the IMO interview on 9 Dec 2026 (report 10 AM, Labour Directorate, Shrama Bhavan, Agartala), apparently for those who applied under the 13.10.2026 EOI; official PDF (labour.tripura.gov.in/sites/default/files/2026-12/SCAN_0001.pdf) not reachable from the cloud.",
       "officialUrl": "https://labour.tripura.gov.in",
       "noticePdf": "https://tripura.gov.in/sites/default/files/EOI,2026.pdf",
       "sourceUrl": "https://www.mysarkarinaukri.com/find/employees-state-insurance-corporation-jobs/168546",
@@ -3585,6 +3585,32 @@
       }
     },
     {
+      "id": "ihbas-delhi-jr-adhoc-walkin-2026-12-07",
+      "title": "Junior Resident (ad hoc, 44 days) – 24 posts, walk-in",
+      "org": "Institute of Human Behaviour & Allied Sciences (IHBAS), Govt of NCT of Delhi",
+      "category": "jr",
+      "location": "Dilshad Garden, Delhi",
+      "state": "Delhi",
+      "posts": 24,
+      "salary": "Pay Level-10 (₹56,100–1,77,500) + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-07",
+      "eventDate": "2026-12-07",
+      "eligibility": "after-internship",
+      "eligibilityNote": "F.2/6112/2026/Estt./IHBAS: Neurology 10, Psychiatry 4, Neurosurgery 8, Neuro-anaesthesia 2. MBBS; candidates who completed internship before 7 Dec 2024 (more than 2 years) are not eligible. Upper age 30 (SC/ST +5, OBC +3, PwD +10). Delhi Medical Council registration certificate among enclosures. Fee ₹500 DD to 'Director, IHBAS' (SC/ST/PwD exempt). Application receipt and certificate verification 9–10 AM, Activity Room, Academic Block, IHBAS, Dilshad Garden.",
+      "officialUrl": "https://ihbas.delhi.gov.in/ihbas/walk-interview-post-junior-resident-various-departments-ihbas-adhoc-basis",
+      "noticePdf": "https://ihbas.delhi.gov.in/sites/default/files/ihbas/circulars-orders/adobe_scan_03_dec_2026.pdf",
+      "sourceUrl": "https://ihbas.delhi.gov.in/",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 30,
+        "ageOn": "2026-12-07",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "icar-crri-cuttack-consultant-mo-walkin-2026-12-08",
       "title": "Consultant Medical Officer (full-time, contract) – 1 post, walk-in",
       "org": "ICAR – Central Rice Research Institute (CRRI)",
@@ -3784,6 +3810,31 @@
       "addedOn": "2026-12-04",
       "verified": true,
       "requirements": {}
+    },
+    {
+      "id": "gmers-valsad-tutor-jr-microbiology-walkin-2026-12-08",
+      "title": "Tutor / Junior Resident (Microbiology) – 1 post, walk-in",
+      "org": "GMERS Medical College & Hospital, Valsad",
+      "category": "jr",
+      "location": "Valsad, Gujarat",
+      "state": "Gujarat",
+      "posts": 1,
+      "salary": null,
+      "mode": "Walk-in",
+      "lastDate": "2026-12-08",
+      "eventDate": "2026-12-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Walk-in Tuesday 08.12.2026 for SR/JR/Tutor posts; only 1 Tutor/JR post (Microbiology), the other 32 are Senior Resident. Submit the filled form (downloadable from gmersmcvalsad.com) at the college office 10:30 AM–12 noon; interview 12:30 PM. Bring original documents. Gujarat Medical Council registration mandatory.",
+      "officialUrl": "https://www.gmersmcvalsad.com/",
+      "noticePdf": "https://www.gmersmcvalsad.com/UploadedDocs/News/interview.pdf",
+      "sourceUrl": "https://www.gmersmcvalsad.com/",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Gujarat Medical Council"
+        ]
+      }
     },
     {
       "id": "esis-mulund-mo-contract-walkin-2026-12-09",
@@ -3998,6 +4049,33 @@
       }
     },
     {
+      "id": "shkm-gmc-nuh-jr-44-2026-12-10",
+      "title": "Junior Resident (contract, 6 months) – 44 posts",
+      "org": "S.H.K.M. Government Medical College, Nalhar (Nuh)",
+      "category": "jr",
+      "location": "Nalhar, Nuh, Haryana",
+      "state": "Haryana",
+      "posts": 44,
+      "salary": "₹56,100 + NPA + DA + other allowances",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-10",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt. No. SHKM/Rectt/2026/03, updated 04.12.2026. MBBS with internship completed by the closing date. Permanent registration with HMC, or with another council plus NOC and proof of applying to HMC (fresh Haryana graduates may submit an affidavit). Age 22–45 on the closing date; relaxation for Haryana domiciles only. Submit the prescribed form in person at the Receipt & Dispatch Branch, 04–10.12.2026, up to 5 PM. Fee ₹500 (women ₹250; Haryana SC/BC ₹125). Selection on merit; counselling schedule to follow on the website. ₹25,000 refundable security deposit at joining.",
+      "officialUrl": "https://gmcmewat.ac.in/Recruitment",
+      "noticePdf": "https://gmcmewat.ac.in/job/1796373928JR-Advt.%20new%20format%20Dec,%202026.pdf",
+      "sourceUrl": "https://gmcmewat.ac.in/Recruitment",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "permanent",
+        "maxAge": 45,
+        "ageOn": "2026-12-10",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "cuj-medical-officer-walkin-2026-12-11",
       "title": "Medical Officer (contract) – 1 post, walk-in",
       "org": "Central University of Jammu",
@@ -4147,6 +4225,82 @@
       }
     },
     {
+      "id": "hbchrc-muzaffarpur-prs1-medical-oral-cancer-walkin-2026-12-11",
+      "title": "Project Research Scientist-I (Medical), ICMR project – 1 post, walk-in",
+      "org": "Homi Bhabha Cancer Hospital & Research Centre, Muzaffarpur (Tata Memorial Centre)",
+      "category": "other",
+      "location": "Muzaffarpur, Bihar",
+      "state": "Bihar",
+      "posts": 1,
+      "salary": "₹73,700/month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. HBCH&RC/PROJECT/2026/P33 dated 04.12.2026; ICMR-funded oral cancer ctDNA project. Essential: MD/MDS, or MBBS/BDS with 1 year of clinical research experience. Age limit 40 on the interview date. Walk-in Friday 11.12.2026, 9–10 AM, HBCH&RC, Umanagar, Muzaffarpur; outstation candidates may request an online interview by emailing documents by 10.12.2026, 3 PM. Contract 6 months or project end.",
+      "officialUrl": "https://tmc.gov.in",
+      "noticePdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=fOFIGxTwBMnd0IKYLgtIZg==",
+      "sourceUrl": "https://www.freejobalert.com/articles/hbch-rc-project-research-scientist-i-medical-recruitment-2026-3087906",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40,
+        "ageOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "skims-srinagar-stipendiary-jr-2026-12-11",
+      "title": "Stipendiary Junior Resident (tenure, initially 6 months)",
+      "org": "Sher-i-Kashmir Institute of Medical Sciences (SKIMS), Soura",
+      "category": "jr",
+      "location": "Srinagar, Jammu and Kashmir",
+      "state": "Jammu and Kashmir",
+      "posts": null,
+      "salary": "Stipend and allowances as admissible under rules",
+      "mode": "Apply online",
+      "lastDate": "2026-12-11",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt. No. SIMS/ACAD/16 of 2026 dated 30.11.2026, against vacant and likely-to-be-vacant positions. MBBS, permanent J&K Medical Council registration, J&K domicile certificate and date-of-birth certificate, all issued before the last date. Age not more than 45 on the last date. Apply online on the SKIMS portal 02–11.12.2026 (4 PM); fee ₹1,000. Interview/written test date to be notified. Not open to those who already completed one year of JR at SKIMS Soura.",
+      "officialUrl": "https://www.skims.ac.in/index.php/-see-all-/61-annoucements/10934-engagement-as-stipendiary-junior-residents-against-vacant-positions.html",
+      "noticePdf": "https://www.skims.ac.in/images/Notices/2026/ADV_Junior_Residents.pdf",
+      "sourceUrl": "https://www.skims.ac.in/index.php/-see-all-/61-annoucements.html",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {
+        "registration": "permanent",
+        "councils": [
+          "Jammu and Kashmir Medical Council"
+        ],
+        "maxAge": 45,
+        "ageOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "hbch-varanasi-prs1-medical-gap-gb-2026-12-11",
+      "title": "Project Research Scientist-I (Medical), GAP-GB trial – 1 post",
+      "org": "Homi Bhabha Cancer Hospital & MPMMCC, Varanasi (Tata Memorial Centre)",
+      "category": "other",
+      "location": "Varanasi, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": "₹80,400/month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-11",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. HBCH/MPMMCC/PROJECT/2026/26 dated 04.12.2026; GAP-GB gallbladder cancer phase III trial. Eligibility MBBS/MVSc/BDS. Age limit 35 on the last date. Tenure 6 months, extendable. Apply via the Google Form linked in the notice by 11.12.2026, 5 PM; shortlisted candidates called for interview by email.",
+      "officialUrl": "https://tmc.gov.in/postmaster/Careers.aspx",
+      "noticePdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2741",
+      "sourceUrl": "https://tmc.gov.in/postmaster/Careers.aspx",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-11"
+      }
+    },
+    {
       "id": "afmc-pune-prs1-medical-icmr-2026-12-12",
       "title": "Project Research Scientist-I (Medical), ICMR extramural project – 1 post",
       "org": "Armed Forces Medical College (AFMC) – Department of Medical Research",
@@ -4264,6 +4418,27 @@
         "maxAge": 35,
         "ageRelax": true
       }
+    },
+    {
+      "id": "ds-solapur-contract-mo-walkin-2026-12-17",
+      "title": "Medical Officer (contract) – district/sub-district/rural hospitals, interview",
+      "org": "District Surgeon Office, District Hospital Solapur (Public Health Dept, Maharashtra)",
+      "category": "mo",
+      "location": "Solapur, Maharashtra",
+      "state": "Maharashtra",
+      "posts": null,
+      "salary": null,
+      "mode": "Apply offline",
+      "lastDate": "2026-12-13",
+      "eventDate": "2026-12-17",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice no. 12979/26 dated 01.12.2026 (Marathi). Contract Medical Officer posts vacant for December 2026 at rural hospitals, sub-district hospitals, District Hospital and Women & Newborn Hospital, Solapur; the same notice covers specialist posts. Qualification on the form: MBBS / MBBS PG / BAMS / BAMS PG with MMC/MCIM registration. Hand in applications at the District Surgeon office 09–13 Dec 2026; interview 17 Dec 2026, 11 AM, District Hospital, Gurunanak Chowk, Solapur, with original documents. Number of posts not stated.",
+      "officialUrl": "https://solapur.gov.in/",
+      "noticePdf": "https://cdnbbsr.s3waas.gov.in/s3186fb23a33995d91ce3c2212189178c8/uploads/2026/12/20261204297254201.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/district-surgeon-office-solapur-medical-officer-recruitment-2026-3087850",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {}
     },
     {
       "id": "aiims-jodhpur-project-coordinator-silicosis-walkin-2026-12-14",
@@ -4719,6 +4894,30 @@
       }
     },
     {
+      "id": "aiims-delhi-prs1-medical-obg-map-pe-2026-12-17",
+      "title": "Project Research Scientist-I (Medical), ICMR project MAP-PE (Obs & Gynae) – 1 post",
+      "org": "AIIMS New Delhi (Dept. of Obstetrics & Gynaecology)",
+      "category": "other",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 1,
+      "salary": "₹67,000 + 30% HRA (₹87,100/month)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-17",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Project MAP-PE (pre-eclampsia biomarkers), code I-2039; advertisement dated 02.12.2026 (re-advertised after the round that closed 17.11.2026). Essential MBBS/MVSc/BDS; desirable experience in data collection/field supervision. Age 35 (SC/ST +5, OBC +3). Initially 3 months, extendable. Email CV to jobrecruitmentaiims@gmail.com with post name and project code in the subject by 17.12.2026, 5 PM; interview intimated by email.",
+      "officialUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25291",
+      "noticePdf": "https://www.aiims.edu/images/pdf/recruitment/advertisement/gyne-4-12-26.pdf",
+      "sourceUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
+      }
+    },
+    {
       "id": "apex-sawai-madhopur-rmo-dec-2026",
       "title": "Resident Medical Officer – full-time",
       "org": "Apex Ranthambore Sevika Hospital (Apex Hospitals)",
@@ -5083,6 +5282,31 @@
       "verified": true,
       "requirements": {
         "maxAge": 40,
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "hwb-so-c-gdmo-advt-1-2026-2027-01-06",
+      "title": "Scientific Officer (C) – General Duty Medical Officer – 6 posts",
+      "org": "Heavy Water Board (HWB), Department of Atomic Energy",
+      "category": "mo",
+      "location": "Manuguru, Kota, Vadodara, Tuticorin, Talcher",
+      "state": "All India",
+      "posts": 6,
+      "salary": "Level 10, basic ₹56,100 + allowances + NPA",
+      "mode": "Apply online",
+      "lastDate": "2027-01-06",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. HWB/1/2026. Online applications open 07.12.2026 and close 06.01.2027 (via recruit.barc.gov.in). Posts: 6 (UR 4, SC 1, ST 1). Essential: MBBS from a recognised university, valid registration, and at least 1 year of institutional experience after MBBS; the mandatory internship does not count as experience. Age 18–35 on the closing date, relaxation as per rules. Selection by personal interview (MCQ screening possible). Posts at HWB plants in Manuguru, Kota, Vadodara, Tuticorin and Talcher.",
+      "officialUrl": "https://hwb.gov.in/recruitment-advertisement",
+      "noticePdf": "https://hwb.gov.in/sites/default/files/2026-12/hwb_advt._hwb-1-2026_04.12.2026_final_uploaded.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/hwb-recruitment-2027-medical-officer-nurse-3087814",
+      "addedOn": "2026-12-05",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2027-01-06",
         "ageRelax": true
       }
     },
@@ -5566,5 +5790,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-04T08:08:57.744Z"
+  "updatedAt": "2026-12-05T01:45:07.654Z"
 }
