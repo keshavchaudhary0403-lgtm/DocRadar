@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -3837,6 +3837,27 @@
       }
     },
     {
+      "id": "gmers-junagadh-jr-clinical-walkin-2026-12-08",
+      "title": "Junior Resident (clinical departments), walk-in",
+      "org": "GMERS Medical College & General Hospital, Junagadh",
+      "category": "jr",
+      "location": "Junagadh, Gujarat",
+      "state": "Gujarat",
+      "posts": null,
+      "salary": null,
+      "mode": "Walk-in",
+      "lastDate": "2026-12-08",
+      "eventDate": "2026-12-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Interview for Junior Resident in different clinical departments at GMERS General Hospital Junagadh on 08/12/2026, reporting 10:30–11:00 AM, Conference Room, Ground Floor, GMERS Medical College Junagadh. Eligibility as per NMC norms; the notice does not state the number of JR posts or the pay.",
+      "officialUrl": "https://www.gmersmcjunagadh.org/career",
+      "noticePdf": "https://www.gmersmcjunagadh.org/PDF/interview08-12-26.pdf",
+      "sourceUrl": "https://www.gmersmcjunagadh.org/",
+      "addedOn": "2026-12-06",
+      "verified": true,
+      "requirements": {}
+    },
+    {
       "id": "esis-mulund-mo-contract-walkin-2026-12-09",
       "title": "Medical Officer (contract) – 3 posts, walk-in",
       "org": "ESI Society Hospital, Mulund (Maharashtra State ESI Society)",
@@ -3976,6 +3997,31 @@
       "addedOn": "2026-12-04",
       "verified": true,
       "requirements": {}
+    },
+    {
+      "id": "scbmch-cuttack-icu-casualty-mo-tcc-2026-12-10",
+      "title": "ICU / Casualty Medical Officer, Trauma Care Centre (contract) – 3 posts",
+      "org": "S.C.B. Medical College & Hospital, Cuttack",
+      "category": "mo",
+      "location": "Cuttack, Odisha",
+      "state": "Odisha",
+      "posts": 3,
+      "salary": "₹55,000/month (3% yearly hike)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-10",
+      "eventDate": "2026-12-11",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with completed 1-year rotating internship; age not above 60 on 01.01.2026. Email the application in the prescribed format to scbsuperintendent@gmail.com by 10.12.2026, 5 PM; shortlisted candidates are called for the walk-in interview at the Superintendent's office on 11.12.2026 by 10:30 AM with original certificates. Selection on career marks (MBBS 40%, +2 20%, 10th 20%, interview 20%); non-practising post.",
+      "officialUrl": "https://scbmch.odisha.gov.in/",
+      "noticePdf": "https://scbmch.odisha.gov.in/storage/AcademicNotice/1796472064_advertisement-for-the-post-of-icu-casualty-medical-officer-for-tcc-scb-mch-kataka-through-contractual-basis.pdf",
+      "sourceUrl": "https://scbmch.odisha.gov.in/",
+      "addedOn": "2026-12-06",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "maxAge": 60,
+        "ageOn": "2026-01-01"
+      }
     },
     {
       "id": "icmr-nirwh-mrhru-vani-prs2-medical-2026-12-10",
@@ -4566,6 +4612,27 @@
         "ageOn": "2026-12-14",
         "ageRelax": true
       }
+    },
+    {
+      "id": "rgukt-nuzvid-rmo-2026-12-15",
+      "title": "Residential Medical Officer (contract) – 2 posts",
+      "org": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid Campus",
+      "category": "mo",
+      "location": "Nuzvid, Andhra Pradesh",
+      "state": "Andhra Pradesh",
+      "posts": 2,
+      "salary": "₹50,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with aggregate 60% marks from a recognised university; two years' hospital experience or a PG degree/diploma gets preference. Application with resume and certificate copies (3 sets each) must reach the Administrative Officer, RGUKT-Nuzvid Campus, Mylavaram Road, Nuzvid, Eluru District by post or in person by 15-12-2026, 5 PM; selection by interview. One-year contract, extendable; a flat may be provided subject to availability.",
+      "officialUrl": "https://rguktn.ac.in/",
+      "noticePdf": "https://rguktn.ac.in/careers/docs/Detailed_notification_RMO-05122026.pdf",
+      "sourceUrl": "https://rguktn.ac.in/",
+      "addedOn": "2026-12-06",
+      "verified": true,
+      "requirements": {}
     },
     {
       "id": "gims-greater-noida-vrdl-prs1-medical-2026-11-30",
@@ -5175,6 +5242,31 @@
       "sourceUrl": "https://www.drlogy.com/jobs/mumbai/casualty-medical-officer-5309",
       "addedOn": "2026-11-12",
       "verified": false
+    },
+    {
+      "id": "aniims-prs1-medical-tarang-ai-2026-12-30",
+      "title": "Project Research Scientist-I (Medical), ICMR TARANG-AI project – 1 post",
+      "org": "Andaman & Nicobar Islands Institute of Medical Sciences (ANIIMS)",
+      "category": "other",
+      "location": "Sri Vijaya Puram, Andaman and Nicobar Islands",
+      "state": "Andaman and Nicobar Islands",
+      "posts": 1,
+      "salary": "₹67,000 + HRA 10% per month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-30",
+      "eventDate": "2027-01-07",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS from an NMC-recognised institution with NMC/State Medical Council registration (BDS with MPH also eligible). Email the prescribed application form (attached to the notice dated 04-12-2026) by 30.12.2026; online interview on 07.01.2027 from 10 AM. Age reckoned on the last date of applications.",
+      "officialUrl": "https://aniims.andamannicobar.gov.in/php/recruitment.php",
+      "noticePdf": "https://aniims.andamannicobar.gov.in/uploads/notices/489605ade2197852d87b59a801753123.pdf",
+      "sourceUrl": "https://aniims.andamannicobar.gov.in/",
+      "addedOn": "2026-12-06",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-30",
+        "ageRelax": true
+      }
     },
     {
       "id": "fmri-gurugram-medical-officer-dec-2026",
@@ -5815,5 +5907,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-05T07:54:50.492Z"
+  "updatedAt": "2026-12-06T16:10:50.840Z"
 }
