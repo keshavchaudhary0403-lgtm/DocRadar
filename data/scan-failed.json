@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "total": 800,
- "ok": 545,
+ "ok": 548,
  "failed": [
   {
    "i": 1,
@@ -300,6 +300,14 @@
    "status": "503"
   },
   {
+   "i": 90,
+   "name": "NIT Arunachal Pradesh",
+   "url": "https://www.nitap.ac.in/notices/?type=RECRUITMENT",
+   "state": "Arunachal Pradesh",
+   "group": "Central Govt",
+   "status": "522"
+  },
+  {
    "i": 96,
    "name": "Northeast Frontier Railway",
    "url": "https://nfr.indianrailways.gov.in/offerings/vacancies",
@@ -410,6 +418,14 @@
    "state": "Haryana",
    "group": "Central Govt",
    "status": "503"
+  },
+  {
+   "i": 138,
+   "name": "NIT Hamirpur",
+   "url": "https://nith.ac.in/advertisement-recruitments",
+   "state": "Himachal Pradesh",
+   "group": "Central Govt",
+   "status": "500"
   },
   {
    "i": 142,
@@ -892,14 +908,6 @@
    "status": "503"
   },
   {
-   "i": 292,
-   "name": "Visva-Bharati",
-   "url": "https://www.visvabharati.ac.in/Recruitment.html",
-   "state": "West Bengal",
-   "group": "Central Govt",
-   "status": "503"
-  },
-  {
    "i": 293,
    "name": "ESIC Recruitment",
    "url": "https://www.esic.gov.in/recruitments",
@@ -1002,14 +1010,6 @@
    "state": "Andhra Pradesh",
    "group": "State Govt",
    "status": "503"
-  },
-  {
-   "i": 335,
-   "name": "Andhra Pradesh HMFW",
-   "url": "https://hmfw.ap.gov.in",
-   "state": "Andhra Pradesh",
-   "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 336,
@@ -1177,7 +1177,7 @@
    "url": "https://nhm.hp.gov.in",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 364,
@@ -1185,7 +1185,7 @@
    "url": "https://hppsc.hp.gov.in",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 366,
@@ -1193,7 +1193,7 @@
    "url": "https://jkpsc.nic.in",
    "state": "Jammu and Kashmir",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 368,
@@ -1201,7 +1201,7 @@
    "url": "https://jrhms.jharkhand.gov.in",
    "state": "Jharkhand",
    "group": "State Govt",
-   "status": "timeout"
+   "status": "503"
   },
   {
    "i": 370,
@@ -1217,7 +1217,7 @@
    "url": "https://nhm.karnataka.gov.in",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 372,
@@ -1225,7 +1225,7 @@
    "url": "https://kpsc.karnataka.gov.in/",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 380,
@@ -1481,7 +1481,7 @@
    "url": "https://gmcrajamahendravaram.ap.gov.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 442,
@@ -1489,23 +1489,7 @@
    "url": "https://gmcvizianagaram.ap.gov.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  {
-   "i": 443,
-   "name": "Govt Medical College Anantapur / GGH Anantapur (district portal notices)",
-   "url": "https://ananthapuramu.ap.gov.in/past-notices/recruitment/",
-   "state": "Andhra Pradesh",
-   "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  {
-   "i": 444,
-   "name": "Govt Medical College Kadapa / GGH Kadapa (district portal notices)",
-   "url": "https://kadapa.ap.gov.in/past-notices/recruitment/",
-   "state": "Andhra Pradesh",
-   "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 452,
@@ -1513,7 +1497,7 @@
    "url": "https://svimstpt.ap.nic.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 455,
@@ -1521,7 +1505,7 @@
    "url": "https://amch-dibrugarh.assam.gov.in",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 456,
@@ -1529,7 +1513,7 @@
    "url": "https://dhubri-mch.assam.gov.in/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 457,
@@ -1537,7 +1521,7 @@
    "url": "https://diphumch.assam.gov.in/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 458,
@@ -1545,7 +1529,7 @@
    "url": "https://bmch.assam.gov.in/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 459,
@@ -1553,7 +1537,7 @@
    "url": "https://gmch.assam.gov.in/document/recruitment",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 460,
@@ -1561,7 +1545,7 @@
    "url": "https://jorhatmch.assam.gov.in/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 461,
@@ -1569,7 +1553,7 @@
    "url": "https://kokrajharmch.assam.gov.in/",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 462,
@@ -1577,7 +1561,7 @@
    "url": "https://lakhimpur-mch.assam.gov.in/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 463,
@@ -1585,7 +1569,7 @@
    "url": "https://nagaonmch.assam.gov.in/index.php/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 464,
@@ -1593,7 +1577,7 @@
    "url": "https://nalbarimch.assam.gov.in/",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 465,
@@ -1601,7 +1585,7 @@
    "url": "https://pragjyotishpur-mch.assam.gov.in/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 466,
@@ -1609,7 +1593,7 @@
    "url": "https://silchar-mch.assam.gov.in/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 467,
@@ -1617,7 +1601,7 @@
    "url": "https://tezpur-mch.assam.gov.in/document/career",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 468,
@@ -1625,7 +1609,7 @@
    "url": "https://tinsukiamch.assam.gov.in/",
    "state": "Assam",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 476,
@@ -1649,7 +1633,7 @@
    "url": "http://gmersmchvadnagar.com/",
    "state": "Gujarat",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 497,
@@ -1657,7 +1641,7 @@
    "url": "https://www.gmersmcvalsad.com/",
    "state": "Gujarat",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 510,
@@ -2031,14 +2015,6 @@
    "i": 796,
    "name": "Pimpri Chinchwad MC – jobs (YCMH)",
    "url": "https://www.pcmcindia.gov.in/jobspcmc",
-   "state": "Maharashtra",
-   "group": "State Govt",
-   "status": "503"
-  },
-  {
-   "i": 797,
-   "name": "Nagpur Municipal Corporation",
-   "url": "https://www.nmcnagpur.gov.in/",
    "state": "Maharashtra",
    "group": "State Govt",
    "status": "503"
