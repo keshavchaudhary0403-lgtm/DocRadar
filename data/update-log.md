@@ -1,5 +1,10 @@
 # DocRadar update log
 
+## 2026-12-07 (catch-up)
+- New: 0 · Updated: 0
+- Sources: rescanned 252 failed from the morning · ok 216 · still failing 36: employmentnews.gov.in, natboard.edu.in, assamrifles.gov.in, careers.ntpc.co.in, bbmb.gov.in, powergrid.in, iocl.com, rpf.indianrailways.gov.in (404 on Upcoming.jsp), onlinevacancy.shipmin.nic.in, vizagport.com, nitap.ac.in, iitgn.ac.in, nirth.res.in, efluniversity.ac.in, aiimspatna.edu.in, state.bihar.gov.in (health), rajswasthya.nic.in, health.sikkim.gov.in, nhm.up.gov.in, dgmhup.gov.in, hrb.wb.gov.in, gitam.edu, gmcrajamahendravaram.ap.gov.in, gmcraigarh.edu.in, pgimsrohtak.ac.in, jnmc.edu, gmchsng.odisha.gov.in, kims.kiit.ac.in, srmmch.odisha.gov.in, smc.saveetha.com, llrmmedicalcollege.nic.in, jalpaigurimedicalcollege.com, thanecity.gov.in, sjmch.odisha.gov.in, fortishealthcare.com, in.indeed.com
+- Notes: notices opened and not added (closed, PG-only or not MBBS posts): CRPF GDMO walk-in 2 Dec (15 posts) and specialist walk-ins; Ramgarh Cantonment GDMO 12 Nov; NITRD MO (applications closed 30 Nov); ABVIMS-RML PRS-I DengiAll (re-advertised, closed 5 Dec); BPCL Kochi Refinery OHC MO (notice dated May 2023); Assam SACS ART/OST MO walk-ins 10–19 Nov; Goa DHS walk-ins (May/Jul/Aug; CARES coordinator needs MD); AIIMS Bhopal Tele-MANAS (psychiatrists); GMERS 8 Dec walk-in (faculty only; Valsad microbiology JR/Tutor already listed); hr.wbhealth S24 Parganas 1 Dec notice (nursing/AYUSH/support posts, no MBBS MO); AGMC Agartala VRDL RS-B (Medical) closed 27 Oct; AMCH Dibrugarh MO walk-ins (Mar/May); SVIMS MO notices closed; Tripura Tele-MANAS (counsellors); Haryana DMER link is GMC Jind faculty 2025; Medical College Kolkata psychiatry walk-in is from 2019.
+
 ## 2026-12-07
 - New: 0
 - Updated: 0 (re-checks matched existing entries: NHM Uttarakhand December MO interview postponed (already noted), AIIMS Raipur JR 9 posts left for the 16 Dec interview (already noted), DHFWS Purulia registration 22 Dec / applications 23 Dec (already noted))
