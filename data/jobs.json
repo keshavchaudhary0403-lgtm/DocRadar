@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -3476,15 +3476,16 @@
       "lastDate": "2026-12-06",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Notice No. AIIMS/NGP/DCM/2026/1047 dated 27.11.2026; CCRAS (AYUSH-DBT) TB trial, 6 months extendable. MBBS/BDS; public-health research experience preferred; max age 35. Upload Annexure-1 form and documents via Google Form by 06.12.2026; written test if needed, interview date by email. Unverified: notice read from an aggregator copy; not found on aiimsnagpur.edu.in.",
+      "eligibilityNote": "Notice No. AIIMS/NGP/DCM/2026/1047 dated 27.11.2026; CCRAS (AYUSH-DBT) TB trial, 6 months extendable. MBBS/BDS; public-health research experience preferred; max age 35 (SC/ST +5, OBC +3). Upload Annexure-1 form and documents via Google Form by 06.12.2026; written test if needed, interview date by email.",
       "officialUrl": "https://aiimsnagpur.edu.in/recruitment",
       "sourceUrl": "https://govtjobsalert.in/aiims-nagpur-project-research-scientist-recruitment-2026/",
       "addedOn": "2026-12-02",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 35,
         "ageRelax": true
-      }
+      },
+      "noticePdf": "https://aiimsnagpur.edu.in/upload/recruitment/Advt_AYUSH_TB_Trial_Community_Medicine_27112026.pdf"
     },
     {
       "id": "cusb-gaya-medical-officer-female-2026-12-07",
@@ -4372,6 +4373,35 @@
       }
     },
     {
+      "id": "rtrmh-delhi-jr-adhoc-walkin-2026-12-11",
+      "title": "Junior Resident (MBBS, ad hoc 89 days) – 2 posts, walk-in",
+      "org": "Rao Tula Ram Memorial Hospital (RTRMH), Jaffarpur, Govt of NCT of Delhi",
+      "category": "jr",
+      "location": "Jaffarpur, Delhi",
+      "state": "Delhi",
+      "posts": 2,
+      "salary": "₹56,100 basic (Pay Matrix Level 10, 7th CPC) + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Addendum (posted 06-12-2026) to Public Notice No. RTRMH/1/1/1/Estt(960)/Pt.File(03)/2025-26/3377 dated 29-06-2026: walk-in on 11-12-2026 for 2 JR posts (UR 1, EWS 1), ad hoc for 89 days, extendable up to 1 year in total. Per the base notice: MBBS, one-year rotatory internship/FMGE passed within 2 years before the interview date, Delhi Medical Council registration. Maximum age 30 (OBC 33, SC/ST 35) on the walk-in date. Report at Administrative Block, RTRMH, at 9:30 AM (registration closes 11:00 AM) with originals, one set of self-attested copies and two photos.",
+      "officialUrl": "https://health.delhi.gov.in/vacancy",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wrtrm_19.pdf",
+      "sourceUrl": "https://health.delhi.gov.in/vacancy",
+      "addedOn": "2026-12-08",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 30,
+        "ageOn": "2026-12-11",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "afmc-pune-prs1-medical-icmr-2026-12-12",
       "title": "Project Research Scientist-I (Medical), ICMR extramural project – 1 post",
       "org": "Armed Forces Medical College (AFMC) – Department of Medical Research",
@@ -4614,6 +4644,28 @@
       }
     },
     {
+      "id": "amu-jnmc-npcil-narora-mo-ehs-2026-12-14",
+      "title": "Medical Officer (EHS), NPCIL health survey project – 2 posts",
+      "org": "Dept. of Community Medicine, J.N. Medical College, Aligarh Muslim University",
+      "category": "other",
+      "location": "Narora (Bulandshahr), Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 2,
+      "salary": "₹3,500/day (max 24 working days/month)",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-14",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement No. 03/2026/CM: 12-month project post for an epidemiological health survey around Narora Atomic Power Station, Bulandshahr (clinical exams, BP/RBS, anthropometry, screening, referral). MBBS/BDS/AYUSH with valid council registration; Hindi essential; fieldwork required; no age limit or fee stated. Send form, CV and documents by post to the PI, Dept. of Community Medicine, JNMC, AMU, Aligarh – 202002, or by email, by 14.12.2026; shortlisted candidates called for interview. Unverified: amu.ac.in could not be opened from the cloud (TLS error); notice read from an aggregator's copy.",
+      "officialUrl": "https://www.amu.ac.in/department/community-medicine",
+      "sourceUrl": "https://govtjobsalert.in/amu-community-medicine-project-posts-recruitment-2026/",
+      "addedOn": "2026-12-08",
+      "verified": false,
+      "requirements": {
+        "registration": "any"
+      }
+    },
+    {
       "id": "rgukt-nuzvid-rmo-2026-12-15",
       "title": "Residential Medical Officer (contract) – 2 posts",
       "org": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid Campus",
@@ -4852,6 +4904,30 @@
       }
     },
     {
+      "id": "rims-imphal-jr-nonacad-48-2026-12-15",
+      "title": "Junior Resident (Non-Academic), Jan–Jun 2027 – 48 posts",
+      "org": "Regional Institute of Medical Sciences (RIMS), Imphal",
+      "category": "jr",
+      "location": "Imphal, Manipur",
+      "state": "Manipur",
+      "posts": 48,
+      "salary": "Pay Level 10 (7th CPC)",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notification No. HGEN/JR/1/2025-Gen (Hosp): 6-month posts (1 Jan–30 Jun 2027) in Cardiology, CTVS, Casualty & Trauma, Neurology, Neurosurgery, Nephrology, Paediatrics, Plastic Surgery, PMR, Psychiatry, Respiratory Medicine, Urology and Endocrinology. MBBS with internship completed, registered with Manipur Medical Council/MCI; not more than 1 year after internship completion as on the notification date. First preference to fresh RIMS Imphal graduates; remaining posts to others by MBBS marks (FMGE marks for foreign graduates). Application in the prescribed format to the Medical Superintendent office, RIMS Hospital, by 4:30 PM on 15.12.2026; interview list on rims.edu.in.",
+      "officialUrl": "https://rims.edu.in/",
+      "noticePdf": "https://rims.edu.in/rimsman/wp-content/uploads/Notice-JR-07-12-2026.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/rims-junior-residents-non-academic-recruitment-2026-3088258",
+      "addedOn": "2026-12-08",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "any"
+      }
+    },
+    {
       "id": "dshm-delhi-pmabhim-mo-300-2026-12-16",
       "title": "Medical Officer (PM-ABHIM, contract) – 300 posts",
       "org": "Delhi State Health Mission (State Health Society Delhi)",
@@ -5054,6 +5130,30 @@
       }
     },
     {
+      "id": "pgimer-prs1-medical-cardiology-sbrt-vt-2026-12-19",
+      "title": "Project Research Scientist-I (Medical), ICMR SBRT-for-VT project (Cardiology) – 1 post",
+      "org": "PGIMER Chandigarh (Dept. of Cardiology, Advanced Cardiac Centre)",
+      "category": "other",
+      "location": "Chandigarh, Chandigarh",
+      "state": "Chandigarh",
+      "posts": 1,
+      "salary": null,
+      "mode": "Apply offline",
+      "lastDate": "2026-12-19",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "ICMR-funded project on stereotactic body radiation therapy for scar-related recurrent ventricular tachycardia; temporary, project runs to 09.02.2028. Essential: MBBS / M.Sc. Biomedical/Radiology/Radiation Oncology; desirable DM Cardiology or MD Medicine. Age up to 35 on the closing date (relaxation as per ICMR/PGIMER rules). Submit the application in the prescribed format to Room 3004, Office of Cardiology, Advanced Cardiac Centre, PGIMER by 19 Dec 2026, 4:00 PM; shortlisted candidates get an interview slot by email. Pay as per ICMR norms. Not confirmed on PGIMER's own notice yet.",
+      "officialUrl": "https://pgimer.edu.in/",
+      "sourceUrl": "https://meditechnika.org/pgimer-career-project-research-scientist-2026/",
+      "addedOn": "2026-12-08",
+      "verified": false,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-19",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "jipmer-prs1-medical-vrdl-2026-12-21",
       "title": "Project Research Scientist-I (Medical), DHR VRDL project, Microbiology – 1 post",
       "org": "JIPMER, Puducherry",
@@ -5157,6 +5257,32 @@
       }
     },
     {
+      "id": "sail-dsp-durgapur-gdmo-consultant-walkin-2026-12-23",
+      "title": "Consultant – General Duty Medical Officer (GDMO, contract) – 4 posts, walk-in",
+      "org": "SAIL – Durgapur Steel Plant (DSP)",
+      "category": "mo",
+      "location": "Durgapur, West Bengal",
+      "state": "West Bengal",
+      "posts": 4,
+      "salary": "₹90,000/month consolidated (MBBS GDMO)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-23",
+      "eventDate": "2026-12-22",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. DSP/PERS-NW/RECTT/CONS_DMD/2026/2448 dated 07.12.2026: GDMO posts UR 2, SC 1, OBC-NCL 1 (also 1 GDMO-Dental and 7 specialist posts needing PG). MBBS with MCI/NMC/SMC registration; no experience stated for GDMO (relevant experience preferred). Upper age 69 on 07.12.2026; 1-year engagement, extendable up to 3 years; private practice allowed outside duty hours. Walk-in 22 and 23 Dec 2026, reporting 10 AM–1 PM, Office of CMO I/c (M&HS), DSP Main Hospital, Durgapur, with Annexure-A form and Annexure-B undertaking. Ex-SAIL/VRS employees not considered.",
+      "officialUrl": "https://sailcareers.com",
+      "noticePdf": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/sail-dsp-recruitment-2026-consultant-gdmo-gdmo-dental-specialist-3088372",
+      "addedOn": "2026-12-08",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 69,
+        "ageOn": "2026-12-07",
+        "internshipBy": "eventDate"
+      }
+    },
+    {
       "id": "opsc-imo-esi-odisha-58-2026-12-24",
       "title": "Insurance Medical Officer (ESI Scheme, Odisha) – 58 posts",
       "org": "Odisha Public Service Commission (OPSC)",
@@ -5182,6 +5308,34 @@
         ],
         "maxAge": 42,
         "ageOn": "2026-01-01",
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "mcd-kasturba-jr-walkin-2026-12-24",
+      "title": "Junior Resident (6 months, extendable to 1 year) – 6 posts, walk-in",
+      "org": "Kasturba Hospital, Municipal Corporation of Delhi (MCD)",
+      "category": "jr",
+      "location": "Daryaganj, New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 6,
+      "salary": "Pay Matrix Level 10 + usual allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-24",
+      "eventDate": "2026-12-24",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice No. CMO (Admin)/KH/2026/893: posts in Pediatrics, Medicine & Anaesthesia (UR 3, OBC 2, SC 1). MBBS from an MCI/NMC-recognised institution; internship completed before joining and not earlier than two years before the last date; valid DMC registration. Age up to 40 (OBC 43, SC/ST 45; PwD +10) on interview day. Submit the application (Performa I & II) with documents on 24.12.2026, 9–11 AM, at the Medical Superintendent's office; fee DD ₹1,000 (SC/ST ₹500, PwD exempt) to 'Commissioner, MCD'. Total JR tenure normally max 1 year (those with 1 year considered only after fresh candidates).",
+      "officialUrl": "https://mcdonline.nic.in/",
+      "noticePdf": "https://mcdonline.nic.in/portal/downloadFile/walk_in_interview_for_the_post_of_junior_residents_for_a_period_of_six_months_extendadle_further_for_six_months_in_kh_mcd_2612070513321232.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/mcd-kasturba-hospital-junior-resident-recruitment-2026-3088510",
+      "addedOn": "2026-12-08",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 40,
+        "ageOn": "2026-12-24",
         "ageRelax": true
       }
     },
@@ -5249,6 +5403,30 @@
       "verified": false
     },
     {
+      "id": "vmsbutu-dehradun-university-doctor-2026-12-26",
+      "title": "Doctor, University Dispensary (contract, 2 hrs/day) – 1 post",
+      "org": "Veer Madho Singh Bhandari Uttarakhand Technical University (VMSBUTU)",
+      "category": "mo",
+      "location": "Dehradun, Uttarakhand",
+      "state": "Uttarakhand",
+      "posts": 1,
+      "salary": "₹40,000/month fixed",
+      "mode": "Apply online",
+      "lastDate": "2026-12-26",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. 3088/2026 dated 05.12.2026: MBBS with one-year rotating internship and valid MCI/State Medical Council registration plus at least 3 years' experience in a recognised hospital (or PG Diploma + 1 year, or MD/MS). Visit the university dispensary 2 hours a day and be on call for emergencies. Age limit 60. Initially 1 year, extendable by 1 more. Apply online via uktech.ac.in recruitment page by 26 Dec 2026; fee ₹1,000.",
+      "officialUrl": "https://www.uktech.ac.in/en/page/recruitments",
+      "noticePdf": "https://www.uktech.ac.in/downloadmedia/siteContent/202612071814453698Advertisement_07122026.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/vmsbutu-recruitment-2026-consultant-nurse-3088538",
+      "addedOn": "2026-12-08",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 60
+      }
+    },
+    {
       "id": "wockhardt-mumbai-casualty-mo-dec-2026",
       "title": "Casualty Medical Officer – 1 post",
       "org": "Wockhardt Hospitals",
@@ -5265,6 +5443,29 @@
       "sourceUrl": "https://www.drlogy.com/jobs/mumbai/casualty-medical-officer-5309",
       "addedOn": "2026-11-12",
       "verified": false
+    },
+    {
+      "id": "echs-clement-town-mo-dehradun-2026-12-29",
+      "title": "Medical Officer, ECHS Polyclinic Clement Town (contract) – 1 post",
+      "org": "ECHS, Station Headquarters (ECHS Cell) Clement Town",
+      "category": "mo",
+      "location": "Dehradun, Uttarakhand",
+      "state": "Uttarakhand",
+      "posts": 1,
+      "salary": "₹95,000/month fixed",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-29",
+      "eventDate": "2027-01-06",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Employment notice: MBBS (merit for PG/other additional qualification) with minimum 5 years' work experience; age limit 68. One year for ex-servicemen, 11 months for civilians; preference to ex-servicemen (60% reserved for ESM). Application in the ECHS format with self-attested documents must reach OIC, ECHS, Station HQ Clement Town by 2 PM on 29 Dec 2026; interview 6 Jan 2027 (report 10 AM). 10 days' unpaid on-the-job training before contract.",
+      "officialUrl": "https://www.echs.gov.in/",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/ADVT%20OF%20STN%20HQ%20CLEMENT%20TOWN.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/echs-clement-town-recruitment-2026-3088251",
+      "addedOn": "2026-12-08",
+      "verified": true,
+      "requirements": {
+        "maxAge": 68
+      }
     },
     {
       "id": "aniims-prs1-medical-tarang-ai-2026-12-30",
@@ -5804,20 +6005,20 @@
     },
     {
       "id": "gmers-morbi-jr-tutor-walkin-rolling-2026",
-      "title": "Junior Resident / Tutor (contract) – 2 posts, walk-in until posts are filled",
+      "title": "Junior Resident / Tutor (contract) – 6 posts, walk-in until posts are filled",
       "org": "GMERS Medical College, Morbi",
       "category": "jr",
       "location": "Morbi, Gujarat",
       "state": "Gujarat",
-      "posts": 2,
+      "posts": 6,
       "salary": null,
       "mode": "Walk-in",
       "lastDate": null,
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Walk-in notice dated 26 Oct 2026: interviews for Senior Residents and Junior Resident/Tutor (2 posts) from 27 Oct 2026 until all vacant posts are filled; the tentative vacant seats are put up on the notice board on the 2nd and 4th Monday. Submit the filled application form with documents (MBBS mark sheets and attempt certificates, internship completion certificate, registration, ID) 10:00 AM–12:00 noon at Lecture Hall-2, GMERS Medical College, Rajkot–Morbi Highway; be present in person with originals. A JR contract ends if a DNB/diploma candidate joins the department.",
+      "eligibilityNote": "Walk-in notice dated 07 Dec 2026: interviews for Senior Residents and Junior Resident/Tutor (6 posts) from 08 Dec 2026 until all vacant posts are filled; the tentative vacant seats are put up on the notice board on the 2nd and 4th Monday. Submit the filled application form with documents (MBBS mark sheets and attempt certificates, internship completion certificate, registration, ID) 10:00 AM–12:00 noon at Lecture Hall-2, GMERS Medical College, Rajkot–Morbi Highway; be present in person with originals. A JR contract ends if a DNB/diploma candidate joins the department.",
       "officialUrl": "https://gmersmorbi.com/",
-      "noticePdf": "https://gmersmorbi.com/upload/walkininterview10262026121854711.pdf",
+      "noticePdf": "https://gmersmorbi.com/upload/walk-in-interview08-12-202612072026104106135.pdf",
       "sourceUrl": "https://gmersmorbi.com/",
       "addedOn": "2026-11-16",
       "verified": true,
@@ -5878,7 +6079,7 @@
       "salary": "₹75,000 per month",
       "mode": "Walk-in",
       "lastDate": null,
-      "eventDate": "2026-11-25",
+      "eventDate": "2026-12-09",
       "eligibility": "after-internship",
       "eligibilityNote": "11-month contract posts at the AMO office and ESIS dispensaries at Vile Parle, Chembur and Dahisar (Mumbai). MBBS with valid MCI/State Medical Council registration; Marathi and computer knowledge essential; age below 69 on interview day; no private practice. Walk-in on the second and fourth Wednesday of every month at AMO, MH-ESI Society, 3rd floor, ESIS Hospital, Ganpatrao Jadhav Marg, Worli, Mumbai 400018 (vacancies displayed on the notice board on the second Monday). Aggregator says ESIC portal lists the notice until 17 Apr 2027; official notice not opened.",
       "officialUrl": "https://esic.gov.in",
@@ -5930,5 +6131,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-07T13:36:57.838Z"
+  "updatedAt": "2026-12-08T01:52:33.661Z"
 }
