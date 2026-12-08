@@ -1,5 +1,10 @@
 # DocRadar update log
 
+## 2026-12-08 (catch-up)
+- New: 0 · Updated: 0
+- Sources: rescanned 249 failed from the morning · ok 193 · still failing 56: employmentnews.gov.in, natboard.edu.in, assamrifles.gov.in, indianrailways.gov.in, careers.ntpc.co.in, sail.co.in, bbmb.gov.in, powergrid.in, iocl.com, rpf.indianrailways.gov.in (404), onlinevacancy.shipmin.nic.in, vizagport.com, ecr/secr/rwf/swr/wcr/wr/plw/rcf/nwr/icf/scr/ncr/ner/clw/er/mtp/ser.indianrailways.gov.in, iitgn.ac.in, nirth.res.in, iiserpune.ac.in, efluniversity.ac.in, aiimspatna.edu.in, aiimsbhopal.edu.in, state.bihar.gov.in, rajswasthya.nic.in, health.sikkim.gov.in, nhm.up.gov.in, dgmhup.gov.in, hrb.wb.gov.in, gitam.edu, gmcrajamahendravaram.ap.gov.in, pgimsrohtak.ac.in, jnmc.edu, gmchsng.odisha.gov.in, kims.kiit.ac.in, srmmch.odisha.gov.in, smc.saveetha.com, agmc.ac.in, llrmmedicalcollege.nic.in, jalpaigurimedicalcollege.com, fortishealthcare.com, in.indeed.com, sjmch.odisha.gov.in, thanecity.gov.in
+- Notes: Already listed: CRPF GDMO, NITRD MO, ABVIMS-RML PRS-I, SCB Cuttack ICU/Casualty MO, SKIMS stipendiary JR, DSHM PM-ABHIM MO, Purulia NHM MO (WB HR portal 8–23 Dec), ASACS MO, GMERS Valsad/Junagadh walk-ins, VMSBUTU doctor. Skipped after checking the notices: BPCL Kochi Refinery MO (2023 advt, closed); Ramgarh Cantt GDMO (walk-in was 12 Nov); CRPF 19 Specialist MOs (PG); Goa DHS walk-ins (CARES coordinator needs MD; the other walk-ins were Jul/Aug/May); HP ESIH Parwanoo (specialists); Gandhi Hospital Secunderabad (2024 embryologist); Haryana DMER/GMC Jind (2025 faculty); GMERS 10-college contractual page (faculty); SVIMS Community Medicine MO (closed); AMCH Dibrugarh MO pages (Mar/May 2026); WB S24 Pgs NHM (no MBBS posts).
+
 ## 2026-12-08
 - New: 8
   - MCD Kasturba Hospital – JR (6 months), 6 posts, walk-in 24 Dec (Delhi; official PDF)
