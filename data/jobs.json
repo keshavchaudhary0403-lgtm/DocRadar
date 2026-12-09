@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -4123,6 +4123,54 @@
       }
     },
     {
+      "id": "ipgmer-sskm-stipendiary-house-staff-18-2026-12-10",
+      "title": "Stipendiary House Staff – 18 posts (IPGME&R alumni only)",
+      "org": "IPGME&R – SSKM Hospital, Kolkata",
+      "category": "jr",
+      "location": "Kolkata, West Bengal",
+      "state": "West Bengal",
+      "posts": 18,
+      "salary": null,
+      "mode": "Apply offline",
+      "lastDate": "2026-12-10",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Open only to former IPGME&R students who passed out in 2022 or later and have completed the 12-month internship; those in any government service need not apply. Seats in TCU 4, Medicine 2, Anaesthesiology 3, Medicine & Pulmonary Medicine (SNPH) 2, Neuro Medicine 3, EOW, Psychiatry, ER, CCU 1 each, tenures from Dec 2026/Jan 2027 to May 2027. Preference to fresh 2026 internship completers (waitlisted). Submit at the MSVP office, SSKM, 07–10.12.2026, 10:30 AM–4 PM, with MBBS certificate, mark sheets, council registration and internship certificate.",
+      "officialUrl": "https://ipgmer.gov.in/",
+      "noticePdf": "https://ipgmer.gov.in/pdf/notice/notice-05122026-11691.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/ipgme-r-sskm-recruitment-2026-stipendiary-house-staff-3088648",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "any"
+      }
+    },
+    {
+      "id": "esic-kollam-casualty-sr-mbbs-walkin-2026-12-10",
+      "title": "Senior Resident, Casualty (1 year) – 2 posts, walk-in (MBBS + 2 years)",
+      "org": "ESIC Model & Super Speciality Hospital, Asramam, Kollam",
+      "category": "jr",
+      "location": "Kollam, Kerala",
+      "state": "Kerala",
+      "posts": 2,
+      "salary": null,
+      "mode": "Walk-in",
+      "lastDate": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt 09/2026 (31 specialist/SR posts). Casualty SR: PG in Emergency Medicine preferred, else PG/diploma in Anaesthesia, Medicine, Pulmonary or Critical Care, or MBBS with 2 years' experience in the speciality. Casualty SR vacancies SC 1, OBC 1. Max 45 years on the interview date. Report 9–10 AM on 10.12.2026. Details from FreeJobAlert/GovtJobsAlert; the esic.gov.in PDF could not be opened from the cloud.",
+      "officialUrl": "https://www.esic.gov.in/recruitments",
+      "sourceUrl": "https://www.freejobalert.com/articles/esic-recruitment-2026-super-specialist-specialist-3086149",
+      "addedOn": "2026-12-09",
+      "verified": false,
+      "requirements": {
+        "maxAge": 45,
+        "ageOn": "2026-12-10",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "aiims-bhopal-palliative-care-doctor-csr-2026-12-11",
       "title": "Palliative Care Doctor (Project Research Scientist-I equivalent), Cipla CSR palliative care project – 1 post",
       "org": "AIIMS Bhopal (Department of Anaesthesiology)",
@@ -4666,6 +4714,57 @@
       }
     },
     {
+      "id": "unom-dhr-mru-research-scientist-walkin-2026-12-16",
+      "title": "Research Scientist-II (Scientist C) & Research Scientist-I (Scientist B), DHR MRU – 2 posts, walk-in",
+      "org": "University of Madras – DHR Multidisciplinary Research Unit, Dr. A.L.M. PG Institute of Basic Medical Sciences",
+      "category": "other",
+      "location": "Taramani, Chennai, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "posts": 2,
+      "salary": "Consolidated, as per DHR guidelines",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-14",
+      "eventDate": "2026-12-16",
+      "eligibility": "after-internship",
+      "eligibilityNote": "RS-II: MBBS with 2 years' research experience in biochemistry/life sciences/pathology/genetics/biomedical subjects (or PhD/M.Sc routes). RS-I: MBBS with 1 year's research experience (or PhD/M.Sc routes). Age below 50 (5 yrs relaxation SC/ST/OBC/PwD). Email the application as one PDF to dralmmru@gmail.com by 14.12.2026, 5 PM; walk-in 16.12.2026, 10:30 AM at Dr. ALM PG IBMS, Taramani. One-year contract.",
+      "officialUrl": "https://www.unom.ac.in",
+      "noticePdf": "https://www.unom.ac.in/webportal/uploads/appointments/MRU%20advertisement%20December%202026_20261208061435_6538.pdf",
+      "sourceUrl": "https://govtjobsalert.in/unom-dhr-mru-recruitment-2026/",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "maxAge": 49,
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "lhmc-delhi-jr-nonacad-adhoc-2026-12-14",
+      "title": "Junior Resident (Non-Academic, ad hoc 89 days) – 32 posts",
+      "org": "Lady Hardinge Medical College & Associated Hospitals (LHMC), New Delhi",
+      "category": "jr",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 32,
+      "salary": "Pay Matrix Level 10 (₹56,100–1,77,500) + allowances",
+      "mode": "Apply online",
+      "lastDate": "2026-12-14",
+      "eventDate": "2026-12-18",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice No. M-13/192/2025-PRINCIPAL(LHMC) (signed 08-12-2026): 32 Non-PG JR posts for 89 days across 14 departments (one post is in Dental & Oral Surgery; notice covers MBBS/BDS). Requires MBBS (or FMGE for foreign graduates), appearance in NEET-PG 2026, and permanent registration with Delhi Medical Council or a State Medical Council (or acknowledgement of application) by the last date; internship completion certificate must be attached. Candidates who have already done one year of Non-PG JR in any Government institute are not eligible. Apply via the Google Form in the notice by 14-12-2026, 5 PM; scrutiny and counselling from 18-12-2026, 10 AM; selection by NEET-PG 2026 rank.",
+      "officialUrl": "https://lhmc-hosp.gov.in/",
+      "noticePdf": "https://lhmc-hosp.gov.in/WriteReadData/l892s/528182966868181081226.pdf",
+      "sourceUrl": "https://lhmc-hosp.gov.in/showfile.php?lid=2274",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "permanent",
+        "neetPg": [
+          2026
+        ]
+      }
+    },
+    {
       "id": "rgukt-nuzvid-rmo-2026-12-15",
       "title": "Residential Medical Officer (contract) – 2 posts",
       "org": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid Campus",
@@ -4928,6 +5027,35 @@
       }
     },
     {
+      "id": "dmho-west-jaintia-hills-mho-mch-jowai-2026-12-15",
+      "title": "Medical & Health Officer (contract), 100-bed District MCH Hospital – 1 post",
+      "org": "District Medical & Health Officer, West Jaintia Hills District (Govt of Meghalaya)",
+      "category": "mo",
+      "location": "Jowai, Meghalaya",
+      "state": "Meghalaya",
+      "posts": 1,
+      "salary": "₹70,000/month (fixed)",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt DM&HO/WJH/NS/Contractual/2/26: only for citizens of Meghalaya who are permanent residents of West Jaintia Hills District. MBBS, registered with the Medical Council of Meghalaya. Age 18–32 as on 01.01.2026 (SC/ST relaxed by 10 years). Written exam and interview; submit application with documents by 15.12.2026, 4 PM.",
+      "officialUrl": "https://meghalaya.gov.in",
+      "noticePdf": "https://meghalaya.gov.in/sites/default/files/announcement/DMHO_WJH_NS_Contractual_2_26_20765.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/dm-ho-recruitment-2026-staff-nurse-anm-3088675",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "councils": [
+          "Meghalaya Medical Council"
+        ],
+        "maxAge": 32,
+        "ageOn": "2026-01-01",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "dshm-delhi-pmabhim-mo-300-2026-12-16",
       "title": "Medical Officer (PM-ABHIM, contract) – 300 posts",
       "org": "Delhi State Health Mission (State Health Society Delhi)",
@@ -5085,6 +5213,29 @@
       }
     },
     {
+      "id": "thsti-cra-tb-trial-walkin-2026-12-16",
+      "title": "Clinical Research Associate (TB nutrition trial) – 2 posts, walk-in",
+      "org": "BRIC-Translational Health Science and Technology Institute (THSTI)",
+      "category": "other",
+      "location": "Faridabad, Haryana",
+      "state": "Haryana",
+      "posts": 2,
+      "salary": "₹67,000 + HRA",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Recruitment Notice THS-C/RN/21/2026. MBBS/BDS/BHMS/BAMS/BPT with relevant clinical-trial monitoring experience (or Master's in life sciences/public health with 3 years' CRA experience). Max age 40. Site monitoring visits; frequent travel. Walk-in 16.12.2026, 9 AM, THSTI, NCR Biotech Science Cluster, Faridabad.",
+      "officialUrl": "https://www.thsti.res.in",
+      "noticePdf": "https://thsti.res.in/public/upload/news/1795700711img.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/thsti-recruitment-2026-deo-clinical-research-associate-3085081",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40
+      }
+    },
+    {
       "id": "aiims-delhi-prs1-medical-obg-map-pe-2026-12-17",
       "title": "Project Research Scientist-I (Medical), ICMR project MAP-PE (Obs & Gynae) – 1 post",
       "org": "AIIMS New Delhi (Dept. of Obstetrics & Gynaecology)",
@@ -5106,6 +5257,30 @@
       "requirements": {
         "maxAge": 35,
         "ageRelax": true
+      }
+    },
+    {
+      "id": "gmc-patiala-house-surgeon-jan-jun-2027-2026-12-17",
+      "title": "House Surgeon / House Physician (6 months, Jan–Jun 2027) – 20 posts",
+      "org": "Government Medical College & Rajindra Hospital, Patiala",
+      "category": "jr",
+      "location": "Patiala, Punjab",
+      "state": "Punjab",
+      "posts": 20,
+      "salary": "₹30,000/month stipend",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-17",
+      "eventDate": "2026-12-18",
+      "eligibility": "intern-ok",
+      "eligibilityNote": "House jobs in super-specialities: Plastic Surgery 4; Paediatric Surgery, Urology, Cardiology, Nephrology, Neurology 3 each; Emergency 1. MBBS with internship completed or to be completed on/before 31.12.2026; registration with Punjab or any State/UT Medical Council. Apply 08–17.12.2026 (till 1 PM) in person at the O/o MS, Rajindra Hospital; interview 18.12.2026 at 9:30 AM. Residential; ₹500 security deposit; 25% SC and 5% BC reservation.",
+      "officialUrl": "https://gmcpatiala.edu.in/",
+      "noticePdf": "https://gmcpatiala.edu.in/wp-content/uploads/2026/12/Regarding-Selection-of-House-Surgeons.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/gmc-patiala-house-surgeon-recruitment-2026-3088728",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "2026-12-31",
+        "registration": "any"
       }
     },
     {
@@ -5151,6 +5326,30 @@
         "maxAge": 35,
         "ageOn": "2026-12-19",
         "ageRelax": true
+      }
+    },
+    {
+      "id": "igm-hyderabad-mo-contract-2026-12-20",
+      "title": "Medical Officer (full-time contract) – 1 post",
+      "org": "India Government Mint, Hyderabad (SPMCIL)",
+      "category": "mo",
+      "location": "Cherlapally, Hyderabad, Telangana",
+      "state": "Telangana",
+      "posts": 1,
+      "salary": "₹69,930–95,460/month all-inclusive, by experience",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-20",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS or PG in Medicine with valid NMC/MCI registration and at least 3 years' experience; below 62 years on the last date. Contract for 1 year, extendable by 2 years. Proforma by registered/speed post to the Chief General Manager, IGM Hyderabad, by 20.12.2026, 4 PM; interview date to be posted on the website.",
+      "officialUrl": "https://igmhyderabad.spmcil.com",
+      "noticePdf": "https://igmhyderabad.spmcil.com/wp-content/uploads/2026/12/MO-Notice.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/igm-hyderabad-medical-officer-recruitment-2026-3088850",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 61
       }
     },
     {
@@ -5205,6 +5404,28 @@
       }
     },
     {
+      "id": "aiims-jodhpur-prs2-medical-suicide-risk-walkin-2026-12-23",
+      "title": "Project Research Scientist-II (Medical), ICMR student mental-health project – 1 post, walk-in",
+      "org": "AIIMS Jodhpur (Dept. of Community Medicine & Family Medicine)",
+      "category": "other",
+      "location": "Jodhpur, Rajasthan",
+      "state": "Rajasthan",
+      "posts": 1,
+      "salary": "₹80,000 + 20% HRA",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-21",
+      "eventDate": "2026-12-23",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt AIIMS/JDH/NR-Res./Adv./007 (04.12.2026). MBBS/BDS with 3 years' post-qualification experience, or with MD/MDS/MPH, or with PhD. Max 40 years. Submit the Google Form by 21.12.2026, 12 PM; walk-in 23.12.2026, reporting 9–10 AM, Community Medicine dept. Field work in rural Jodhpur. Details from FreeJobAlert; the aiimsjodhpur.edu.in PDF could not be opened from the cloud.",
+      "officialUrl": "https://aiimsjodhpur.edu.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-ii-medical-recruitment-2026-3088211",
+      "addedOn": "2026-12-09",
+      "verified": false,
+      "requirements": {
+        "maxAge": 40
+      }
+    },
+    {
       "id": "dhfws-purulia-nhm-mo-2026-12-22",
       "title": "Medical Officer (NUHM 2, XV-FC 2) – NHM contract, 4 posts",
       "org": "District Health & FW Samiti, Purulia (CMOH Purulia, NHM)",
@@ -5231,6 +5452,58 @@
         "maxAge": 40,
         "ageOn": "2026-04-01",
         "ageRelax": true
+      }
+    },
+    {
+      "id": "sha-kerala-medical-auditor-manager-audit-2026-12-22",
+      "title": "Medical Auditor & Manager (Audit & Compliance) – 2 posts (contract)",
+      "org": "State Health Agency (SHA), Kerala",
+      "category": "other",
+      "location": "Thiruvananthapuram, Kerala",
+      "state": "Kerala",
+      "posts": 2,
+      "salary": "₹60,000 (Medical Auditor) / ₹70,000 (Manager) per month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-22",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notification SHA/480/2025-MGR(HR), 08.12.2026. Medical Auditor: MBBS with TCMC registration and at least 1 year in healthcare quality. Manager (Audit & Compliance): MBBS, TCMC registration, 5 years in healthcare quality. Max 40 years on 01.12.2026; fee ₹600. Apply online via arogyakeralam.gov.in by 22.12.2026.",
+      "officialUrl": "https://arogyakeralam.gov.in/",
+      "noticePdf": "https://arogyakeralam.gov.in/wp-content/uploads/2026/12/document-81-1.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/sha-kerala-recruitment-2026-manager-and-medical-auditor-3088818",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "councils": [
+          "Travancore-Cochin Medical Council"
+        ],
+        "maxAge": 40,
+        "ageOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "namo-hospital-daman-mo-stc-2026-12-22",
+      "title": "Medical Officer (short-term contract, 6 months) – 5 posts",
+      "org": "NAMO Hospital, Daman (Dept. of Health & FW, UT Administration of DNH & DD)",
+      "category": "mo",
+      "location": "Daman, Dadra and Nagar Haveli and Daman and Diu",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "posts": 5,
+      "salary": "₹70,000 per month (consolidated)",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-22",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement No. NAMO/DMN/Medical Officer/Advertisement/2026/3129 dated 08-12-2026: 5 Medical Officer posts on short-term contract for six months, selection through walk-in interview (only eligible candidates called; interview date not given). Requires MBBS, completed one-year rotatory internship and NMC/MCI/State registration; knowledge of local language desirable. Submit the prescribed application form (on ddd.gov.in) with self-attested documents to the Medical Superintendent, NAMO Hospital, Nani Daman by 22-12-2026, 5 PM, or by email to damannamohospital@gmail.com.",
+      "officialUrl": "https://ddd.gov.in/notice-category/recruitments/",
+      "noticePdf": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612081971515459.pdf",
+      "sourceUrl": "https://ddd.gov.in/notice-category/recruitments/",
+      "addedOn": "2026-12-09",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "any"
       }
     },
     {
@@ -6131,5 +6404,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-08T06:18:01.091Z"
+  "updatedAt": "2026-12-09T02:00:51.914Z"
 }
