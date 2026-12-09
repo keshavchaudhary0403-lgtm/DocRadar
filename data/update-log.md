@@ -1,5 +1,11 @@
 # DocRadar update log
 
+## 2026-12-09 (catch-up)
+- New: 0 · Updated: 1 (AIIMS Jodhpur PRS-II (Medical), ICMR student mental-health project: confirmed on the official Advt AIIMS/JDH/NR-Res./Adv./007 PDF, so it is now verified and has a noticePdf; dates match)
+- Sources: rescanned 248 failed from the morning · ok 214 · still failing 34: employmentnews.gov.in (cert expired), natboard.edu.in (403), assamrifles.gov.in, careers.ntpc.co.in, powergrid.in, iocl.com (307), rpf.indianrailways.gov.in (404), onlinevacancy.shipmin.nic.in, vizagport.com (cert), iitgn.ac.in (403), nirth.res.in, efluniversity.ac.in, aiimspatna.edu.in (307), state.bihar.gov.in, rajswasthya.nic.in, health.sikkim.gov.in, nhm.up.gov.in, dgmhup.gov.in, hrb.wb.gov.in (cert expired), gitam.edu (403), gmcrajamahendravaram.ap.gov.in, gmcraigarh.edu.in (ENOTFOUND), pgimsrohtak.ac.in, jnmc.edu (403), gmchsng.odisha.gov.in, kims.kiit.ac.in (403), srmmch.odisha.gov.in, smc.saveetha.com, llrmmedicalcollege.nic.in, jalpaigurimedicalcollege.com (403), fortishealthcare.com (403), in.indeed.com (403), sjmch.odisha.gov.in, thanecity.gov.in
+- Checked and skipped: CRPF window advt of 30 Nov (19 Specialist MOs, PG only); BPCL Kochi Refinery MO (2023 notice); Ramgarh Cantt GDMO (walk-in was 12 Nov); RML PRS-I DengiAll (closed 5 Dec, already listed); RMLIMS non-PG JR (March) and ART MO (Oct); ASACS ART/OST MO (Nov dates, already listed); Goa DHS ICU MO (July), CARES coordinator (MD) and leave vacancy (PG); AIIMS Bhopal Tele MANAS (psychiatry PG); AGMC VRDL Scientist-B (MD Microbiology); HP ESI Parwanoo EOI (specialists); GMERS 10-college contractual notice of 8 Dec (faculty); AMCH Dibrugarh, SVIMS, Tripura, Gandhi Hospital, MCH Kolkata notices (old or non-MBBS); ESIC Chennai ICMR PAN-SIM (non-medical); WB Purulia NUHM MO (already listed).
+- Notes: the WB Health HR portal (hr.wbhealth.gov.in) links a South 24 Parganas NHM recruitment notice dated 1 Dec 2026, but its PDF is corrupt on the server (3 downloads failed), so posts and dates couldn't be checked. Recheck it tomorrow. The ESIC Kollam Casualty SR PDF (walk-in 10 Dec) is not on the first page of esic.gov.in/recruitments, so the listing stays unverified.
+
 ## 2026-12-09
 - New: 11
   - LHMC & Associated Hospitals – JR (Non-Academic, ad hoc 89 days), 32 posts, Google Form by 14 Dec, counselling 18 Dec (Delhi; official PDF)
