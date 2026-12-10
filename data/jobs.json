@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -4992,15 +4992,19 @@
       "lastDate": "2026-12-15",
       "eventDate": "2026-12-15",
       "eligibility": "after-internship",
-      "eligibilityNote": "Temporary 6-month Junior Resident (Non-Academic) posts (UR 8, OBC 3, SC 2, ST 1, EWS 1, PwBD 1 per aggregator summaries). MBBS with completed compulsory rotating internship and valid medical council registration. Walk-in interview on 15 Dec 2026 (Tuesday), reporting 8:30–9:30 AM at the Medical College, AIIMS Guwahati; Rs 500 non-refundable fee paid online. Details are from aggregator summaries because the official notice could not be opened; check the official advertisement.",
-      "officialUrl": "https://aiimsguwahati.in/viewfile.aspx?fname=0d91de7e.pdf&ftype=pdf&rdoctype=cms",
+      "eligibilityNote": "Advertisement F.No. ACD/19/2025-DEAN(ACADEMIC) dated 05.12.2026: 15 posts, 6 months (UR 8, OBC 3, SC 2, ST 1, EWS 1; 1 PwBD horizontal). MBBS, compulsory internship done and valid medical council registration by the crucial date 15.12.2026. Upper age 33 on 15.12.2026 (OBC +3, SC/ST +5, PwBD +10). Walk-in 15 Dec 2026 (Tuesday), reporting 8:30–9:30 AM, Medical College, AIIMS Guwahati; bring filled application form, originals and copies; ₹500 fee paid online.",
+      "officialUrl": "https://aiimsguwahati.in",
       "sourceUrl": "https://nenow.in/assam-career/assam-jobs-2026-apply-for-15-vacancies-in-aiims-guwahati.html",
       "addedOn": "2026-12-06",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "internshipBy": "eventDate",
-        "registration": "any"
-      }
+        "registration": "any",
+        "maxAge": 33,
+        "ageOn": "2026-12-15",
+        "ageRelax": true
+      },
+      "noticePdf": "https://aiimsguwahati.in/viewfile.aspx?fname=0d91de7e.pdf&ftype=pdf&rdoctype=cms"
     },
     {
       "id": "rims-imphal-jr-nonacad-48-2026-12-15",
@@ -6405,5 +6409,5 @@
       "requirements": {}
     }
   ],
-  "updatedAt": "2026-12-09T07:11:59.608Z"
+  "updatedAt": "2026-12-10T01:43:08.300Z"
 }
