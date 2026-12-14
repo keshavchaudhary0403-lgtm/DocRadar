@@ -1,20 +1,12 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-14",
  "total": 800,
- "ok": 573,
+ "ok": 565,
  "failed": [
   {
    "i": 1,
    "name": "Employment News (Govt of India)",
    "url": "https://employmentnews.gov.in",
-   "state": "All India",
-   "group": "National portals",
-   "status": "503"
-  },
-  {
-   "i": 2,
-   "name": "National Health Mission",
-   "url": "https://nhm.gov.in",
    "state": "All India",
    "group": "National portals",
    "status": "503"
@@ -172,6 +164,14 @@
    "status": "503"
   },
   {
+   "i": 57,
+   "name": "Bharat Dynamics (BDL)",
+   "url": "https://bdl-india.in",
+   "state": "Telangana",
+   "group": "PSUs",
+   "status": "403"
+  },
+  {
    "i": 60,
    "name": "NMDC",
    "url": "https://www.nmdc.co.in",
@@ -228,6 +228,14 @@
    "status": "503"
   },
   {
+   "i": 86,
+   "name": "IIT Tirupati",
+   "url": "https://www.iittp.ac.in/recruitment",
+   "state": "Andhra Pradesh",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
    "i": 88,
    "name": "South Coast Railway",
    "url": "https://scor.indianrailways.gov.in/offerings/vacancies",
@@ -242,14 +250,6 @@
    "state": "Andhra Pradesh",
    "group": "Central Govt",
    "status": "503"
-  },
-  {
-   "i": 90,
-   "name": "NIT Arunachal Pradesh",
-   "url": "https://www.nitap.ac.in/notices/?type=RECRUITMENT",
-   "state": "Arunachal Pradesh",
-   "group": "Central Govt",
-   "status": "522"
   },
   {
    "i": 96,
@@ -292,14 +292,6 @@
    "status": "503"
   },
   {
-   "i": 116,
-   "name": "NCDC Delhi",
-   "url": "https://ncdc.mohfw.gov.in/includes/Work_With_Us/Vacancies.php",
-   "state": "Delhi",
-   "group": "Central Govt",
-   "status": "403"
-  },
-  {
    "i": 119,
    "name": "NITRD New Delhi",
    "url": "https://nitrd.mohfw.gov.in/vacancy/",
@@ -324,17 +316,17 @@
    "status": "503"
   },
   {
-   "i": 125,
-   "name": "NIT Goa",
-   "url": "https://www.nitgoa.ac.in/recruitment.html",
-   "state": "Goa",
-   "group": "Central Govt",
-   "status": "timeout"
-  },
-  {
    "i": 126,
    "name": "Ahmedabad Cantonment Board",
    "url": "https://ahmedabad.cantt.gov.in/doc_category/careers/",
+   "state": "Gujarat",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
+   "i": 128,
+   "name": "Deendayal Port Authority",
+   "url": "https://www.deendayalport.gov.in/careers/",
    "state": "Gujarat",
    "group": "Central Govt",
    "status": "503"
@@ -354,14 +346,6 @@
    "state": "Haryana",
    "group": "Central Govt",
    "status": "503"
-  },
-  {
-   "i": 138,
-   "name": "NIT Hamirpur",
-   "url": "https://nith.ac.in/advertisement-recruitments",
-   "state": "Himachal Pradesh",
-   "group": "Central Govt",
-   "status": "500"
   },
   {
    "i": 142,
@@ -524,12 +508,36 @@
    "status": "503"
   },
   {
+   "i": 199,
+   "name": "Manipur University",
+   "url": "https://www.manipuruniv.ac.in/recruitment",
+   "state": "Manipur",
+   "group": "Central Govt",
+   "status": "522"
+  },
+  {
    "i": 202,
    "name": "Shillong Cantonment Board",
    "url": "https://shillong.cantt.gov.in/doc_category/careers/",
    "state": "Meghalaya",
    "group": "Central Govt",
    "status": "503"
+  },
+  {
+   "i": 203,
+   "name": "Mizoram University",
+   "url": "https://mzu.edu.in/employment-news/",
+   "state": "Mizoram",
+   "group": "Central Govt",
+   "status": "500"
+  },
+  {
+   "i": 205,
+   "name": "NIT Nagaland",
+   "url": "https://www.nitnagaland.ac.in/index.php/recruitment",
+   "state": "Nagaland",
+   "group": "Central Govt",
+   "status": "timeout"
   },
   {
    "i": 217,
@@ -836,6 +844,22 @@
    "status": "503"
   },
   {
+   "i": 317,
+   "name": "RIMS Imphal",
+   "url": "https://rims.edu.in",
+   "state": "Manipur",
+   "group": "Central Hospitals",
+   "status": "503"
+  },
+  {
+   "i": 319,
+   "name": "AIIMS Bhubaneswar",
+   "url": "https://aiimsbhubaneswar.nic.in",
+   "state": "Odisha",
+   "group": "Central Hospitals",
+   "status": "timeout"
+  },
+  {
    "i": 322,
    "name": "AIIMS Jodhpur",
    "url": "https://aiimsjodhpur.edu.in",
@@ -1025,7 +1049,7 @@
    "url": "https://dhsr.hp.gov.in/",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 363,
@@ -1041,7 +1065,7 @@
    "url": "https://hppsc.hp.gov.in",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 366,
@@ -1297,7 +1321,7 @@
    "url": "https://hrb.wb.gov.in/",
    "state": "West Bengal",
    "group": "State Govt",
-   "status": "503"
+   "status": "403"
   },
   {
    "i": 427,
@@ -1329,7 +1353,7 @@
    "url": "https://gmcrajamahendravaram.ap.gov.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 442,
@@ -1460,6 +1484,22 @@
    "status": "503"
   },
   {
+   "i": 475,
+   "name": "Late Baliram Kashyap Memorial Govt. Medical College, Jagdalpur",
+   "url": "https://gmcjagdalpur.ac.in/appointment.html",
+   "state": "Chhattisgarh",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
+   "i": 477,
+   "name": "Pt. JNM Medical College, Raipur",
+   "url": "https://ptjnmcraipur.in/career.htm",
+   "state": "Chhattisgarh",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
    "i": 486,
    "name": "GMERS (central portal, all GMERS colleges)",
    "url": "https://gmers.gujarat.gov.in/",
@@ -1484,6 +1524,14 @@
    "status": "503"
   },
   {
+   "i": 502,
+   "name": "PDU Government Medical College, Rajkot",
+   "url": "https://pdumcrajkot.org/latest-updates/",
+   "state": "Gujarat",
+   "group": "Medical colleges",
+   "status": "403"
+  },
+  {
    "i": 510,
    "name": "Haryana DMER recruitment (all state GMCs)",
    "url": "https://dmer.haryana.gov.in/site/Dmer/recruitment",
@@ -1498,6 +1546,14 @@
    "state": "Haryana",
    "group": "Medical colleges",
    "status": "503"
+  },
+  {
+   "i": 518,
+   "name": "Dr. Rajendra Prasad Govt. Medical College, Tanda",
+   "url": "https://rpgmc.ac.in/recruitments/",
+   "state": "Himachal Pradesh",
+   "group": "Medical colleges",
+   "status": "403"
   },
   {
    "i": 527,
@@ -1575,6 +1631,14 @@
    "i": 597,
    "name": "Government Medical College, Gadchiroli",
    "url": "https://gmcgadchiroli.com/pages/news/advertisement.php",
+   "state": "Maharashtra",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
+   "i": 617,
+   "name": "Shri Bhausaheb Hire Government Medical College, Dhule",
+   "url": "https://sbhgmcdhule.org/",
    "state": "Maharashtra",
    "group": "Medical colleges",
    "status": "503"
@@ -1676,20 +1740,20 @@
    "status": "503"
   },
   {
-   "i": 639,
-   "name": "VIMSAR, Burla",
-   "url": "https://vimsar.ac.in/pages/recruitment",
-   "state": "Odisha",
-   "group": "Medical colleges",
-   "status": "503"
-  },
-  {
-   "i": 646,
-   "name": "Dayanand Medical College & Hospital, Ludhiana",
-   "url": "https://www.dmch.edu/",
+   "i": 647,
+   "name": "Government Medical College, Patiala",
+   "url": "https://gmcpatiala.edu.in/recruitments/",
    "state": "Punjab",
    "group": "Medical colleges",
-   "status": "522"
+   "status": "404"
+  },
+  {
+   "i": 655,
+   "name": "Chengalpattu Medical College",
+   "url": "https://cmccpt.ac.in/",
+   "state": "Tamil Nadu",
+   "group": "Medical colleges",
+   "status": "ENOTFOUND"
   },
   {
    "i": 668,
@@ -1727,6 +1791,14 @@
    "i": 710,
    "name": "LLRM Medical College, Meerut",
    "url": "https://llrmmedicalcollege.nic.in",
+   "state": "Uttar Pradesh",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
+   "i": 737,
+   "name": "Rajarshi Dashrath Autonomous State Medical College, Ayodhya",
+   "url": "https://asmcayodhya.ac.in/recruitments",
    "state": "Uttar Pradesh",
    "group": "Medical colleges",
    "status": "503"
@@ -1785,14 +1857,6 @@
    "url": "https://sjmch.odisha.gov.in/whats-new/",
    "state": "Odisha",
    "group": "Medical colleges",
-   "status": "503"
-  },
-  {
-   "i": 789,
-   "name": "Rajasthan University of Health Sciences (RUHS)",
-   "url": "https://ruhsraj.org/",
-   "state": "Rajasthan",
-   "group": "State Govt",
    "status": "503"
   },
   {
