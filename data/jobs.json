@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -5478,6 +5478,30 @@
       }
     },
     {
+      "id": "cnci-kolkata-jr-emergency-pvt-ward-walkin-2026-12-18",
+      "title": "Junior Resident, Emergency / Private Ward (44 days) – 1 post, walk-in",
+      "org": "Chittaranjan National Cancer Institute (CNCI), Kolkata",
+      "category": "jr",
+      "location": "New Town, Kolkata, West Bengal",
+      "state": "West Bengal",
+      "posts": 1,
+      "salary": "Consolidated, as per norms (amount not stated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. N-039/2026 dated 14-12-2026 (with one Senior Resident, Anaesthesiology post that needs PG). JR: recognised MBBS-level qualification; 1 year's experience desirable; max age 37. Tenure 44 days, extendable in spells under 45 days. Walk-in on 18 Dec 2026 (reporting 10 AM, interview from 11 AM) at CNCI 2nd Campus, Street 299, Plot DJ-01, Action Area ID, New Town, Rajarhat, Kolkata 700160. Application fee ₹200.",
+      "officialUrl": "https://cnci.ac.in/doctors-faculties-positions-1",
+      "noticePdf": "https://cnci.ac.in/backend/uploads/2026/12/14/Senior%20Resident%20Anesthesiology%20&%20Junior%20Resident%20-%20Emergency-Pvt%20word.pdf",
+      "sourceUrl": "https://cnci.ac.in/doctors-faculties-positions-1",
+      "addedOn": "2026-12-15",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 37
+      }
+    },
+    {
       "id": "pgimer-prs1-medical-cardiology-sbrt-vt-2026-12-19",
       "title": "Project Research Scientist-I (Medical), ICMR SBRT-for-VT project (Cardiology) – 1 post",
       "org": "PGIMER Chandigarh (Dept. of Cardiology, Advanced Cardiac Centre)",
@@ -5548,6 +5572,35 @@
       "verified": true,
       "requirements": {
         "maxAge": 39
+      }
+    },
+    {
+      "id": "dmho-nizamabad-mlhp-mo-mbbs-2026-12-19",
+      "title": "Mid Level Health Provider – Medical Officer (MBBS), Health & Wellness Centres (NHM contract)",
+      "org": "District Medical & Health Officer, Nizamabad (NHM Telangana)",
+      "category": "mo",
+      "location": "Nizamabad, Telangana",
+      "state": "Telangana",
+      "posts": null,
+      "salary": "₹40,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-19",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Letter Re.No.2710/Est/DM&HO/NZB/2026 dated 11-12-2026: 25 MLHP posts in all, shared between MO (MBBS), MO (BAMS) and Staff Nurse. MBBS with Telangana State Medical Council registration. Applications in person or by registered post to the DM&HO office, Room 201, IDOC Complex, Dubba, Nizamabad, 14–19 Dec 2026, 10:30 AM–5 PM. Merit selection (90 marks qualifying exam + 10 for age). Age 18–46 as on 01-07-2025 with SC/ST/BC/EWS +5, PH +10 relaxation. Two weeks' induction training.",
+      "officialUrl": "https://nizamabad.telangana.gov.in/notice_category/recruitment/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s38d5e957f297893487bd98fa830fa6413/uploads/2026/12/17972317175243.pdf",
+      "sourceUrl": "https://govtjobsalert.in/dmho-nizamabad-mlhp-recruitment-2026/",
+      "addedOn": "2026-12-15",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "councils": [
+          "Telangana State Medical Council"
+        ],
+        "maxAge": 46,
+        "ageOn": "2025-07-01",
+        "ageRelax": true
       }
     },
     {
@@ -6163,6 +6216,31 @@
       }
     },
     {
+      "id": "cmo-mainpuri-nhm-mo-emo-walkin-2026-12-28",
+      "title": "Medical Officer / Emergency MO / General Physician-MO (NHM contract) – 6 posts, walk-in",
+      "org": "Office of the Chief Medical Officer, Mainpuri (NHM Uttar Pradesh)",
+      "category": "mo",
+      "location": "Mainpuri, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 6,
+      "salary": "₹80,000 + ₹20,000 PBI (NUHM MO posts); ₹1,00,000/month (EMO, General Physician/MO)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. 4076 (NHM walk-in 2026-27): MO, NUHM 15th FC/HWC Urban AAM Bewar (1, OBC); MO, NUHM Urban PHC Power House (1, SC); Emergency MO, District Hospital (2); General Physician/MO, NP-NCD, CHC Jagir/Kishni (2; MD Medicine or MBBS, 1 year's experience desirable). MBBS with state council registration. Walk-in interview and document verification on 28-12-2026 from 10:30 AM at the Collectorate Auditorium, Mainpuri. Max age 65 on the advertisement date. Contract for up to one financial year.",
+      "officialUrl": "https://mainpuri.nic.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s33644a684f98ea8fe223c713b77189a77/uploads/2026/12/17972333697895.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/chief-medical-officer-mainpuri-recruitment-2026-medical-officer-3090239",
+      "addedOn": "2026-12-15",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 65
+      }
+    },
+    {
       "id": "wockhardt-mumbai-casualty-mo-dec-2026",
       "title": "Casualty Medical Officer – 1 post",
       "org": "Wockhardt Hospitals",
@@ -6202,6 +6280,27 @@
       "requirements": {
         "maxAge": 68
       }
+    },
+    {
+      "id": "echs-bhubaneswar-mo-2026-12-29",
+      "title": "Medical Officer, ECHS Polyclinic Bhubaneswar (contract) – 3 posts",
+      "org": "ECHS, Station HQ Bhubaneswar",
+      "category": "mo",
+      "location": "Bhubaneswar, Odisha",
+      "state": "Odisha",
+      "posts": 3,
+      "salary": "₹95,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-29",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Medical Officer: MBBS with at least 3 years' experience after internship. Apply in the format on echs.gov.in to The Administrative Commandant, Station HQ Bhubaneswar, Unit-04, Bidyut Marg, Bhubaneswar-751001; applications must reach by 29 Dec 2026 (received on or after 30 Dec rejected). Interview date to shortlisted candidates by phone. Contract: 2 years for ex-servicemen, 11 months for civilians.",
+      "officialUrl": "https://www.echs.gov.in/",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-clerk-deo-peon-3090177",
+      "addedOn": "2026-12-15",
+      "verified": true,
+      "requirements": {}
     },
     {
       "id": "aniims-prs1-medical-tarang-ai-2026-12-30",
@@ -6361,6 +6460,27 @@
       "sourceUrl": "https://www.freejobalert.com/articles/rvunl-doctor-recruitment-2026-3089780",
       "addedOn": "2026-12-14",
       "verified": false,
+      "requirements": {}
+    },
+    {
+      "id": "echs-joshimath-mo-chamoli-rudraprayag-2026-12-31",
+      "title": "Medical Officer, ECHS Polyclinics Karanprayag, Rudraprayag & Joshimath (contract) – 3 posts",
+      "org": "ECHS, Station HQ (ECHS Cell) Joshimath",
+      "category": "mo",
+      "location": "Joshimath, Uttarakhand",
+      "state": "Uttarakhand",
+      "posts": 3,
+      "salary": "₹95,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-31",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Medical Officer: MBBS with 3 years' experience after internship; added qualification in Medicine/Surgery preferred. One post each at Karanprayag, Rudraprayag and Joshimath. Apply in the format on echs.gov.in to OIC, Stn HQ (ECHS Cell) Joshimath by 31 Dec 2026, 1700 hrs. Interview tentatively in the second week of Jan 2027 by Google Meet; date by phone/email. One-year/11-month contract, renewable; 10 days' on-the-job training.",
+      "officialUrl": "https://www.echs.gov.in/",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20joshimath.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/echs-uttarakhand-recruitment-2026-apply-offline-for-33-driver-peon-and-more-posts-3090311",
+      "addedOn": "2026-12-15",
+      "verified": true,
       "requirements": {}
     },
     {
@@ -6954,5 +7074,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T01:46:29.751Z"
+  "updatedAt": "2026-12-15T01:47:04.602Z"
 }
