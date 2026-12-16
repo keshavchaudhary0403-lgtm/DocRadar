@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "total": 800,
- "ok": 573,
+ "ok": 568,
  "failed": [
   {
    "i": 1,
@@ -100,6 +100,14 @@
    "status": "403"
   },
   {
+   "i": 27,
+   "name": "GAIL",
+   "url": "https://gailonline.com",
+   "state": "Delhi",
+   "group": "PSUs",
+   "status": "timeout"
+  },
+  {
    "i": 30,
    "name": "Power Grid",
    "url": "https://www.powergrid.in",
@@ -188,14 +196,6 @@
    "status": "503"
   },
   {
-   "i": 66,
-   "name": "Hindustan Copper",
-   "url": "https://www.hindustancopper.com",
-   "state": "West Bengal",
-   "group": "PSUs",
-   "status": "503"
-  },
-  {
    "i": 68,
    "name": "CGHS",
    "url": "https://cghs.mohfw.gov.in/",
@@ -234,6 +234,14 @@
    "state": "Andhra Pradesh",
    "group": "Central Govt",
    "status": "503"
+  },
+  {
+   "i": 93,
+   "name": "IIT Guwahati",
+   "url": "https://www.iitg.ac.in/iitg_reqr",
+   "state": "Assam",
+   "group": "Central Govt",
+   "status": "timeout"
   },
   {
    "i": 96,
@@ -340,10 +348,10 @@
    "status": "503"
   },
   {
-   "i": 135,
-   "name": "NIT Kurukshetra",
-   "url": "https://nitkkr.ac.in/jobs-nit-kkr/",
-   "state": "Haryana",
+   "i": 140,
+   "name": "Central University of Kashmir",
+   "url": "https://www.cukashmir.ac.in/",
+   "state": "Jammu and Kashmir",
    "group": "Central Govt",
    "status": "503"
   },
@@ -351,14 +359,6 @@
    "i": 142,
    "name": "Jammu Cantonment Board",
    "url": "https://jammu.cantt.gov.in/doc_category/careers/",
-   "state": "Jammu and Kashmir",
-   "group": "Central Govt",
-   "status": "503"
-  },
-  {
-   "i": 143,
-   "name": "NIT Srinagar",
-   "url": "https://nitsri.ac.in/Pages/JobsMain.aspx",
    "state": "Jammu and Kashmir",
    "group": "Central Govt",
    "status": "503"
@@ -386,6 +386,14 @@
    "state": "Karnataka",
    "group": "Central Govt",
    "status": "503"
+  },
+  {
+   "i": 159,
+   "name": "Central University of Kerala",
+   "url": "https://www.cukerala.ac.in/",
+   "state": "Kerala",
+   "group": "Central Govt",
+   "status": "timeout"
   },
   {
    "i": 160,
@@ -522,6 +530,14 @@
    "state": "Meghalaya",
    "group": "Central Govt",
    "status": "503"
+  },
+  {
+   "i": 205,
+   "name": "NIT Nagaland",
+   "url": "https://www.nitnagaland.ac.in/index.php/recruitment",
+   "state": "Nagaland",
+   "group": "Central Govt",
+   "status": "timeout"
   },
   {
    "i": 217,
@@ -812,6 +828,14 @@
    "status": "503"
   },
   {
+   "i": 306,
+   "name": "LHMC & Associated Hospitals",
+   "url": "https://lhmc-hosp.gov.in",
+   "state": "Delhi",
+   "group": "Central Hospitals",
+   "status": "timeout"
+  },
+  {
    "i": 309,
    "name": "AIIMS Rajkot",
    "url": "https://aiimsrajkot.edu.in",
@@ -826,14 +850,6 @@
    "state": "Madhya Pradesh",
    "group": "Central Hospitals",
    "status": "503"
-  },
-  {
-   "i": 317,
-   "name": "RIMS Imphal",
-   "url": "https://rims.edu.in",
-   "state": "Manipur",
-   "group": "Central Hospitals",
-   "status": "403"
   },
   {
    "i": 322,
@@ -1065,7 +1081,7 @@
    "url": "https://dme.karnataka.gov.in",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 371,
@@ -1073,7 +1089,7 @@
    "url": "https://nhm.karnataka.gov.in",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 372,
@@ -1081,7 +1097,7 @@
    "url": "https://kpsc.karnataka.gov.in/",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 380,
@@ -1337,7 +1353,7 @@
    "url": "https://gmcvizianagaram.ap.gov.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "timeout"
   },
   {
    "i": 452,
@@ -1468,6 +1484,30 @@
    "status": "503"
   },
   {
+   "i": 488,
+   "name": "GMERS Medical College, Gandhinagar",
+   "url": "https://www.gmersmchgandhinagar.com/News",
+   "state": "Gujarat",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
+   "i": 493,
+   "name": "GMERS Medical College, Panchmahal-Godhra",
+   "url": "https://gmersgodhra.com/",
+   "state": "Gujarat",
+   "group": "Medical colleges",
+   "status": "500"
+  },
+  {
+   "i": 495,
+   "name": "GMERS Medical College, Sola (Ahmedabad)",
+   "url": "https://www.gmersmchsola.com/News",
+   "state": "Gujarat",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
    "i": 496,
    "name": "GMERS Medical College, Vadnagar",
    "url": "http://gmersmchvadnagar.com/",
@@ -1484,6 +1524,14 @@
    "status": "503"
   },
   {
+   "i": 502,
+   "name": "PDU Government Medical College, Rajkot",
+   "url": "https://pdumcrajkot.org/latest-updates/",
+   "state": "Gujarat",
+   "group": "Medical colleges",
+   "status": "403"
+  },
+  {
    "i": 510,
    "name": "Haryana DMER recruitment (all state GMCs)",
    "url": "https://dmer.haryana.gov.in/site/Dmer/recruitment",
@@ -1498,6 +1546,14 @@
    "state": "Haryana",
    "group": "Medical colleges",
    "status": "503"
+  },
+  {
+   "i": 518,
+   "name": "Dr. Rajendra Prasad Govt. Medical College, Tanda",
+   "url": "https://rpgmc.ac.in/recruitments/",
+   "state": "Himachal Pradesh",
+   "group": "Medical colleges",
+   "status": "403"
   },
   {
    "i": 527,
@@ -1540,14 +1596,6 @@
    "status": "503"
   },
   {
-   "i": 578,
-   "name": "Armed Forces Medical College, Pune",
-   "url": "https://afmc.nic.in/",
-   "state": "Maharashtra",
-   "group": "Medical colleges",
-   "status": "503"
-  },
-  {
    "i": 580,
    "name": "Bharat Ratna Atal Bihari Vajpayee Medical College (PMC), Pune",
    "url": "https://www.bavmcpune.edu.in/recruitment/",
@@ -1578,14 +1626,6 @@
    "state": "Maharashtra",
    "group": "Medical colleges",
    "status": "503"
-  },
-  {
-   "i": 614,
-   "name": "Punyashlok Ahilyadevi Holkar Government Medical College, Baramati",
-   "url": "https://www.gmcbaramati.org/",
-   "state": "Maharashtra",
-   "group": "Medical colleges",
-   "status": "timeout"
   },
   {
    "i": 619,
@@ -1692,12 +1732,12 @@
    "status": "503"
   },
   {
-   "i": 652,
-   "name": "RUHS College of Medical Sciences, Jaipur",
-   "url": "https://ruhscms.org/",
-   "state": "Rajasthan",
+   "i": 666,
+   "name": "PSG Institute of Medical Sciences and Research, Coimbatore",
+   "url": "https://psgimsr.ac.in/careers/",
+   "state": "Tamil Nadu",
    "group": "Medical colleges",
-   "status": "timeout"
+   "status": "503"
   },
   {
    "i": 676,

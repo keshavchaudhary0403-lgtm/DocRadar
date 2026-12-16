@@ -6400,6 +6400,22 @@
       "state": "Telangana",
       "priority": 2,
       "why": "District Medical & Health Officer NHM contract posts (MLHP/MO, Palle Dawakhana)"
+    },
+    {
+      "name": "GMC Rajouri",
+      "url": "https://gmcr.jk.gov.in/",
+      "group": "Medical colleges",
+      "state": "Jammu and Kashmir",
+      "priority": 2,
+      "why": "Senior/Junior Resident, Tutor and MO notices"
+    },
+    {
+      "name": "JKAdWorld – J&K government jobs",
+      "url": "https://jkadworld.com/category/jammu-kashmir-jobs/government-jobs-in-jammu-kashmir/",
+      "group": "Aggregators",
+      "state": "Jammu and Kashmir",
+      "priority": 2,
+      "why": "Finds GMC and health-department notices in J&K; confirm on the official site"
     }
   ]
 }

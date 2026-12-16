@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -5341,6 +5341,30 @@
       }
     },
     {
+      "id": "esis-solapur-ugmo-walkin-2026-12-16",
+      "title": "Medical Officer (UGMO, contract) – 6 posts, walk-in",
+      "org": "Maharashtra Employees State Insurance Society (ESIS) Hospital, Solapur",
+      "category": "mo",
+      "location": "Solapur, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 6,
+      "salary": "₹75,000/month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "eligibility": "after-internship",
+      "eligibilityNote": "UGMO posts: UR 5, EWS 1; age below 37 on 16.12.2026 (SC/ST +5). Walk-in 10 AM, Medical Superintendent's office, ESIS Hospital, Hotgi Road, Solapur. Marathi and computer knowledge essential; indemnity policy needed. FreeJobAlert lists 'MBBS with PG degree' against every post, including UGMO, although separate PGMO posts exist; the official PDF could not be opened from here, so confirm the UGMO qualification with the hospital first.",
+      "officialUrl": "https://esic.gov.in/",
+      "sourceUrl": "https://www.freejobalert.com/articles/esis-hospital-solapur-recruitment-2026-medical-officer-specialist-3090740",
+      "addedOn": "2026-12-16",
+      "verified": false,
+      "requirements": {
+        "maxAge": 36,
+        "ageOn": "2026-12-16",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "aiims-delhi-prs1-medical-obg-map-pe-2026-12-17",
       "title": "Project Research Scientist-I (Medical), ICMR project MAP-PE (Obs & Gynae) – 1 post",
       "org": "AIIMS New Delhi (Dept. of Obstetrics & Gynaecology)",
@@ -5499,6 +5523,29 @@
       "requirements": {
         "internshipBy": "eventDate",
         "maxAge": 37
+      }
+    },
+    {
+      "id": "gmc-tvm-prs2-medical-emergency-walkin-2026-12-18",
+      "title": "Project Research Scientist-II (Medical) – Clinical System Architect, ICMR project – 1 post, walk-in",
+      "org": "Government Medical College, Thiruvananthapuram (Emergency Medicine)",
+      "category": "other",
+      "location": "Thiruvananthapuram, Kerala",
+      "state": "Kerala",
+      "posts": 1,
+      "salary": "₹67,000 + HRA per month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notification 2, GMCTVM/5163/2026-EN4(2), dated 11.12.2026 (Malayalam). MBBS/BVSc/BDS or equivalent; research experience and publications are desirable only. Age up to 35; up to 5 years' relaxation case by case for government research experience. One-year contract. Report at the Principal's office, Medical College, at 2 PM on 18.12.2026 with attested copies proving date of birth, qualifications, experience and address.",
+      "officialUrl": "https://tmc.kerala.gov.in",
+      "noticePdf": "https://tmc.kerala.gov.in/uploads/forms/5163%20-%202_20261215_100439.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/gmc-thiruvananthapuram-project-research-scientist-ii-clinical-system-architect-recruitment-2026-walkin-3090726",
+      "addedOn": "2026-12-16",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35
       }
     },
     {
@@ -5824,6 +5871,113 @@
       "requirements": {
         "internshipBy": "lastDate",
         "maxAge": 38
+      }
+    },
+    {
+      "id": "lbsh-delhi-jr-medical-adhoc-walkin-2026-12-21",
+      "title": "Junior Resident (Medical), ad hoc 44 days – 4 posts, walk-in",
+      "org": "Lal Bahadur Shastri Hospital, Khichripur (Govt of NCT of Delhi)",
+      "category": "jr",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 4,
+      "salary": "Pay Matrix Level 10 + allowances (Residency Scheme)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Fresh notice (File No. 8(1)/JR/LBSH/2023/IV) after the 14 Dec round. Degree from a recognised institution, Delhi Medical Council registration, internship completed within the last two years counted from 10.12.2026; those with one year of JR-ship are considered only if fresh candidates are not available. Age up to 33 on 01.07.2026 (relaxation per rules; OBC certificate from GNCTD only). Walk-in 21.12.2026 from 9 AM, no registration after 11 AM; bring originals, attested copies and a photo. The date stays open for two weeks if no suitable candidate is selected.",
+      "officialUrl": "https://health.delhi.gov.in/vacancy",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlbs_39.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/lbsh-junior-resident-medical-recruitment-2026-3090802",
+      "addedOn": "2026-12-16",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 33,
+        "ageOn": "2026-07-01",
+        "ageRelax": true,
+        "internshipBy": "eventDate"
+      }
+    },
+    {
+      "id": "cmho-balrampur-cg-mmu-mo-walkin-2026-12-21",
+      "title": "Medical Officer, Mobile Medical Unit (contract) – 1 post, walk-in",
+      "org": "CMHO Balrampur-Ramanujganj / Indian Red Cross Society district branch",
+      "category": "mo",
+      "location": "Balrampur, Chhattisgarh",
+      "state": "Chhattisgarh",
+      "posts": 1,
+      "salary": "₹80,000/month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Hindi notice for the REC Foundation CSR mobile medical unit. MBBS with Chhattisgarh Medical Council registration; applicants must be residents (mool niwasi) of Chhattisgarh. Age up to 70 for the MBBS post, counted on 1 January 2025. Collect the form at the CMHO office, Balrampur, 9:00–11:30 AM on 21.12.2026 and submit it by 12 noon (the notice's table says 12:30 PM). Bring copies of all certificates, two photos and an employer NOC if working. Selection by marks, experience and a skill/oral/written test.",
+      "officialUrl": "https://www.balrampur.gov.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s326dd0dbc6e3f4c8043749885523d6a25/uploads/2026/12/17973375015270.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/cmho-balrampur-recruitment-2026-driver-cum-support-staff-nurse-3090798",
+      "addedOn": "2026-12-16",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Chhattisgarh Medical Council"
+        ],
+        "maxAge": 70,
+        "ageOn": "2025-01-01",
+        "ageRelax": false
+      }
+    },
+    {
+      "id": "nhm-thiruvananthapuram-mo-esanjeevani-2026-12-21",
+      "title": "Medical Officer (MBBS), eSanjeevani – 2 posts",
+      "org": "NHM Thiruvananthapuram (District Health & FW Society, Arogyakeralam)",
+      "category": "mo",
+      "location": "Thiruvananthapuram, Kerala",
+      "state": "Kerala",
+      "posts": 2,
+      "salary": "₹50,000/month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-21",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notification NHM/TVM/368/2026-D9 dated 14.12.2026. MBBS with permanent TCMC/Kerala Medical Council registration; eSanjeevani or telemedicine experience desirable. Age not above 62 on 01.12.2026. Apply through the Google Form on nhmtvm.com or arogyakeralam.gov.in by 5 PM, 21 Dec 2026, with the ₹350 fee receipt. Selection by qualification, experience and written test/interview. Specialist posts in the same notice need a PG qualification.",
+      "officialUrl": "https://arogyakeralam.gov.in",
+      "noticePdf": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/Notification-Dec-2026.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/nhm-thiruvananthapuram-recruitment-2026-apply-online-for-specialist-doctor-medical-officer-and-more-posts-3090638",
+      "addedOn": "2026-12-16",
+      "verified": true,
+      "requirements": {
+        "registration": "permanent",
+        "councils": [
+          "Travancore-Cochin Medical Council"
+        ],
+        "maxAge": 62,
+        "ageOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "gmc-rajouri-nonpg-sr-tutor-radiodiagnosis-2026-12-21",
+      "title": "Senior Resident/Tutor, Radio-diagnosis (non-PG candidates) – 3 posts",
+      "org": "Government Medical College & Associated Hospital, Rajouri",
+      "category": "jr",
+      "location": "Rajouri, Jammu and Kashmir",
+      "state": "Jammu and Kashmir",
+      "posts": 3,
+      "salary": null,
+      "mode": "Apply offline",
+      "lastDate": "2026-12-21",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement dated 08.12.2026. MBBS with at least one year's experience in a Radio-diagnosis department; MD/MS candidates get preference and non-PG doctors are engaged only if none are available, for six months or until one joins. Open to candidates of the UT of Jammu and Kashmir. Age up to 50. Submit the form with a ₹500 J&K Bank draft at the Principal's office, GMC Rajouri, by 4 PM, 21 Dec 2026. Other posts in the notice need MD/MS. Details from JKAdWorld; not yet confirmed on the college site.",
+      "officialUrl": "https://gmcr.jk.gov.in/",
+      "sourceUrl": "https://jkadworld.com/jammu-kashmir-jobs/gmc-rajouri-recruitment-2026-6/",
+      "addedOn": "2026-12-16",
+      "verified": false,
+      "requirements": {
+        "maxAge": 50
       }
     },
     {
@@ -6303,6 +6457,31 @@
       "requirements": {}
     },
     {
+      "id": "bjmc-ahmedabad-vrdl-prs1-medical-walkin-2026-12-29",
+      "title": "Project Research Scientist-I (Medical), VRDL – 1 post, walk-in",
+      "org": "B.J. Medical College, Civil Hospital, Ahmedabad (Microbiology)",
+      "category": "other",
+      "location": "Ahmedabad, Gujarat",
+      "state": "Gujarat",
+      "posts": 1,
+      "salary": "₹67,000 + HRA per month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "eligibility": "after-internship",
+      "eligibilityNote": "ICMR project staff advertisement, December 2026. MBBS/BVSc/BDS from a recognised college; age up to 35 on the interview date, relaxation per rules. The medical post is interviewed on 29.12.2026 (other posts on 28 and 30 Dec). Report 9:30 AM at the Microbiology Department, 2nd Floor, B.J. Medical College, Asarwa, with the prescribed form, originals, photocopies and photo ID. A screening test may be held.",
+      "officialUrl": "https://bjmcabd.edu.in/category/announcements/",
+      "noticePdf": "https://bjmcabd.edu.in/wp-content/uploads/2026/12/Advertisement_for_ICMR_project_staff_December_2026.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/bjmc-ahmedabad-recruitment-2026-deo-mts-laboratory-technician-pts-3090604",
+      "addedOn": "2026-12-16",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-29",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "aniims-prs1-medical-tarang-ai-2026-12-30",
       "title": "Project Research Scientist-I (Medical), ICMR TARANG-AI project – 1 post",
       "org": "Andaman & Nicobar Islands Institute of Medical Sciences (ANIIMS)",
@@ -6523,6 +6702,31 @@
       "requirements": {
         "maxAge": 40,
         "ageRelax": true
+      }
+    },
+    {
+      "id": "dvc-medical-officer-16-2027-01-04",
+      "title": "Medical Officer (M2, Level 10) – 16 posts",
+      "org": "Damodar Valley Corporation (DVC)",
+      "category": "mo",
+      "location": "DVC establishments (head office Kolkata, West Bengal)",
+      "state": "West Bengal",
+      "posts": 16,
+      "salary": "₹56,100–1,77,500 (Level 10) + NPA + allowances",
+      "mode": "Apply online",
+      "lastDate": "2027-01-04",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt PLR/MO/03/2026/03 dated 15.12.2026 (UR 5, OBC-NCL 7, SC 1, ST 2, EWS 1). MBBS from a recognised Indian college with MCI/NMC registration and one year's work experience after internship; foreign medical degrees not accepted. Age up to 40 on the closing date, with usual relaxation. Apply on dvc.gov.in by 11:59 PM, 4 Jan 2027; fee ₹300 (SC/ST/PwBD/ex-servicemen/women exempt). Computer-based test, then document check and medical. Service bond: one year's probation plus three years. Posting at any DVC establishment. Details from FreeJobAlert; the official PDF could not be opened from here.",
+      "officialUrl": "https://www.dvc.gov.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/dvc-medical-officer-recruitment-2026-3090812",
+      "addedOn": "2026-12-16",
+      "verified": false,
+      "requirements": {
+        "maxAge": 40,
+        "ageOn": "2027-01-04",
+        "ageRelax": true,
+        "registration": "any"
       }
     },
     {
@@ -7072,7 +7276,31 @@
       "requirements": {
         "maxAge": 65
       }
+    },
+    {
+      "id": "aiims-deoghar-jr-nonacad-rolling-2026-12-15",
+      "title": "Junior Resident (Non-Academic) – 24 posts, weekday walk-in",
+      "org": "AIIMS Deoghar",
+      "category": "jr",
+      "location": "Deoghar, Jharkhand",
+      "state": "Jharkhand",
+      "posts": 24,
+      "salary": "₹56,100 (Level 10) + NPA + allowances",
+      "mode": "Walk-in",
+      "lastDate": null,
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice AIIMS/DEO/ACAD.SEC./REGISTRAR/2026-27/943 dated 15.12.2026: walk-in Monday to Friday (likely every week, subject to seats), report 11 AM–4 PM; no closing date given. The notice names two venues (Registrar Office, 3rd Floor, Academic Building; and 4th Floor, Administrative Block, Devipur campus) and says the interview date will be notified on the AIIMS Deoghar website, so check there before travelling. MBBS; not open to those who have completed 18 months of junior residency. Age up to 33 on the interview date (SC/ST +5, OBC +3). Fee by demand draft: UR ₹3,000, OBC/EWS ₹1,000; none for SC/ST/PwD/women. Six months, extendable to 18 months in all.",
+      "officialUrl": "https://www.aiimsdeoghar.edu.in",
+      "noticePdf": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/adv_appl_form_jrna_15122026124933918.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-deoghar-junior-resident-non-academic-recruitment-2026-3090656",
+      "addedOn": "2026-12-16",
+      "verified": true,
+      "requirements": {
+        "maxAge": 33,
+        "ageRelax": true
+      }
     }
   ],
-  "updatedAt": "2026-12-15T01:47:04.602Z"
+  "updatedAt": "2026-12-16T01:31:34.310Z"
 }
