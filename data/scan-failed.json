@@ -1,16 +1,8 @@
 {
- "date": "2026-12-16",
- "total": 800,
- "ok": 568,
+ "date": "2026-12-17",
+ "total": 802,
+ "ok": 573,
  "failed": [
-  {
-   "i": 1,
-   "name": "Employment News (Govt of India)",
-   "url": "https://employmentnews.gov.in",
-   "state": "All India",
-   "group": "National portals",
-   "status": "503"
-  },
   {
    "i": 4,
    "name": "NBEMS (NEET-PG, DNB)",
@@ -100,14 +92,6 @@
    "status": "403"
   },
   {
-   "i": 27,
-   "name": "GAIL",
-   "url": "https://gailonline.com",
-   "state": "Delhi",
-   "group": "PSUs",
-   "status": "timeout"
-  },
-  {
    "i": 30,
    "name": "Power Grid",
    "url": "https://www.powergrid.in",
@@ -180,14 +164,6 @@
    "status": "503"
   },
   {
-   "i": 63,
-   "name": "THDC India Ltd careers",
-   "url": "https://www.thdc.co.in",
-   "state": "Uttarakhand",
-   "group": "PSUs",
-   "status": "503"
-  },
-  {
    "i": 64,
    "name": "Damodar Valley Corporation",
    "url": "https://www.dvc.gov.in",
@@ -236,14 +212,6 @@
    "status": "503"
   },
   {
-   "i": 93,
-   "name": "IIT Guwahati",
-   "url": "https://www.iitg.ac.in/iitg_reqr",
-   "state": "Assam",
-   "group": "Central Govt",
-   "status": "timeout"
-  },
-  {
    "i": 96,
    "name": "Northeast Frontier Railway",
    "url": "https://nfr.indianrailways.gov.in/offerings/vacancies",
@@ -255,6 +223,14 @@
    "i": 98,
    "name": "Central University of South Bihar",
    "url": "https://www.cusb.ac.in/",
+   "state": "Bihar",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
+   "i": 99,
+   "name": "Danapur Cantonment Board",
+   "url": "https://danapur.cantt.gov.in/doc_category/careers/",
    "state": "Bihar",
    "group": "Central Govt",
    "status": "503"
@@ -308,14 +284,6 @@
    "status": "503"
   },
   {
-   "i": 125,
-   "name": "NIT Goa",
-   "url": "https://www.nitgoa.ac.in/recruitment.html",
-   "state": "Goa",
-   "group": "Central Govt",
-   "status": "timeout"
-  },
-  {
    "i": 126,
    "name": "Ahmedabad Cantonment Board",
    "url": "https://ahmedabad.cantt.gov.in/doc_category/careers/",
@@ -348,12 +316,12 @@
    "status": "503"
   },
   {
-   "i": 140,
-   "name": "Central University of Kashmir",
-   "url": "https://www.cukashmir.ac.in/",
-   "state": "Jammu and Kashmir",
+   "i": 138,
+   "name": "NIT Hamirpur",
+   "url": "https://nith.ac.in/advertisement-recruitments",
+   "state": "Himachal Pradesh",
    "group": "Central Govt",
-   "status": "503"
+   "status": "500"
   },
   {
    "i": 142,
@@ -372,6 +340,14 @@
    "status": "503"
   },
   {
+   "i": 148,
+   "name": "Belagavi Cantonment Board",
+   "url": "https://belgaum.cantt.gov.in/doc_category/careers/",
+   "state": "Karnataka",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
    "i": 157,
    "name": "Rail Wheel Factory Bengaluru",
    "url": "https://rwf.indianrailways.gov.in/offerings/vacancies",
@@ -386,14 +362,6 @@
    "state": "Karnataka",
    "group": "Central Govt",
    "status": "503"
-  },
-  {
-   "i": 159,
-   "name": "Central University of Kerala",
-   "url": "https://www.cukerala.ac.in/",
-   "state": "Kerala",
-   "group": "Central Govt",
-   "status": "timeout"
   },
   {
    "i": 160,
@@ -468,6 +436,14 @@
    "status": "503"
   },
   {
+   "i": 182,
+   "name": "Chhatrapati Sambhajinagar Cantonment Board",
+   "url": "https://aurangabad.cantt.gov.in/doc_category/careers/",
+   "state": "Maharashtra",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
    "i": 183,
    "name": "Deolali Cantonment Board",
    "url": "https://deolali.cantt.gov.in/doc_category/careers/",
@@ -530,14 +506,6 @@
    "state": "Meghalaya",
    "group": "Central Govt",
    "status": "503"
-  },
-  {
-   "i": 205,
-   "name": "NIT Nagaland",
-   "url": "https://www.nitnagaland.ac.in/index.php/recruitment",
-   "state": "Nagaland",
-   "group": "Central Govt",
-   "status": "timeout"
   },
   {
    "i": 217,
@@ -612,12 +580,12 @@
    "status": "503"
   },
   {
-   "i": 242,
-   "name": "EFL University",
-   "url": "https://www.efluniversity.ac.in/",
+   "i": 246,
+   "name": "NIT Warangal",
+   "url": "https://nitw.ac.in/page/?url=/Recruitment",
    "state": "Telangana",
    "group": "Central Govt",
-   "status": "503"
+   "status": "404"
   },
   {
    "i": 247,
@@ -748,6 +716,14 @@
    "status": "503"
   },
   {
+   "i": 272,
+   "name": "Varanasi Cantonment Board",
+   "url": "https://varanasi.cantt.gov.in/doc_category/careers/",
+   "state": "Uttar Pradesh",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
    "i": 273,
    "name": "Dehradun Cantonment Board",
    "url": "https://dehradun.cantt.gov.in/doc_category/careers/",
@@ -760,6 +736,14 @@
    "name": "Roorkee Cantonment Board",
    "url": "https://roorkee.cantt.gov.in/doc_category/careers/",
    "state": "Uttarakhand",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
+   "i": 279,
+   "name": "Barrackpore Cantonment Board",
+   "url": "https://barrackpore.cantt.gov.in/doc_category/careers/",
+   "state": "West Bengal",
    "group": "Central Govt",
    "status": "503"
   },
@@ -828,14 +812,6 @@
    "status": "503"
   },
   {
-   "i": 306,
-   "name": "LHMC & Associated Hospitals",
-   "url": "https://lhmc-hosp.gov.in",
-   "state": "Delhi",
-   "group": "Central Hospitals",
-   "status": "timeout"
-  },
-  {
    "i": 309,
    "name": "AIIMS Rajkot",
    "url": "https://aiimsrajkot.edu.in",
@@ -848,6 +824,22 @@
    "name": "AIIMS Bhopal",
    "url": "https://aiimsbhopal.edu.in",
    "state": "Madhya Pradesh",
+   "group": "Central Hospitals",
+   "status": "503"
+  },
+  {
+   "i": 319,
+   "name": "AIIMS Bhubaneswar",
+   "url": "https://aiimsbhubaneswar.nic.in",
+   "state": "Odisha",
+   "group": "Central Hospitals",
+   "status": "503"
+  },
+  {
+   "i": 321,
+   "name": "AIIMS Bathinda",
+   "url": "https://aiimsbathinda.edu.in",
+   "state": "Punjab",
    "group": "Central Hospitals",
    "status": "503"
   },
@@ -1081,7 +1073,7 @@
    "url": "https://dme.karnataka.gov.in",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 371,
@@ -1089,7 +1081,7 @@
    "url": "https://nhm.karnataka.gov.in",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 372,
@@ -1097,7 +1089,15 @@
    "url": "https://kpsc.karnataka.gov.in/",
    "state": "Karnataka",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
+  },
+  {
+   "i": 378,
+   "name": "Ladakh Administration",
+   "url": "https://ladakh.gov.in",
+   "state": "Ladakh",
+   "group": "State Govt",
+   "status": "503"
   },
   {
    "i": 380,
@@ -1324,6 +1324,14 @@
    "status": "503"
   },
   {
+   "i": 429,
+   "name": "ACSR Govt Medical College Nellore / GGH Nellore (district portal notices)",
+   "url": "https://spsnellore.ap.gov.in/past-notices/recruitment/",
+   "state": "Andhra Pradesh",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
    "i": 432,
    "name": "DME Andhra Pradesh (SR/JR notifications)",
    "url": "https://dme.ap.nic.in/",
@@ -1353,7 +1361,7 @@
    "url": "https://gmcvizianagaram.ap.gov.in/",
    "state": "Andhra Pradesh",
    "group": "Medical colleges",
-   "status": "timeout"
+   "status": "503"
   },
   {
    "i": 452,
@@ -1484,28 +1492,12 @@
    "status": "503"
   },
   {
-   "i": 488,
-   "name": "GMERS Medical College, Gandhinagar",
-   "url": "https://www.gmersmchgandhinagar.com/News",
-   "state": "Gujarat",
-   "group": "Medical colleges",
-   "status": "503"
-  },
-  {
    "i": 493,
    "name": "GMERS Medical College, Panchmahal-Godhra",
    "url": "https://gmersgodhra.com/",
    "state": "Gujarat",
    "group": "Medical colleges",
    "status": "500"
-  },
-  {
-   "i": 495,
-   "name": "GMERS Medical College, Sola (Ahmedabad)",
-   "url": "https://www.gmersmchsola.com/News",
-   "state": "Gujarat",
-   "group": "Medical colleges",
-   "status": "503"
   },
   {
    "i": 496,
@@ -1522,14 +1514,6 @@
    "state": "Gujarat",
    "group": "Medical colleges",
    "status": "503"
-  },
-  {
-   "i": 502,
-   "name": "PDU Government Medical College, Rajkot",
-   "url": "https://pdumcrajkot.org/latest-updates/",
-   "state": "Gujarat",
-   "group": "Medical colleges",
-   "status": "403"
   },
   {
    "i": 510,
@@ -1724,22 +1708,6 @@
    "status": "503"
   },
   {
-   "i": 639,
-   "name": "VIMSAR, Burla",
-   "url": "https://vimsar.ac.in/pages/recruitment",
-   "state": "Odisha",
-   "group": "Medical colleges",
-   "status": "503"
-  },
-  {
-   "i": 666,
-   "name": "PSG Institute of Medical Sciences and Research, Coimbatore",
-   "url": "https://psgimsr.ac.in/careers/",
-   "state": "Tamil Nadu",
-   "group": "Medical colleges",
-   "status": "503"
-  },
-  {
    "i": 676,
    "name": "DME Telangana",
    "url": "https://dme.telangana.gov.in/",
@@ -1858,6 +1826,14 @@
    "state": "Maharashtra",
    "group": "State Govt",
    "status": "503"
+  },
+  {
+   "i": 801,
+   "name": "GMC Rajouri",
+   "url": "https://gmcr.jk.gov.in/",
+   "state": "Jammu and Kashmir",
+   "group": "Medical colleges",
+   "status": "ENOTFOUND"
   }
  ]
 }

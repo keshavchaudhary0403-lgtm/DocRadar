@@ -6416,6 +6416,14 @@
       "state": "Jammu and Kashmir",
       "priority": 2,
       "why": "Finds GMC and health-department notices in J&K; confirm on the official site"
+    },
+    {
+      "name": "Odisha Jobs Desk",
+      "url": "https://odishajobsdesk.in/",
+      "group": "Aggregators",
+      "state": "Odisha",
+      "priority": 2,
+      "why": "Odisha-focused aggregator that lists NHM/CDMPHO medical officer walk-ins and DMET junior resident notices"
     }
   ]
 }

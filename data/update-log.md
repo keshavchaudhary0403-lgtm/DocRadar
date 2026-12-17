@@ -1,5 +1,23 @@
 # DocRadar update log
 
+## 2026-12-17
+- **Reduced run:** capped at 100 web calls (about 98 used: searches, page fetches and PDF downloads), so the section 2 queries were merged into 36 broader searches and failed sources were not retried one by one. The scan and the digest review were done in full.
+- New: 5
+  - CMO Muzaffarnagar (NHM) – MO / EMO, 11 posts, by 1 Jan 2027 (Uttar Pradesh; official PDF)
+  - APSRTC – Medical Officer (General), 7 posts, by 29 Dec, 3 years' experience needed (Andhra Pradesh; official PDF)
+  - College of Horticulture Bermiok (CAU) – MO, 1 post, walk-in 6 Jan 2027 (Sikkim; official PDF)
+  - HBCH/MPMMCC Varanasi (TMC) – SR/MO General Medicine, 2 posts, by 26 Dec (Uttar Pradesh; official PDF)
+  - OUAT College of Agriculture Bhawanipatna – part-time MO, 1 post, by 29 Dec (Odisha; unverified, ouat.ac.in reset the connection)
+- Updated: 2
+  - ECHS Clement Town MO (Uttarakhand): newer notice, last date 29 → 31 Dec, experience 5 → 3 years, new official PDF
+  - VMMC & Safdarjung JR (Non-PG), already closed: corrigendum of 16 Dec, provisional list 17 Dec, final list 19 Dec (correction deadline printed as 18.02.2026, probably a misprint)
+  - Other open listings were compared only with today's tables and digest; their notices were not re-opened.
+- State group covered: Thursday – Andhra Pradesh, Telangana, Odisha, Chhattisgarh, Madhya Pradesh (6 merged searches; results showed only closed or already listed notices beyond the two added above)
+- Listing tables: rows read about 290 (FreeJobAlert medical table ~250 rows, 16 Jul–16 Dec, one page; MySarkariNaukri medical officer page 1 of 98, 20 rows, page 2 refused; GovtJobsAlert medical 20 of 141 rows, rest behind load-more) · already listed about 35 · added 5 · Medical Dialogues, SahiSarkariJobs and CentralStateJobs not queried separately · skipped: District Surgeon Solapur MO (walk-in 17 Dec only for applications handed in 9–13 Dec), BMH Delhi SR 7 and SVBP SR (Senior Resident posts; PG preferred), GMC Ambikapur (faculty/SR), DHS Tiruchirappalli and Nilgiris (AYUSH/naturopathy), PDUNIPPD per-visit doctors (PG needed), ESIC Faridabad MRU RS-II (MBBS + 3 yrs research), NAM Beed (AYUSH), ESIC IMO Gr-II 871 (CMSE-2025 candidates only), and the rows skipped on 14–16 Dec (DTC, RCC, port CMOs, IOCL, AIAHL, SAI, ICAR-CRRI, NHSRC, GDCH Goa, BAVMC Pune, HBCH fellowship), plus PG/SR/faculty, dental, nursing and technical rows. Reconciliation: FreeJobAlert table re-read at the end, unchanged; 0 missing.
+- Searches run: 39 (36 for sections 2 and 7, 3 for listing tables) · Sources: scanned 802 of 802 · ok 573 · failed 229 (808 s) · digest reviewed in full in four ranges by subagents · failed and still not covered: all 229, listed in data/scan-failed.json for the catch-up run. They include NBEMS, AFMS, Navy, CRPF, BSF, Assam Rifles, ESIC, NTPC, BHEL, Coal India, RML, several AIIMS, the railway zones, DME Telangana and Odisha health/NHM/DMET. PGIMER, AIIMS Kalyani, TMC and BHU loaded but showed no recruitment links.
+- Section 7: no open defence listing (AFMS SSC closed; search showed no new entry). Nothing open in: Arunachal Pradesh, Assam, Bihar, Goa, Meghalaya, Mizoram, Nagaland, Tripura, Ladakh, Lakshadweep. Everything closes within 3 days in Manipur, Chandigarh, Tamil Nadu. Merged gap searches found only closed notices.
+- Notes: exams: search results show no official NEET-PG 2027, UPSC CMS 2027, INI-CET July 2027 or NExT notice; pages not opened. For the catch-up run: OUAT PDF (New-Doc-12-16-2026-15.46-2.pdf), DVC MO PDF, JIPMER PRS-II/III advert (connection failed), ICMR-NIRWH PRS-II Medical (connection failed), GMERS Gotri job page (406), HBCH Varanasi anaesthesia MO PDF (tmc.gov.in downloads work again). Closed leads: MMC Chennai ATDILI (closed 30 Nov, not a doctor post), AFMC VRDL Scientist-B (closed 26 Aug), RUHS HIV project (closed 3 Aug), VMGMC Solapur MO (March notice, prefers PG). Source added (1): Odisha Jobs Desk.
+
 ## 2026-12-16
 - **Reduced run:** this unattended run was capped at 100 web calls (searches + page fetches; about 98 used), so the section 2 queries were merged into 31 broader searches instead of being run one by one, and failed sources were not retried individually. The listing tables, the full source scan and the digest review were done in full except where noted below.
 - New: 9
