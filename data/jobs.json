@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -5981,6 +5981,35 @@
       }
     },
     {
+      "id": "gipmer-delhi-jr-adhoc-2026-12-21",
+      "title": "Junior Resident (ad hoc, 44 days) – 9 posts, interview 23 Dec",
+      "org": "G.B. Pant Institute of Postgraduate Medical Education & Research (GIPMER), Govt of NCT of Delhi",
+      "category": "jr",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 9,
+      "salary": "Pay Level 10 (₹56,100–1,77,500) + allowances",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-21",
+      "eventDate": "2026-12-23",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Cardiology 3, Blood Bank 2, Neurology 1, Nursing Home 1, Gastroenterology 1, Anaesthesia 1. MBBS with internship completed within one year of the last date; valid DMC registration at joining (DMC acknowledgement accepted at interview). Age up to 30 on 21.12.2026 (SC/ST +5, OBC Delhi +3; relaxed to 40 if posts stay vacant). Submit the Annexure-1 application at Academic Cell, 5th Floor, D-Block by 21.12.2026, 4 PM; interview 23.12.2026 at noon (report 11 AM) in the department. GIPMER's current JRs cannot apply.",
+      "officialUrl": "https://health.delhi.gov.in/vacancy",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/rgpimrj.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/gipmer-recruitment-2026-junior-resident-3091508",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 30,
+        "ageOn": "2026-12-21",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "dhfws-purulia-nhm-mo-2026-12-22",
       "title": "Medical Officer (NUHM 2, XV-FC 2) – NHM contract, 4 posts",
       "org": "District Health & FW Samiti, Purulia (CMOH Purulia, NHM)",
@@ -6084,6 +6113,35 @@
       }
     },
     {
+      "id": "pt-mmmh-delhi-jr-adhoc-walkin-2026-12-22",
+      "title": "Junior Resident (ad hoc, 89 days) – 2 posts, walk-in",
+      "org": "Pt. Madan Mohan Malaviya Hospital, Malviya Nagar (Govt of NCT of Delhi)",
+      "category": "jr",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 2,
+      "salary": "₹56,100 + NPA (Pay Level 10) + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement No. 17/2026. MBBS, Delhi Medical Council registration, less than one year of JR done; internship completed between 22.12.2024 and 21.12.2026 (fresh candidates preferred). Age on interview day: 30 (OBC 33, SC/ST 35, PwBD +10). Registration 9–11 AM on 22.12.2026 at the Conference Hall, 3rd Floor; bring originals. No fee.",
+      "officialUrl": "https://health.delhi.gov.in/vacancy",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wptmh_26.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/pt-mmmh-junior-resident-doctors-recruitment-2026-3091749",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "2026-12-21",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 30,
+        "ageOn": "2026-12-22",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "aiims-delhi-prs2-medical-rpc-retinoblastoma-2026-12-23",
       "title": "Project Research Scientist-II (Medical), ICMR retinoblastoma project – 1 post",
       "org": "AIIMS New Delhi (Dr. R.P. Centre for Ophthalmic Sciences)",
@@ -6130,6 +6188,55 @@
         "maxAge": 69,
         "ageOn": "2026-12-07",
         "internshipBy": "eventDate"
+      }
+    },
+    {
+      "id": "kgmu-sr-unreg-nonpg-jr-walkin-2026-12-23",
+      "title": "Non-PG Junior Resident or Senior Resident (unregistered) – 13 posts, walk-in 26 Dec",
+      "org": "King George's Medical University (KGMU), Gandhi Memorial & Associated Hospitals",
+      "category": "jr",
+      "location": "Lucknow, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 13,
+      "salary": "As per University rules",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-23",
+      "eventDate": "2026-12-26",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt 36811/SR/JR/2026: Vascular Surgery 2, Thoracic Surgery 1, Critical Care Medicine 3, PCCM 2, CVTS 3, Medical Oncology 2; each seat goes to an unregistered SR (MD/MS/DNB) or a non-PG JR. Non-PG JR: MBBS with internship, within 5 years of internship completion, age up to 40 on the interview date, at most 36 months' total service; state registration before joining. Submit the application form at the MS office by 23 Dec 2026; walk-in 26 Dec 2026, report 1:30 PM, Committee Hall, MS Office. Interview fee ₹3,000 (SC/ST ₹2,000).",
+      "officialUrl": "https://www.kgmu.org",
+      "noticePdf": "https://www.kgmu.org/upload_file/user_download/f667a7e4bd58975bf78871e03b7b2a21.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/kgmu-recruitment-2026-senior-resident-or-d-g-non-pg-junior-resident-3091629",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 40,
+        "ageOn": "2026-12-26"
+      }
+    },
+    {
+      "id": "cmc-coimbatore-vrdl-prs1-medical-2026-12-23",
+      "title": "Project Research Scientist-I (Medical), State-level VRDL – 1 post",
+      "org": "Coimbatore Medical College & Hospital (Dept. of Microbiology, VRDL)",
+      "category": "other",
+      "location": "Coimbatore, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "posts": 1,
+      "salary": "₹67,000 + HRA",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-23",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt. No. VRDL-CMC-CBE/02/2026, contract for one year under DHR/ICMR VRDL routine and syndromic surveillance. Essential: MBBS (or BDS/B.V.Sc with experience); MD, post-doctoral research and two years' R&D experience are desirable. Send application in the prescribed format by registered/speed post to the Dean, Coimbatore Medical College by 23 Dec 2026, with an advance copy to cmcvrdl@gmail.com. Max age 35 with relaxation per GoI rules. (Notice gives 5 PM in one place and 3 PM in another; aim for 3 PM.)",
+      "officialUrl": "https://cmccbe.ac.in/notice/",
+      "noticePdf": "https://cmccbe.ac.in/wp-content/uploads/2024/08/CMC-VRDL-Recruitment-Notification-Dec-2026.pdf",
+      "sourceUrl": "https://cmccbe.ac.in/notice/",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
       }
     },
     {
@@ -6187,6 +6294,34 @@
         "maxAge": 40,
         "ageOn": "2026-12-24",
         "ageRelax": true
+      }
+    },
+    {
+      "id": "mcgm-acworth-leprosy-hospital-mo-2026-12-24",
+      "title": "Medical Officer (Special Hospital), contract 179 days – 1 post",
+      "org": "Acworth Municipal Leprosy Hospital, Wadala – Municipal Corporation of Greater Mumbai (MCGM)",
+      "category": "mo",
+      "location": "Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 1,
+      "salary": "₹90,000/month (honorarium)",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-24",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice dated 15.12.2026 (Marathi). MBBS with Maharashtra Medical Council registration required; first preference to a PG degree in Medicine/Dermatology/PSM, second to a PG diploma in Dermatology/PSM. Age 18–38. Contract for 179 days or until regular appointment. Application fee ₹1,027 paid at an MCGM CFC. Submit the application at the Medical Superintendent's office, Acworth Municipal Leprosy Hospital, Wadala (W), Mumbai 400034, from 17 to 24 Dec 2026 by 4 PM (working days).",
+      "officialUrl": "https://mcgm.gov.in/",
+      "noticePdf": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/%e0%a4%9c%e0%a4%be%e0%a4%b9%e0%a4%bf%e0%a4%b0%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%9a%e0%a4%be%20%e0%a4%ae%e0%a4%b8%e0%a5%81%e0%a4%a6%e0%a4%be.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/mcgm-medical-officer-special-hospital-recruitment-2026-3091575",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "councils": [
+          "Maharashtra Medical Council"
+        ],
+        "maxAge": 38,
+        "ageRelax": false
       }
     },
     {
@@ -6624,6 +6759,78 @@
       }
     },
     {
+      "id": "aiims-delhi-jr-jan-2027-session-2026-12-30",
+      "title": "Junior Resident (MBBS/BDS), January 2027 session – 220 posts",
+      "org": "AIIMS New Delhi",
+      "category": "jr",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 220,
+      "salary": "₹56,100 (Pay Level 10) + allowances",
+      "mode": "Apply online",
+      "lastDate": "2026-12-30",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. F.01/2027-AS/JR dated 16.12.2026, term 1 Jan–30 Jun 2027, 220 posts in 30 departments (76 Emergency Medicine, 31 Surgery JPNATC; 8 of the posts are dental). MBBS/BDS including internship passed on or after 1 Jan 2024; permanent DMC/State Medical Council registration; at most three JR terms in all. AIIMS New Delhi graduates first, then merit by INI-CET January 2027 rank or MBBS aggregate (FMGE % for foreign graduates). Security deposit ₹25,000 by electronic transfer. Apply online at aiimsexams.ac.in by 30 Dec 2026, 5 PM.",
+      "officialUrl": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-delhi-junior-resident-recruitment-2026-3091403",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "permanent"
+      }
+    },
+    {
+      "id": "dh-beed-mo-art-msacs-2026-12-30",
+      "title": "Medical Officer (ART Centre, MSACS contract) – 2 posts",
+      "org": "District Hospital Beed & SRTR Government Medical College, Ambajogai (Maharashtra State AIDS Control Society)",
+      "category": "mo",
+      "location": "Beed, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 2,
+      "salary": "₹72,000/month consolidated",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-30",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt dated 17.12.2026: 1 post at the ART Centre, District Hospital Beed and 1 at the ART Plus Centre, SRTR GMC Ambajogai. MBBS with State Medical Council/NMC registration and 6 months' work experience; HIV/AIDS programme experience and MD/diploma in medicine preferred. Upper age 60 on the advertisement date. Apply by registered/speed post or in person at the Civil Surgeon Office, District Hospital Beed by 30.12.2026. The notice prints the interview date as 02/01/2026, apparently meaning 2 Jan 2027; confirm with the office.",
+      "officialUrl": "https://beed.gov.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/12/17974952748135.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/district-hospital-beed-medical-officer-art-recruitment-2026-3091531",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "maxAge": 60,
+        "ageOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "gmc-miraj-mo-group-b-2026-12-30",
+      "title": "Medical Officer (Group B, contract, 120 days) – 2 posts, walk-in interview",
+      "org": "Government Medical College & Hospital, Miraj",
+      "category": "mo",
+      "location": "Miraj, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 2,
+      "salary": "Fixed monthly honorarium as per GR MED-2019/262 dated 31 Dec 2020",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-30",
+      "eventDate": "2026-12-30",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Temporary contract for 120 days via local selection committee until bonded/MPSC candidates join; bonded candidates preferred, with preference order for graduates of GMC Miraj, other Maharashtra govt colleges, MUHS and deemed universities. Application forms available free at the establishment section until 27 Dec 2026; interview on 30 Dec 2026 at the College Council hall, GMC Miraj. Age limit 40 (open) / 45 (backward classes). Those employed elsewhere need NOC/relieving order.",
+      "officialUrl": "https://www.gmcmiraj.edu.in/17-12-2026-advertisement-medical-officer-group-b",
+      "noticePdf": "https://www.gmcmiraj.edu.in/sites/default/files/2026-12/DocScanner%2017%20Dec%202026%202-34%20pm.pdf",
+      "sourceUrl": "https://www.gmcmiraj.edu.in/17-12-2026-advertisement-medical-officer-group-b",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 40,
+        "ageRelax": true
+      }
+    },
+    {
       "id": "echs-clement-town-mo-dehradun-2026-12-29",
       "title": "Medical Officer, ECHS Polyclinic Clement Town (contract) – 1 post",
       "org": "ECHS, Station Headquarters (ECHS Cell) Clement Town",
@@ -6830,6 +7037,30 @@
         "ageOn": "2027-01-04",
         "ageRelax": true,
         "registration": "any"
+      }
+    },
+    {
+      "id": "dapcu-gadchiroli-mo-msacs-2027-01-04",
+      "title": "Medical Officer, DAPCU (MSACS contract) – 1 post",
+      "org": "District AIDS Prevention & Control Unit (DAPCU), Civil Hospital Gadchiroli (Maharashtra State AIDS Control Society)",
+      "category": "mo",
+      "location": "Gadchiroli, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 1,
+      "salary": "₹72,000/month consolidated",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-04",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt dated 18.12.2026. MBBS with valid State Medical Council/NMC registration and work experience in the HIV/AIDS programme (duration not stated). Upper age limit 65 on the advertisement date. Contract with 3 months' probation. Apply on the prescribed form by registered/speed post or in person to the Civil Surgeon, DAPCU, General Hospital Gadchiroli 442605 by 04.01.2027; shortlisted candidates get a written test/interview by email.",
+      "officialUrl": "https://www.gadchiroli.nic.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s35e388103a391daabe3de1d76a6739ccd/uploads/2026/12/17975060604848.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/dapcu-recruitment-2026-medical-officer-ictc-lab-tech-3091685",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "maxAge": 65,
+        "ageOn": "2026-12-18"
       }
     },
     {
@@ -7430,5 +7661,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T01:28:11.177Z"
+  "updatedAt": "2026-12-18T01:52:33.052Z"
 }

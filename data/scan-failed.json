@@ -1,7 +1,7 @@
 {
- "date": "2026-12-17",
- "total": 802,
- "ok": 573,
+ "date": "2026-12-18",
+ "total": 803,
+ "ok": 568,
  "failed": [
   {
    "i": 4,
@@ -244,6 +244,14 @@
    "status": "503"
   },
   {
+   "i": 102,
+   "name": "IIT Patna",
+   "url": "https://www.iitp.ac.in/vacancies",
+   "state": "Bihar",
+   "group": "Central Govt",
+   "status": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
    "i": 108,
    "name": "South East Central Railway",
    "url": "https://secr.indianrailways.gov.in/offerings/vacancies",
@@ -258,6 +266,14 @@
    "state": "Delhi",
    "group": "Central Govt",
    "status": "503"
+  },
+  {
+   "i": 116,
+   "name": "NCDC Delhi",
+   "url": "https://ncdc.mohfw.gov.in/includes/Work_With_Us/Vacancies.php",
+   "state": "Delhi",
+   "group": "Central Govt",
+   "status": "403"
   },
   {
    "i": 119,
@@ -945,7 +961,7 @@
    "url": "https://state.bihar.gov.in/health/CitizenHome.html",
    "state": "Bihar",
    "group": "State Govt",
-   "status": "timeout"
+   "status": "fetch failed"
   },
   {
    "i": 348,
@@ -1041,7 +1057,7 @@
    "url": "https://nhm.hp.gov.in",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 364,
@@ -1049,7 +1065,7 @@
    "url": "https://hppsc.hp.gov.in",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 366,
@@ -1537,7 +1553,7 @@
    "url": "https://rpgmc.ac.in/recruitments/",
    "state": "Himachal Pradesh",
    "group": "Medical colleges",
-   "status": "403"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 527,
@@ -1708,6 +1724,14 @@
    "status": "503"
   },
   {
+   "i": 639,
+   "name": "VIMSAR, Burla",
+   "url": "https://vimsar.ac.in/pages/recruitment",
+   "state": "Odisha",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
    "i": 676,
    "name": "DME Telangana",
    "url": "https://dme.telangana.gov.in/",
@@ -1719,6 +1743,14 @@
    "i": 678,
    "name": "Gandhi Hospital Secunderabad",
    "url": "https://gandhihospital.telangana.gov.in/",
+   "state": "Telangana",
+   "group": "Medical colleges",
+   "status": "503"
+  },
+  {
+   "i": 701,
+   "name": "Kaloji Narayana Rao University of Health Sciences",
+   "url": "https://www.knruhs.telangana.gov.in/",
    "state": "Telangana",
    "group": "Medical colleges",
    "status": "503"
@@ -1738,6 +1770,14 @@
    "state": "Uttar Pradesh",
    "group": "Medical colleges",
    "status": "503"
+  },
+  {
+   "i": 717,
+   "name": "Autonomous State Medical College, Kaushambi",
+   "url": "https://asmckaushambi.in/vacancy/",
+   "state": "Uttar Pradesh",
+   "group": "Medical colleges",
+   "status": "EAI_AGAIN"
   },
   {
    "i": 737,
@@ -1802,6 +1842,14 @@
    "state": "Odisha",
    "group": "Medical colleges",
    "status": "503"
+  },
+  {
+   "i": 785,
+   "name": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri – recruitment",
+   "url": "https://mpkv.ac.in/Adminstration/AdminsRecruitment",
+   "state": "Maharashtra",
+   "group": "State Govt",
+   "status": "500"
   },
   {
    "i": 791,
