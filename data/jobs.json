@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -5702,6 +5702,30 @@
       }
     },
     {
+      "id": "bmch-chennai-prs1-medical-icmr-hope-2026-12-20",
+      "title": "Project Research Scientist-I (Medical), ICMR HOPE palliative-care study – 1 post",
+      "org": "Bhaarath Medical College & Hospital (BMCH), Chennai – Dept. of Community Medicine",
+      "category": "other",
+      "location": "Chennai, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "posts": 1,
+      "salary": "₹67,000 + 30% HRA (consolidated)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-20",
+      "eventDate": "2026-12-23",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Requires MBBS from an NMC-recognised institution (or BDS/B.V.Sc. with MPH), with the degree completed by the last date. MD/MS/DNB in PSM, Palliative Medicine or Geriatrics is desirable, and fluency in Tamil and English is essential. Email the application form, CV and documents to researchgrants@bmch.ac.in by 20 Dec 2026. Shortlisted candidates are interviewed on 23 Dec 2026 (interview only), and the work includes field duties in rural Chengalpattu district. This is a 36-month ICMR project; the first engagement is up to 1 year.",
+      "officialUrl": "https://bmch.ac.in",
+      "noticePdf": "https://bmch.ac.in/downloads/bmch-icmr-hope-study-full-advt.pdf",
+      "sourceUrl": "https://meditechnika.org/bmch-mbbs-research-jobs-icmr-hope-study-2026/",
+      "addedOn": "2026-12-19",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
+      }
+    },
+    {
       "id": "rampurhat-hd-gdmo-medical-officer-2026-11-26",
       "title": "GDMO / Medical Officer (contract) – 12 posts",
       "org": "District Health & FW Samiti, Rampurhat Health District",
@@ -6010,6 +6034,30 @@
       }
     },
     {
+      "id": "hbchrc-muzaffarpur-mo-palliative-walkin-2026-12-21",
+      "title": "Medical Officer (project, Home Based Palliative Care Unit) – 1 post, walk-in",
+      "org": "Homi Bhabha Cancer Hospital & Research Centre, Muzaffarpur (Tata Memorial Centre)",
+      "category": "mo",
+      "location": "Muzaffarpur, Bihar",
+      "state": "Bihar",
+      "posts": 1,
+      "salary": "₹90,000–₹1,00,000/month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt HBCH&RC/PROJECT/2026/P34 dated 17.12.2026, Alkem project 'Home Based Palliative Care Unit'; initially six months or till the project continues. Essential: MBBS recognised by NMC; preference for palliative-care experience. Age limit 45 years on the interview date. Walk-in Monday 21.12.2026, 9:00–10:00 AM, HBCH&RC, Umanagar, Muzaffarpur-842004, with bio-data, photo, PAN, Aadhaar, original certificates and one set of self-attested copies.",
+      "officialUrl": "https://tmc.gov.in",
+      "noticePdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2805",
+      "sourceUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-medical-officer-recruitment-2026-3091793",
+      "addedOn": "2026-12-19",
+      "verified": true,
+      "requirements": {
+        "maxAge": 45,
+        "ageOn": "2026-12-21"
+      }
+    },
+    {
       "id": "dhfws-purulia-nhm-mo-2026-12-22",
       "title": "Medical Officer (NUHM 2, XV-FC 2) – NHM contract, 4 posts",
       "org": "District Health & FW Samiti, Purulia (CMOH Purulia, NHM)",
@@ -6103,14 +6151,15 @@
       "lastDate": "2026-12-22",
       "eventDate": "2026-12-22",
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt TMC/HBCHRC/M/HRD/RECT/39/26 (per FreeJobAlert): MBBS with completed internship from a recognised university; cancer-hospital experience preferred. Project 'Comprehensive Palliative Care Services with Cipla Foundation', purely temporary till 31.03.2027 (extendable); may be rotated between HBCH&RC New Chandigarh and HBCH Sangrur. Walk-in 22 Dec 2026, reporting 9:30–11:30 AM at HBCH&RC, New Chandigarh (Medicity, Mullanpur), Mohali, with bio-data, photo, PAN/Aadhaar and original certificates plus one attested set.",
-      "officialUrl": "https://tmc.gov.in/",
+      "eligibilityNote": "Advt TMC/HBCHRC/M/HRD/RECT/39/26 (official notice): MBBS with completed internship from a recognised university; cancer-hospital experience preferred. Project 'Comprehensive Palliative Care Services with Cipla Foundation', purely temporary till 31.03.2027 (extendable); may be rotated between HBCH&RC New Chandigarh and HBCH Sangrur. Walk-in 22 Dec 2026, reporting 9:30–11:30 AM at HBCH&RC, New Chandigarh (Medicity, Mullanpur), Mohali, with bio-data, photo, PAN/Aadhaar and original certificates plus one attested set.",
+      "officialUrl": "https://tmc.gov.in/postmaster/Careers",
       "sourceUrl": "https://www.freejobalert.com/articles/hbch-rc-punjab-medical-officer-recruitment-2026-3090036",
       "addedOn": "2026-12-14",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "internshipBy": "eventDate"
-      }
+      },
+      "noticePdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2785"
     },
     {
       "id": "pt-mmmh-delhi-jr-adhoc-walkin-2026-12-22",
@@ -6558,6 +6607,58 @@
       }
     },
     {
+      "id": "tmc-hbch-varanasi-emo-2026-12-28",
+      "title": "Emergency Medical Officer (tenure, up to 31.07.2027) – 2 posts",
+      "org": "Homi Bhabha Cancer Hospital & MPMMCC, Varanasi (Tata Memorial Centre)",
+      "category": "mo",
+      "location": "Varanasi, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 2,
+      "salary": "₹1,11,132/month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-28",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt VAR/ACA/64/2026 dated 18.12.2026, Dept. of Medical Administration; tenure post up to 31.07.2027, extendable. Essential: MBBS recognised by NMC; registration with the Uttar Pradesh Medical Council mandatory for those appointed. Maximum age 45 on 28.12.2026 (SC/ST +5, OBC +3, PwD +10). Apply online at tmc.gov.in/postmaster/Careers by 5:30 PM IST, 28.12.2026; fee ₹300 (SC/ST/women/PwD/ex-servicemen exempt). Security deposit ₹1,11,132; an MCQ test may be held before the interview; NOC needed for government employees.",
+      "officialUrl": "https://tmc.gov.in/postmaster/Careers",
+      "noticePdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=1X8MVNP9Ml9KwRy+c95DXQ==",
+      "sourceUrl": "https://www.freejobalert.com/articles/tmc-hbch-varanasi-emergency-medical-officer-recruitment-2026-3091972",
+      "addedOn": "2026-12-19",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Uttar Pradesh Medical Council"
+        ],
+        "maxAge": 45,
+        "ageOn": "2026-12-28",
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "aiims-bhubaneswar-prs1-medical-map-pe-2026-12-28",
+      "title": "Project Research Scientist-I (Medical), ICMR MAP-PE project, Obstetrics & Gynaecology – 1 post",
+      "org": "AIIMS Bhubaneswar (Dept. of Obstetrics & Gynaecology)",
+      "category": "other",
+      "location": "Bhubaneswar, Odisha",
+      "state": "Odisha",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA (₹80,400/month)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-28",
+      "eventDate": "2026-12-30",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt OBGYN/16/2026-OBGYN DEPT, ICMR project 'MAP-PE: A Multicentric Assessment of Identified Biomarkers for Prediction of PreEclampsia'; 12 months, extendable. Essential: MBBS/MVSc/BDS; experience in community health/nutrition data collection desirable. Maximum age 35 on the interview date (relaxation for SC/ST/OBC/PwD). Email the application by 5:00 PM, 28.12.2026 (no hard copy); walk-in interview tentatively 30.12.2026 at 10:00 AM. Details from the aggregator listing; the AIIMS PDF could not be opened from here.",
+      "officialUrl": "https://aiimsbhubaneswar.nic.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-project-research-scientist-3091687",
+      "addedOn": "2026-12-19",
+      "verified": false,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-30",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "wockhardt-mumbai-casualty-mo-dec-2026",
       "title": "Casualty Medical Officer – 1 post",
       "org": "Wockhardt Hospitals",
@@ -6667,6 +6768,30 @@
       "verified": false,
       "requirements": {
         "internshipBy": "lastDate"
+      }
+    },
+    {
+      "id": "hbchrc-vizag-mo-walkin-2026-12-29",
+      "title": "Medical Officer (fixed term) – 1 post, walk-in",
+      "org": "Homi Bhabha Cancer Hospital & Research Centre, Visakhapatnam (Tata Memorial Centre)",
+      "category": "mo",
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "state": "Andhra Pradesh",
+      "posts": 1,
+      "salary": "₹99,000/month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt TMC/HBCHRCV/AD/72/26 dated 18.12.2026; purely temporary, fixed-term post. Essential: MBBS with internship completed; one year's experience after internship desirable. Age limit 35 years. Must be willing to do shift duties including nights, Sundays and holidays. Walk-in 29.12.2026, 9:30–10:30 AM, HRD Department (first floor), HBCH & RC, Aganampudi, Visakhapatnam-530053, with resume, photo, PAN, Aadhaar, original certificates and one set of self-attested copies.",
+      "officialUrl": "https://tmc.gov.in",
+      "noticePdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2814",
+      "sourceUrl": "https://www.freejobalert.com/articles/hbch-rc-visakhapatnam-medical-officer-recruitment-2026-3091823",
+      "addedOn": "2026-12-19",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 35
       }
     },
     {
@@ -7064,6 +7189,30 @@
       }
     },
     {
+      "id": "svnit-surat-mo-walkin-2027-01-04",
+      "title": "Medical Officer (contract, 1 year) – 1 post, walk-in",
+      "org": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
+      "category": "mo",
+      "location": "Surat, Gujarat",
+      "state": "Gujarat",
+      "posts": 1,
+      "salary": "₹80,000/month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-04",
+      "eventDate": "2027-01-04",
+      "eligibility": "after-internship",
+      "eligibilityNote": "No. SVNIT/Rect-Temp.(MO)/2026/2644 dated 17.12.2026; contract for 1 year, extendable by 1 year; duty at the Institute Health Centre, on call for emergencies, six days a week. Essential: MBBS registered in a State Medical Register or the Indian Medical Register; internship completion certificate required; PG (preferably MD General Medicine) desirable. Age preferably not over 50. Walk-in interview 04.01.2027 at 11:00 AM, Registrar Office, 3rd Floor, Administrative Building, SVNIT Surat, with the filled application form, originals and one set of self-attested copies.",
+      "officialUrl": "https://www.svnit.ac.in",
+      "noticePdf": "https://www.svnit.ac.in/Data/jobs/2026/December/NOTIFICATION-Medical%20Officer.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/svnit-medical-officer-recruitment-2026-3091860",
+      "addedOn": "2026-12-19",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any"
+      }
+    },
+    {
       "id": "hwb-so-c-gdmo-advt-1-2026-2027-01-06",
       "title": "Scientific Officer (C) – General Duty Medical Officer – 6 posts",
       "org": "Heavy Water Board (HWB), Department of Atomic Energy",
@@ -7169,6 +7318,29 @@
       "addedOn": "2026-12-14",
       "verified": true,
       "requirements": {}
+    },
+    {
+      "id": "jipmer-prs1-medical-medonc-ai-2027-01-10",
+      "title": "Project Research Scientist-I (Medical), ICMR AI lung-metastasis project, Medical Oncology – 1 post",
+      "org": "JIPMER, Puducherry",
+      "category": "other",
+      "location": "Puducherry, Puducherry",
+      "state": "Puducherry",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA (₹80,400/month)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-10",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt MO/CAR-AI/Rec-3/2026 dated 12.12.2026, Dept. of Medical Oncology, ICMR-funded multi-centric validation of an AI decision-support system for early detection of lung metastases on CT; likely duration 4 years. Essential: MBBS/BDS; maximum age 35 on the last date. Email the application form, CV and documents by 5:00 PM, 10.01.2027 (address in the notice). Details from the aggregator listing; the JIPMER PDF could not be opened from here.",
+      "officialUrl": "https://jipmer.edu.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/jipmer-project-research-scientist-i-medical-recruitment-2026-3091657",
+      "addedOn": "2026-12-19",
+      "verified": false,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2027-01-10"
+      }
     },
     {
       "id": "echs-shimla-mo-2027-01-15",
@@ -7419,20 +7591,20 @@
     },
     {
       "id": "mramc-ambedkarnagar-psychiatry-jr-wednesday-walkin-rolling-2026",
-      "title": "Junior Resident (Orthopaedics, Psychiatry, General Surgery), contract – walk-in every Wednesday",
+      "title": "Junior Resident (Psychiatry), contract – 3 posts, walk-in every Wednesday",
       "org": "Mahamaya Rajkiya Allopathic Medical College (MRAMC), Ambedkar Nagar",
       "category": "jr",
       "location": "Ambedkar Nagar, Uttar Pradesh",
       "state": "Uttar Pradesh",
       "posts": 3,
-      "salary": "₹56,100/month (Level 10) for JR",
+      "salary": "₹56,000/month (JR)",
       "mode": "Walk-in",
       "lastDate": null,
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Fresh notice dated 01.12.2026 invites candidates to a walk-in every Wednesday for contract posts: Junior Resident in Orthopaedics (1), Psychiatry (1) and General Surgery (1), plus Senior Resident posts (Tutor Radiology no longer listed). Qualifications follow NMC norms. The appointment ends on 'Last Come First Go' when bonded residents join. No TA/DA. Updates are posted on mramc.ac.in.",
+      "eligibilityNote": "Notice No. 4761-70 dated 12.12.2026 (posted 15.12.2026, Hindi) renews the walk-in every Wednesday for contract posts. The only Junior Resident post now listed is Psychiatry (3 posts, ₹56,000/month); Orthopaedics and General Surgery JR no longer appear, and the other posts are Senior Residents. Qualifications follow NMC norms. The appointment ends on 'Last Come First Go' when bonded residents join. No TA/DA. Updates are posted on mramc.ac.in.",
       "officialUrl": "https://mramc.ac.in/category/vacancies/",
-      "noticePdf": "https://mramc.ac.in/wp-content/uploads/2026/12/6208-17.pdf",
+      "noticePdf": "https://mramc.ac.in/wp-content/uploads/2026/12/4761-70.pdf",
       "sourceUrl": "https://mramc.ac.in/%e0%a4%b5%e0%a4%bf%e0%a4%ad%e0%a4%bf%e0%a4%a8%e0%a5%8d%e0%a4%a8-%e0%a4%b5%e0%a4%bf%e0%a4%ad%e0%a4%be%e0%a4%97%e0%a5%8b%e0%a4%82-%e0%a4%95%e0%a5%87-jr-sr-%e0%a4%b0%e0%a4%bf%e0%a4%95%e0%a5%8d%e0%a4%a4-2/",
       "addedOn": "2026-11-14",
       "verified": true,
@@ -7638,28 +7810,30 @@
     },
     {
       "id": "aiims-deoghar-jr-nonacad-rolling-2026-12-15",
-      "title": "Junior Resident (Non-Academic) – 24 posts, weekday walk-in",
+      "title": "Junior Resident (Non-Academic) – 13 posts, walk-in every Tuesday & Friday",
       "org": "AIIMS Deoghar",
       "category": "jr",
       "location": "Deoghar, Jharkhand",
       "state": "Jharkhand",
-      "posts": 24,
-      "salary": "₹56,100 (Level 10) + NPA + allowances",
+      "posts": 13,
+      "salary": "₹56,100 (Pay Level 10) + NPA + allowances",
       "mode": "Walk-in",
       "lastDate": null,
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Notice AIIMS/DEO/ACAD.SEC./REGISTRAR/2026-27/943 dated 15.12.2026: walk-in Monday to Friday (likely every week, subject to seats), report 11 AM–4 PM; no closing date given. The notice names two venues (Registrar Office, 3rd Floor, Academic Building; and 4th Floor, Administrative Block, Devipur campus) and says the interview date will be notified on the AIIMS Deoghar website, so check there before travelling. MBBS; not open to those who have completed 18 months of junior residency. Age up to 33 on the interview date (SC/ST +5, OBC +3). Fee by demand draft: UR ₹3,000, OBC/EWS ₹1,000; none for SC/ST/PwD/women. Six months, extendable to 18 months in all.",
+      "eligibilityNote": "Updated notice No. AIIMS/DEO/ACAD.SEC./REGISTRAR/2026-27/957 dated 18.12.2026 (supersedes the 15.12.2026 notice for 24 posts): 13 posts (UR 9, SC 2, EWS 2), six months extendable to a maximum of 18 months. MBBS from a recognised university; internship completion certificate and MCI/State Medical Council registration (FMGE for foreign graduates) in the document checklist; candidates who have completed 18 months of JR are not considered. Walk-in every Tuesday and Friday (subject to seat availability), reporting 11 AM–4 PM, 3rd Floor, Academic Building, Registrar Office, with filled application form and DD fee (UR ₹3,000; OBC/EWS ₹1,000; SC/ST/PwD/women exempt). Age up to 33 on the interview date (SC/ST +5, OBC +3), as in the 15.12.2026 notice.",
       "officialUrl": "https://www.aiimsdeoghar.edu.in",
-      "noticePdf": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/adv_appl_form_jrna_15122026124933918.pdf",
-      "sourceUrl": "https://www.freejobalert.com/articles/aiims-deoghar-junior-resident-non-academic-recruitment-2026-3090656",
+      "noticePdf": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/jr_updated_notice_18122026022742740.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-deoghar-junior-resident-non-academic-recruitment-2026-3091954",
       "addedOn": "2026-12-16",
       "verified": true,
       "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
         "maxAge": 33,
         "ageRelax": true
       }
     }
   ],
-  "updatedAt": "2026-12-18T01:52:33.052Z"
+  "updatedAt": "2026-12-19T01:37:17.428Z"
 }

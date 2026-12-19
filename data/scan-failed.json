@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "total": 803,
- "ok": 568,
+ "ok": 567,
  "failed": [
   {
    "i": 4,
@@ -244,12 +244,12 @@
    "status": "503"
   },
   {
-   "i": 102,
-   "name": "IIT Patna",
-   "url": "https://www.iitp.ac.in/vacancies",
-   "state": "Bihar",
+   "i": 107,
+   "name": "NIT Raipur",
+   "url": "https://www.nitrr.ac.in/advertisement.php",
+   "state": "Chhattisgarh",
    "group": "Central Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 108,
@@ -520,6 +520,14 @@
    "name": "Shillong Cantonment Board",
    "url": "https://shillong.cantt.gov.in/doc_category/careers/",
    "state": "Meghalaya",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
+   "i": 207,
+   "name": "Central University of Odisha",
+   "url": "https://cuo.ac.in/notification_Recruitment.asp?pgid=8&subid=7",
+   "state": "Odisha",
    "group": "Central Govt",
    "status": "503"
   },
@@ -1049,7 +1057,7 @@
    "url": "https://dhsr.hp.gov.in/",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "UND_ERR_CONNECT_TIMEOUT"
+   "status": "503"
   },
   {
    "i": 363,
@@ -1065,7 +1073,7 @@
    "url": "https://hppsc.hp.gov.in",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 366,
@@ -1159,6 +1167,14 @@
    "i": 394,
    "name": "Odisha NHM",
    "url": "https://nhmodisha.gov.in",
+   "state": "Odisha",
+   "group": "State Govt",
+   "status": "503"
+  },
+  {
+   "i": 395,
+   "name": "Odisha PSC",
+   "url": "https://www.opsc.gov.in",
    "state": "Odisha",
    "group": "State Govt",
    "status": "503"
@@ -1532,6 +1548,14 @@
    "status": "503"
   },
   {
+   "i": 502,
+   "name": "PDU Government Medical College, Rajkot",
+   "url": "https://pdumcrajkot.org/latest-updates/",
+   "state": "Gujarat",
+   "group": "Medical colleges",
+   "status": "403"
+  },
+  {
    "i": 510,
    "name": "Haryana DMER recruitment (all state GMCs)",
    "url": "https://dmer.haryana.gov.in/site/Dmer/recruitment",
@@ -1724,10 +1748,10 @@
    "status": "503"
   },
   {
-   "i": 639,
-   "name": "VIMSAR, Burla",
-   "url": "https://vimsar.ac.in/pages/recruitment",
-   "state": "Odisha",
+   "i": 662,
+   "name": "Kanyakumari Govt Medical College Asaripallam",
+   "url": "https://kgmc.ac.in/",
+   "state": "Tamil Nadu",
    "group": "Medical colleges",
    "status": "503"
   },
@@ -1743,14 +1767,6 @@
    "i": 678,
    "name": "Gandhi Hospital Secunderabad",
    "url": "https://gandhihospital.telangana.gov.in/",
-   "state": "Telangana",
-   "group": "Medical colleges",
-   "status": "503"
-  },
-  {
-   "i": 701,
-   "name": "Kaloji Narayana Rao University of Health Sciences",
-   "url": "https://www.knruhs.telangana.gov.in/",
    "state": "Telangana",
    "group": "Medical colleges",
    "status": "503"
@@ -1842,14 +1858,6 @@
    "state": "Odisha",
    "group": "Medical colleges",
    "status": "503"
-  },
-  {
-   "i": 785,
-   "name": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri – recruitment",
-   "url": "https://mpkv.ac.in/Adminstration/AdminsRecruitment",
-   "state": "Maharashtra",
-   "group": "State Govt",
-   "status": "500"
   },
   {
    "i": 791,
