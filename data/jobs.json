@@ -6191,6 +6191,27 @@
       }
     },
     {
+      "id": "gmc-bhopal-jr-6-tenure-2026-12-22",
+      "title": "Junior Resident (1-year tenure) – 6 posts (with 45 Senior Resident posts)",
+      "org": "Gandhi Medical College (GMC), Bhopal",
+      "category": "jr",
+      "location": "Bhopal, Madhya Pradesh",
+      "state": "Madhya Pradesh",
+      "posts": 6,
+      "salary": "Stipend as per current MP government rules",
+      "mode": "Apply online",
+      "lastDate": "2026-12-22",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. 17836 dated 14.12.2026. JR posts: Pulmonary Medicine 2, Psychiatry 3, Dermatology 1; separate 45 SR posts across 19 departments. Eligibility as per government-prescribed qualifications; selection by interview, tenure limited to 1 year. Apply online at www.phme.mp.gov.in (recruitment section) by 5:00 PM, 22 Dec 2026. Interview fee ₹2,500 (₹1,500 for MP-domicile SC/ST/OBC-NCL/EWS) via SBI Collect.",
+      "officialUrl": "https://gmcbhopal.net/en/vacancy-recruitment/2026-12-14-12-17-9",
+      "noticePdf": "https://gmcbhopal.net/images/files/wmanager/719/sr_and_jr_advepdf.pdf",
+      "sourceUrl": "https://gmcbhopal.net/en/vacancy-recruitment/2026-12-14-12-17-9",
+      "addedOn": "2026-12-19",
+      "verified": true,
+      "requirements": {}
+    },
+    {
       "id": "aiims-delhi-prs2-medical-rpc-retinoblastoma-2026-12-23",
       "title": "Project Research Scientist-II (Medical), ICMR retinoblastoma project – 1 post",
       "org": "AIIMS New Delhi (Dr. R.P. Centre for Ophthalmic Sciences)",
@@ -6371,6 +6392,30 @@
         ],
         "maxAge": 38,
         "ageRelax": false
+      }
+    },
+    {
+      "id": "rcc-tvm-administrative-mo-2026-12-24",
+      "title": "Administrative Medical Officer (contract) – 1 post",
+      "org": "Regional Cancer Centre (RCC), Thiruvananthapuram",
+      "category": "mo",
+      "location": "Thiruvananthapuram, Kerala",
+      "state": "Kerala",
+      "posts": 1,
+      "salary": "₹40,000 per month consolidated (negotiable)",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-24",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Ref. RCC/359/2019-SDIR dated 14.12.2026. MBBS with five or more years' administrative experience in a reputed hospital; MHA (two-year regular programme) preferred. Contract initially for one year. Age not above 65 as on 01.01.2026. Send plain-paper application with bio-data, photo and self-attested certificates to The Director, Regional Cancer Centre, Medical College P.O., Thiruvananthapuram-695011, to reach by 3:00 PM, 24 Dec 2026.",
+      "officialUrl": "https://rcctvm.gov.in/recruitments",
+      "noticePdf": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Notification%20of%20AMO-1797322684740441350.pdf",
+      "sourceUrl": "https://rcctvm.gov.in/recruitments",
+      "addedOn": "2026-12-19",
+      "verified": true,
+      "requirements": {
+        "maxAge": 65,
+        "ageOn": "2026-01-01"
       }
     },
     {
@@ -6647,11 +6692,12 @@
       "lastDate": "2026-12-28",
       "eventDate": "2026-12-30",
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt OBGYN/16/2026-OBGYN DEPT, ICMR project 'MAP-PE: A Multicentric Assessment of Identified Biomarkers for Prediction of PreEclampsia'; 12 months, extendable. Essential: MBBS/MVSc/BDS; experience in community health/nutrition data collection desirable. Maximum age 35 on the interview date (relaxation for SC/ST/OBC/PwD). Email the application by 5:00 PM, 28.12.2026 (no hard copy); walk-in interview tentatively 30.12.2026 at 10:00 AM. Details from the aggregator listing; the AIIMS PDF could not be opened from here.",
+      "eligibilityNote": "Advt OBGYN/16/2026-OBGYN DEPT, ICMR project 'MAP-PE: A Multicentric Assessment of Identified Biomarkers for Prediction of PreEclampsia'; 12 months, extendable. Essential: MBBS/MVSc/BDS; experience in community health/nutrition data collection desirable. Maximum age 35 on the interview date (relaxation for SC/ST/OBC/PwD). Email the application by 5:00 PM, 28.12.2026 (no hard copy); walk-in interview tentatively 30.12.2026 at 10:00 AM, Room 409, Academic Block. Applicants already in regular government service are not eligible.",
       "officialUrl": "https://aiimsbhubaneswar.nic.in",
+      "noticePdf": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/12ce4fa4-86eb-4a7e-becc-767f68b27d3e-1.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-project-research-scientist-3091687",
       "addedOn": "2026-12-19",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 35,
         "ageOn": "2026-12-30",
@@ -7152,11 +7198,12 @@
       "lastDate": "2027-01-04",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt PLR/MO/03/2026/03 dated 15.12.2026 (UR 5, OBC-NCL 7, SC 1, ST 2, EWS 1). MBBS from a recognised Indian college with MCI/NMC registration and one year's work experience after internship; foreign medical degrees not accepted. Age up to 40 on the closing date, with usual relaxation. Apply on dvc.gov.in by 11:59 PM, 4 Jan 2027; fee ₹300 (SC/ST/PwBD/ex-servicemen/women exempt). Computer-based test, then document check and medical. Service bond: one year's probation plus three years. Posting at any DVC establishment. Details from FreeJobAlert; the official PDF could not be opened from here.",
-      "officialUrl": "https://www.dvc.gov.in",
+      "eligibilityNote": "Advt PLR/MO/03/2026/03 dated 15.12.2026 (post code 2026/05; includes backlog OBC-NCL and reserved posts). MBBS recognised by MCI/NMC from a recognised college, plus one year's work experience after MBBS and internship; foreign medical degrees not accepted. Age up to 40 for UR on the closing date, relaxation as per GoI rules. Apply online on dvc.gov.in (Career → Recruitment Notices) by 11:59 PM, 4 Jan 2027; fee ₹300 (SC/ST/PwBD/ex-servicemen/women exempt). Computer-based test, then document check and pre-employment medical. Service bond: one year's probation plus three years' service (₹5 lakh; ₹2.5 lakh for SC/ST/PwBD). Posting at any DVC establishment.",
+      "officialUrl": "https://www.dvc.gov.in/cms-web/recruitment-notices",
+      "noticePdf": "https://www.dvc.gov.in/storage/app/hr/Advertisement%20for%20recruitment%20of%20Medical%20Officer%20in%20DVC%20through%20CBT.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/dvc-medical-officer-recruitment-2026-3090812",
       "addedOn": "2026-12-16",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 40,
         "ageOn": "2027-01-04",
@@ -7835,5 +7882,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T01:37:17.428Z"
+  "updatedAt": "2026-12-19T06:08:33.636Z"
 }
