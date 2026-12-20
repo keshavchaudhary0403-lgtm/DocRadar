@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -6534,6 +6534,28 @@
       }
     },
     {
+      "id": "kgmu-nonpg-jr-hospital-admin-2026-12-26",
+      "title": "Non-PG Junior Resident (U.E.D. and NABH) – 5 posts",
+      "org": "King George’s Medical University (KGMU), Gandhi Memorial & Associated Hospitals",
+      "category": "jr",
+      "location": "Lucknow, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 5,
+      "salary": "As per University rules",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-26",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt 37124/JR/2026: Non-PG JR posts in U.E.D. and NABH. MBBS/BDS with an additional MD (Hospital Administration), MHA or MPH. Maximum age 45. Fee ₹3,000 (SC/ST ₹2,000). Offline application to reach by 26 Dec 2026; selection by walk-in interview. Details from FreeJobAlert; the KGMU PDF was behind a bot check.",
+      "officialUrl": "https://www.kgmu.org",
+      "sourceUrl": "https://www.freejobalert.com/articles/kgmu-recruitment-2026-junior-resident-non-pg-junior-resident-3092302",
+      "addedOn": "2026-12-20",
+      "verified": false,
+      "requirements": {
+        "maxAge": 45
+      }
+    },
+    {
       "id": "aiims-delhi-cder-prs1-medical-caries-ai-2026-12-27",
       "title": "Project Research Scientist-I (Medical), ICMR AI occlusal-caries project – 1 post",
       "org": "AIIMS New Delhi (Division of Conservative Dentistry & Endodontics, Centre for Dental Education and Research)",
@@ -6705,6 +6727,31 @@
       }
     },
     {
+      "id": "sgpgims-jr-nonacad-89days-2026-12-28",
+      "title": "Junior Resident (Non-Academic), short-term 89 days – 4 posts, walk-in 28 Dec",
+      "org": "Sanjay Gandhi Postgraduate Institute of Medical Sciences (SGPGIMS), Lucknow",
+      "category": "jr",
+      "location": "Lucknow, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 4,
+      "salary": "Level 10 (₹56,100) + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Revised advertisement of 18 Dec 2026: JR (Non-Academic), General Hospital – 4 posts (SC 1, UR 2, OBC 1); unfilled SR (Hospital Services) seats in Trauma Surgery, Endocrine & Breast Surgery and Emergency Medicine may also be filled by JRNA. MBBS with internship; upper age 30 on the interview date (brochure). Document verification 10:30–13:30 at the department, interview 14:00–16:00 on 28 Dec 2026, School of Telemedicine, 2nd floor. Reservation for UP domicile only.",
+      "officialUrl": "https://sgpgims.org.in/Home/Recruitment_active.html",
+      "noticePdf": "https://sgpgims.org.in/Home/recruit/sr/2026/18.12.2026_SRHS%20JRNA%20Rolling%20Advt.pdf",
+      "sourceUrl": "https://govtjobsalert.in/sgpgims-senior-resident-hospital-services-recruitment-2026/",
+      "addedOn": "2026-12-20",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 30,
+        "ageOn": "2026-12-28"
+      }
+    },
+    {
       "id": "wockhardt-mumbai-casualty-mo-dec-2026",
       "title": "Casualty Medical Officer – 1 post",
       "org": "Wockhardt Hospitals",
@@ -6838,6 +6885,51 @@
       "requirements": {
         "internshipBy": "eventDate",
         "maxAge": 35
+      }
+    },
+    {
+      "id": "dhqh-narayanpet-doctor-mbbs-2026-12-29",
+      "title": "Doctor (MBBS), contract – 1 post (with 9 specialist posts)",
+      "org": "District Head Quarters Hospital, Narayanpet (Telangana Vaidya Vidhana Parishad)",
+      "category": "mo",
+      "location": "Narayanpet, Telangana",
+      "state": "Telangana",
+      "posts": 1,
+      "salary": null,
+      "mode": "Apply offline",
+      "lastDate": "2026-12-29",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice of the Superintendent, DHQH Narayanpet: 10 contract doctor posts – General Medicine 2, General Surgery 1, OBG 1, Anaesthesia 2, Paediatrics 1, Orthopaedics 1, Radiology 1 and MBBS 1, for the three hospitals under the Superintendent. Collect the application form in person at the Superintendent’s office, Old Hospital, Narayanpet, from 20 to 29 Dec 2026, on payment of ₹3,000 by demand draft. Interview date to be announced. The notice states no pay or age limit.",
+      "officialUrl": "https://narayanpet.telangana.gov.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s343feaeeecd7b2fe2ae2e26d917b6477d/uploads/2026/12/17976734182655.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/dhqh-narayanpet-recruitment-2026-doctor-3092284",
+      "addedOn": "2026-12-20",
+      "verified": true,
+      "requirements": {}
+    },
+    {
+      "id": "aiims-kalyani-prs1-medical-migraine-2026-12-29",
+      "title": "Project Research Scientist-I (Medical), ICMR chronic-migraine RCT – 1 post",
+      "org": "AIIMS Kalyani (Dept. of Pharmacology)",
+      "category": "other",
+      "location": "Kalyani, West Bengal",
+      "state": "West Bengal",
+      "posts": 1,
+      "salary": "₹87,100 per month consolidated (incl. HRA)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-29",
+      "eventDate": "2027-01-02",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice dated 15 Dec 2026 for an ICMR multicentre RCT on remote electrical neuromodulation in chronic migraine. MBBS/BVSc/BDS; clinical-research experience preferred. Upper age 35 on the last date. Upload the filled form and certificates as one PDF to the Google Form in the notice within 14 days of publication (taken as 29 Dec 2026, the earlier date); walk-in interview 2 Jan 2027, 10 AM, Welcome Centre, Administrative Building. One year, extendable to two.",
+      "officialUrl": "https://aiimskalyani.edu.in/",
+      "noticePdf": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/icmr_mct_ren_advt_20261217_053205_0ac07f0b.pdf",
+      "sourceUrl": "https://www.mysarkarinaukri.com/find/aiims-kalyani-jobs/173005",
+      "addedOn": "2026-12-20",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2026-12-29"
       }
     },
     {
@@ -7307,6 +7399,29 @@
         "internshipBy": "eventDate",
         "registration": "any",
         "maxAge": 65
+      }
+    },
+    {
+      "id": "assam-rifles-gdmo-walkin-2027-01-04",
+      "title": "General Duty Medical Officer (contract) – 8 posts, walk-in 4–6 Jan 2027",
+      "org": "Assam Rifles (Directorate General Assam Rifles, Shillong)",
+      "category": "mo",
+      "location": "Kohima, Imphal & Silchar (walk-in venues)",
+      "state": "All India",
+      "posts": 8,
+      "salary": "₹75,000 per month consolidated",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-06",
+      "eventDate": "2027-01-04",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Walk-in 4–6 Jan 2027, reporting 9:30 AM, at HQ IGAR (North) Kohima, HQ IGAR (South) Mantripukhri Imphal and HQ IGAR (East) Srikona Silchar (venues as given by aggregators). MBBS with compulsory rotating internship and State/National Medical Council registration; posting anywhere in Assam Rifles; one-year contract, renewable, up to age 67. No TA/DA. Official notice not yet opened (assamrifles.gov.in unreachable); details from a copy of the notice.",
+      "officialUrl": "https://www.assamrifles.gov.in/",
+      "sourceUrl": "https://quicksarkari.com/assam-rifles-gdmo-recruitment/",
+      "addedOn": "2026-12-20",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any"
       }
     },
     {
@@ -7882,5 +7997,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T06:08:33.636Z"
+  "updatedAt": "2026-12-20T01:36:43.159Z"
 }

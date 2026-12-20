@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "total": 803,
  "ok": 567,
  "failed": [
@@ -132,6 +132,14 @@
    "status": "503"
   },
   {
+   "i": 49,
+   "name": "RCF",
+   "url": "https://www.rcfltd.com",
+   "state": "Maharashtra",
+   "group": "PSUs",
+   "status": "timeout"
+  },
+  {
    "i": 52,
    "name": "Mahanadi Coalfields (MCL)",
    "url": "https://www.mahanadicoal.in",
@@ -244,14 +252,6 @@
    "status": "503"
   },
   {
-   "i": 107,
-   "name": "NIT Raipur",
-   "url": "https://www.nitrr.ac.in/advertisement.php",
-   "state": "Chhattisgarh",
-   "group": "Central Govt",
-   "status": "503"
-  },
-  {
    "i": 108,
    "name": "South East Central Railway",
    "url": "https://secr.indianrailways.gov.in/offerings/vacancies",
@@ -330,6 +330,14 @@
    "state": "Haryana",
    "group": "Central Govt",
    "status": "503"
+  },
+  {
+   "i": 137,
+   "name": "IIT Mandi",
+   "url": "https://iitmandi.ac.in/recruitments/",
+   "state": "Himachal Pradesh",
+   "group": "Central Govt",
+   "status": "timeout"
   },
   {
    "i": 138,
@@ -516,18 +524,18 @@
    "status": "503"
   },
   {
+   "i": 199,
+   "name": "Manipur University",
+   "url": "https://www.manipuruniv.ac.in/recruitment",
+   "state": "Manipur",
+   "group": "Central Govt",
+   "status": "timeout"
+  },
+  {
    "i": 202,
    "name": "Shillong Cantonment Board",
    "url": "https://shillong.cantt.gov.in/doc_category/careers/",
    "state": "Meghalaya",
-   "group": "Central Govt",
-   "status": "503"
-  },
-  {
-   "i": 207,
-   "name": "Central University of Odisha",
-   "url": "https://cuo.ac.in/notification_Recruitment.asp?pgid=8&subid=7",
-   "state": "Odisha",
    "group": "Central Govt",
    "status": "503"
   },
@@ -560,6 +568,14 @@
    "name": "Rail Coach Factory Kapurthala",
    "url": "https://rcf.indianrailways.gov.in/offerings/vacancies",
    "state": "Punjab",
+   "group": "Central Govt",
+   "status": "503"
+  },
+  {
+   "i": 224,
+   "name": "Central University of Rajasthan",
+   "url": "https://www.curaj.ac.in/acts/recruitments",
+   "state": "Rajasthan",
    "group": "Central Govt",
    "status": "503"
   },
@@ -602,14 +618,6 @@
    "state": "Tamil Nadu",
    "group": "Central Govt",
    "status": "503"
-  },
-  {
-   "i": 246,
-   "name": "NIT Warangal",
-   "url": "https://nitw.ac.in/page/?url=/Recruitment",
-   "state": "Telangana",
-   "group": "Central Govt",
-   "status": "404"
   },
   {
    "i": 247,
@@ -1057,7 +1065,7 @@
    "url": "https://dhsr.hp.gov.in/",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 363,
@@ -1065,7 +1073,7 @@
    "url": "https://nhm.hp.gov.in",
    "state": "Himachal Pradesh",
    "group": "State Govt",
-   "status": "503"
+   "status": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "i": 364,
@@ -1548,14 +1556,6 @@
    "status": "503"
   },
   {
-   "i": 502,
-   "name": "PDU Government Medical College, Rajkot",
-   "url": "https://pdumcrajkot.org/latest-updates/",
-   "state": "Gujarat",
-   "group": "Medical colleges",
-   "status": "403"
-  },
-  {
    "i": 510,
    "name": "Haryana DMER recruitment (all state GMCs)",
    "url": "https://dmer.haryana.gov.in/site/Dmer/recruitment",
@@ -1748,9 +1748,9 @@
    "status": "503"
   },
   {
-   "i": 662,
-   "name": "Kanyakumari Govt Medical College Asaripallam",
-   "url": "https://kgmc.ac.in/",
+   "i": 666,
+   "name": "PSG Institute of Medical Sciences and Research, Coimbatore",
+   "url": "https://psgimsr.ac.in/careers/",
    "state": "Tamil Nadu",
    "group": "Medical colleges",
    "status": "503"
@@ -1786,14 +1786,6 @@
    "state": "Uttar Pradesh",
    "group": "Medical colleges",
    "status": "503"
-  },
-  {
-   "i": 717,
-   "name": "Autonomous State Medical College, Kaushambi",
-   "url": "https://asmckaushambi.in/vacancy/",
-   "state": "Uttar Pradesh",
-   "group": "Medical colleges",
-   "status": "EAI_AGAIN"
   },
   {
    "i": 737,
@@ -1860,6 +1852,14 @@
    "status": "503"
   },
   {
+   "i": 787,
+   "name": "NHM Puducherry",
+   "url": "https://nhmpuducherry.org.in/",
+   "state": "Puducherry",
+   "group": "State Govt",
+   "status": "EAI_AGAIN"
+  },
+  {
    "i": 791,
    "name": "OJAS Gujarat (govt recruitment portal)",
    "url": "https://ojas.gujarat.gov.in/",
@@ -1891,500 +1891,5 @@
    "group": "Medical colleges",
    "status": "ENOTFOUND"
   }
- ],
- "catchup": {
-  "date": "2026-12-19",
-  "scanned": 235,
-  "ok": 174,
-  "stillFailed": [
-   {
-    "i": 4,
-    "name": "NBEMS (NEET-PG, DNB)",
-    "url": "https://natboard.edu.in",
-    "state": "All India",
-    "group": "Exams",
-    "status": "403"
-   },
-   {
-    "i": 10,
-    "name": "Assam Rifles",
-    "url": "https://assamrifles.gov.in",
-    "state": "All India",
-    "group": "Govt Medical Officer",
-    "status": "UND_ERR_CONNECT_TIMEOUT"
-   },
-   {
-    "i": 14,
-    "name": "Indian Railways",
-    "url": "https://indianrailways.gov.in/railwayboard/",
-    "state": "All India",
-    "group": "Govt Medical Officer",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 16,
-    "name": "NTPC",
-    "url": "https://careers.ntpc.co.in",
-    "state": "All India",
-    "group": "PSUs",
-    "status": "ECONNREFUSED"
-   },
-   {
-    "i": 30,
-    "name": "Power Grid",
-    "url": "https://www.powergrid.in",
-    "state": "Haryana",
-    "group": "PSUs",
-    "status": "UND_ERR_CONNECT_TIMEOUT"
-   },
-   {
-    "i": 44,
-    "name": "Indian Oil (IOCL)",
-    "url": "https://iocl.com/latest-job-opening",
-    "state": "Maharashtra",
-    "group": "PSUs",
-    "status": "307"
-   },
-   {
-    "i": 79,
-    "name": "Railway Protection Force",
-    "url": "https://rpf.indianrailways.gov.in/RPF/Recruitments/Upcoming.jsp",
-    "state": "All India",
-    "group": "Central Govt",
-    "status": "404"
-   },
-   {
-    "i": 89,
-    "name": "Visakhapatnam Port Authority",
-    "url": "https://www.vizagport.com/careers/",
-    "state": "Andhra Pradesh",
-    "group": "Central Govt",
-    "status": "ERR_TLS_CERT_ALTNAME_INVALID (curl: curl 60)"
-   },
-   {
-    "i": 131,
-    "name": "IIT Gandhinagar",
-    "url": "https://iitgn.ac.in/careers",
-    "state": "Gujarat",
-    "group": "Central Govt",
-    "status": "403"
-   },
-   {
-    "i": 157,
-    "name": "Rail Wheel Factory Bengaluru",
-    "url": "https://rwf.indianrailways.gov.in/offerings/vacancies",
-    "state": "Karnataka",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 158,
-    "name": "South Western Railway",
-    "url": "https://swr.indianrailways.gov.in/offerings/vacancies",
-    "state": "Karnataka",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 168,
-    "name": "ICMR-NITHR (NIRTH) Jabalpur",
-    "url": "https://www.nirth.res.in/vacancies.php",
-    "state": "Madhya Pradesh",
-    "group": "Central Govt",
-    "status": "ENOTFOUND"
-   },
-   {
-    "i": 177,
-    "name": "West Central Railway",
-    "url": "https://wcr.indianrailways.gov.in/offerings/vacancies",
-    "state": "Madhya Pradesh",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 181,
-    "name": "Central Railway",
-    "url": "https://cr.indianrailways.gov.in/offerings/vacancies",
-    "state": "Maharashtra",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 197,
-    "name": "Western Railway",
-    "url": "https://wr.indianrailways.gov.in/offerings/vacancies",
-    "state": "Maharashtra",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 207,
-    "name": "Central University of Odisha",
-    "url": "https://cuo.ac.in/notification_Recruitment.asp?pgid=8&subid=7",
-    "state": "Odisha",
-    "group": "Central Govt",
-    "status": "522"
-   },
-   {
-    "i": 222,
-    "name": "Patiala Locomotive Works",
-    "url": "https://plw.indianrailways.gov.in/offerings/vacancies",
-    "state": "Punjab",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 223,
-    "name": "Rail Coach Factory Kapurthala",
-    "url": "https://rcf.indianrailways.gov.in/offerings/vacancies",
-    "state": "Punjab",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 228,
-    "name": "North Western Railway",
-    "url": "https://nwr.indianrailways.gov.in/offerings/vacancies",
-    "state": "Rajasthan",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 236,
-    "name": "Integral Coach Factory",
-    "url": "https://icf.indianrailways.gov.in/offerings/vacancies",
-    "state": "Tamil Nadu",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 239,
-    "name": "Southern Railway",
-    "url": "https://sr.indianrailways.gov.in/offerings/vacancies",
-    "state": "Tamil Nadu",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 248,
-    "name": "South Central Railway",
-    "url": "https://scr.indianrailways.gov.in/offerings/vacancies",
-    "state": "Telangana",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 254,
-    "name": "Banaras Locomotive Works",
-    "url": "https://blw.indianrailways.gov.in/offerings/vacancies",
-    "state": "Uttar Pradesh",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 267,
-    "name": "Modern Coach Factory Raebareli",
-    "url": "https://mcf.indianrailways.gov.in/offerings/vacancies",
-    "state": "Uttar Pradesh",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 268,
-    "name": "North Central Railway",
-    "url": "https://ncr.indianrailways.gov.in/offerings/vacancies",
-    "state": "Uttar Pradesh",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 269,
-    "name": "North Eastern Railway",
-    "url": "https://ner.indianrailways.gov.in/offerings/vacancies",
-    "state": "Uttar Pradesh",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 280,
-    "name": "Chittaranjan Locomotive Works",
-    "url": "https://clw.indianrailways.gov.in/offerings/vacancies",
-    "state": "West Bengal",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 282,
-    "name": "Eastern Railway",
-    "url": "https://er.indianrailways.gov.in/offerings/vacancies",
-    "state": "West Bengal",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 288,
-    "name": "Metro Railway Kolkata",
-    "url": "https://mtp.indianrailways.gov.in/offerings/vacancies",
-    "state": "West Bengal",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 290,
-    "name": "South Eastern Railway",
-    "url": "https://ser.indianrailways.gov.in/offerings/vacancies",
-    "state": "West Bengal",
-    "group": "Central Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 297,
-    "name": "AIIMS Patna",
-    "url": "https://aiimspatna.edu.in",
-    "state": "Bihar",
-    "group": "Central Hospitals",
-    "status": "307"
-   },
-   {
-    "i": 303,
-    "name": "Dr. RML Hospital, Delhi",
-    "url": "https://rmlh.mohfw.gov.in/",
-    "state": "Delhi",
-    "group": "Central Hospitals",
-    "status": "UND_ERR_CONNECT_TIMEOUT"
-   },
-   {
-    "i": 315,
-    "name": "AIIMS Bhopal",
-    "url": "https://aiimsbhopal.edu.in",
-    "state": "Madhya Pradesh",
-    "group": "Central Hospitals",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 346,
-    "name": "Health Department Bihar",
-    "url": "https://state.bihar.gov.in/health/CitizenHome.html",
-    "state": "Bihar",
-    "group": "State Govt",
-    "status": "UNABLE_TO_VERIFY_LEAF_SIGNATURE (curl: 302)"
-   },
-   {
-    "i": 378,
-    "name": "Ladakh Administration",
-    "url": "https://ladakh.gov.in",
-    "state": "Ladakh",
-    "group": "State Govt",
-    "status": "CERT_HAS_EXPIRED (curl: curl 60)"
-   },
-   {
-    "i": 403,
-    "name": "Rajasthan Health Dept",
-    "url": "https://rajswasthya.nic.in",
-    "state": "Rajasthan",
-    "group": "State Govt",
-    "status": "UND_ERR_CONNECT_TIMEOUT"
-   },
-   {
-    "i": 406,
-    "name": "Sikkim Health",
-    "url": "https://health.sikkim.gov.in",
-    "state": "Sikkim",
-    "group": "State Govt",
-    "status": "UND_ERR_CONNECT_TIMEOUT"
-   },
-   {
-    "i": 415,
-    "name": "NHM Uttar Pradesh",
-    "url": "https://nhm.up.gov.in/",
-    "state": "Uttar Pradesh",
-    "group": "State Govt",
-    "status": "ERR_HTTP2_STREAM_ERROR"
-   },
-   {
-    "i": 418,
-    "name": "DGMH Uttar Pradesh",
-    "url": "https://dgmhup.gov.in/",
-    "state": "Uttar Pradesh",
-    "group": "State Govt",
-    "status": "ECONNRESET"
-   },
-   {
-    "i": 429,
-    "name": "ACSR Govt Medical College Nellore / GGH Nellore (district portal notices)",
-    "url": "https://spsnellore.ap.gov.in/past-notices/recruitment/",
-    "state": "Andhra Pradesh",
-    "group": "Medical colleges",
-    "status": "CERT_HAS_EXPIRED (curl: curl 60)"
-   },
-   {
-    "i": 434,
-    "name": "GITAM Institute of Medical Sciences and Research, Visakhapatnam",
-    "url": "https://www.gitam.edu/gitam-medical-college-visakhapatnam",
-    "state": "Andhra Pradesh",
-    "group": "Medical colleges",
-    "status": "403"
-   },
-   {
-    "i": 440,
-    "name": "Government Medical College Rajamahendravaram",
-    "url": "https://gmcrajamahendravaram.ap.gov.in/",
-    "state": "Andhra Pradesh",
-    "group": "Medical colleges",
-    "status": "fetch failed"
-   },
-   {
-    "i": 493,
-    "name": "GMERS Medical College, Panchmahal-Godhra",
-    "url": "https://gmersgodhra.com/",
-    "state": "Gujarat",
-    "group": "Medical colleges",
-    "status": "500"
-   },
-   {
-    "i": 496,
-    "name": "GMERS Medical College, Vadnagar",
-    "url": "http://gmersmchvadnagar.com/",
-    "state": "Gujarat",
-    "group": "Medical colleges",
-    "status": "timeout"
-   },
-   {
-    "i": 497,
-    "name": "GMERS Medical College, Valsad",
-    "url": "https://www.gmersmcvalsad.com/",
-    "state": "Gujarat",
-    "group": "Medical colleges",
-    "status": "UND_ERR_CONNECT_TIMEOUT"
-   },
-   {
-    "i": 513,
-    "name": "Pt. B.D. Sharma PGIMS, Rohtak",
-    "url": "http://www.pgimsrohtak.ac.in/",
-    "state": "Haryana",
-    "group": "Medical colleges",
-    "status": "UND_ERR_CONNECT_TIMEOUT"
-   },
-   {
-    "i": 518,
-    "name": "Dr. Rajendra Prasad Govt. Medical College, Tanda",
-    "url": "https://rpgmc.ac.in/recruitments/",
-    "state": "Himachal Pradesh",
-    "group": "Medical colleges",
-    "status": "ENOTFOUND"
-   },
-   {
-    "i": 535,
-    "name": "Jawaharlal Nehru Medical College (KAHER), Belagavi",
-    "url": "https://jnmc.edu/",
-    "state": "Karnataka",
-    "group": "Medical colleges",
-    "status": "403"
-   },
-   {
-    "i": 626,
-    "name": "Bhima Bhoi Medical College & Hospital, Balangir",
-    "url": "https://bbmchbalangir.odisha.gov.in/",
-    "state": "Odisha",
-    "group": "Medical colleges",
-    "status": "ECONNREFUSED"
-   },
-   {
-    "i": 628,
-    "name": "Government Medical College & Hospital, Sundargarh",
-    "url": "https://gmchsng.odisha.gov.in/tender_advertisement/",
-    "state": "Odisha",
-    "group": "Medical colleges",
-    "status": "UNABLE_TO_VERIFY_LEAF_SIGNATURE (curl: 500)"
-   },
-   {
-    "i": 631,
-    "name": "Kalinga Institute of Medical Sciences (KIMS), Bhubaneswar",
-    "url": "https://kims.kiit.ac.in/",
-    "state": "Odisha",
-    "group": "Medical colleges",
-    "status": "403"
-   },
-   {
-    "i": 638,
-    "name": "Saheed Rendo Majhi Medical College & Hospital (GMCH), Kalahandi",
-    "url": "https://srmmch.odisha.gov.in/",
-    "state": "Odisha",
-    "group": "Medical colleges",
-    "status": "UNABLE_TO_VERIFY_LEAF_SIGNATURE (curl: 502)"
-   },
-   {
-    "i": 710,
-    "name": "LLRM Medical College, Meerut",
-    "url": "https://llrmmedicalcollege.nic.in",
-    "state": "Uttar Pradesh",
-    "group": "Medical colleges",
-    "status": "UND_ERR_CONNECT_TIMEOUT"
-   },
-   {
-    "i": 717,
-    "name": "Autonomous State Medical College, Kaushambi",
-    "url": "https://asmckaushambi.in/vacancy/",
-    "state": "Uttar Pradesh",
-    "group": "Medical colleges",
-    "status": "ENOTFOUND"
-   },
-   {
-    "i": 737,
-    "name": "Rajarshi Dashrath Autonomous State Medical College, Ayodhya",
-    "url": "https://asmcayodhya.ac.in/recruitments",
-    "state": "Uttar Pradesh",
-    "group": "Medical colleges",
-    "status": "ERR_TLS_CERT_ALTNAME_INVALID (curl: curl 60)"
-   },
-   {
-    "i": 757,
-    "name": "Jalpaiguri Government Medical College",
-    "url": "https://jalpaigurimedicalcollege.com/",
-    "state": "West Bengal",
-    "group": "Medical colleges",
-    "status": "403"
-   },
-   {
-    "i": 772,
-    "name": "Fortis Careers",
-    "url": "https://www.fortishealthcare.com/careers",
-    "state": "All India",
-    "group": "Private",
-    "status": "403"
-   },
-   {
-    "i": 773,
-    "name": "Indeed – MBBS doctor jobs",
-    "url": "https://in.indeed.com/q-mbbs-doctor-jobs.html",
-    "state": "All India",
-    "group": "Private",
-    "status": "403"
-   },
-   {
-    "i": 784,
-    "name": "Sri Jagannath Medical College & Hospital, Puri",
-    "url": "https://sjmch.odisha.gov.in/whats-new/",
-    "state": "Odisha",
-    "group": "Medical colleges",
-    "status": "500"
-   },
-   {
-    "i": 793,
-    "name": "Thane Municipal Corporation",
-    "url": "https://thanecity.gov.in/",
-    "state": "Maharashtra",
-    "group": "State Govt",
-    "status": "ECONNREFUSED"
-   },
-   {
-    "i": 801,
-    "name": "GMC Rajouri",
-    "url": "https://gmcr.jk.gov.in/",
-    "state": "Jammu and Kashmir",
-    "group": "Medical colleges",
-    "status": "ENOTFOUND"
-   }
-  ]
- }
+ ]
 }
