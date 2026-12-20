@@ -5726,6 +5726,32 @@
       }
     },
     {
+      "id": "esic-bhiwadi-sr-nonpg-walkin-2026-12-21",
+      "title": "Senior Resident (contract) – 17 posts, walk-in (PG, or MBBS + 2 years)",
+      "org": "ESIC Hospital, Bhiwadi",
+      "category": "jr",
+      "location": "Bhiwadi, Rajasthan",
+      "state": "Rajasthan",
+      "posts": 17,
+      "salary": "₹1,39,191/month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt 02/2026 dated 17.12.2026. PG degree/diploma in the speciality, or non-PG with at least 2 years' experience (1 year in a government hospital in the related speciality and 1 year in a hospital of at least 50 beds); non-PG candidates are posted for 1 year initially. Walk-in 21.12.2026, 10 AM at ESIC Hospital Bhiwadi; document verification up to 11 AM, with originals and the prescribed application form. NMC/RMC or any state council registration needed before joining; ₹1,00,000 refundable security deposit on selection.",
+      "officialUrl": "https://esic.gov.in/recruitments",
+      "noticePdf": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_FULL_TIME_PART_TIME_SPECIALISTS_amp_SENIOR_RESIDENTS_1797504661.pdf",
+      "sourceUrl": "https://esic.gov.in/recruitments",
+      "addedOn": "2026-12-20",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 45,
+        "ageOn": "2026-12-01",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "rampurhat-hd-gdmo-medical-officer-2026-11-26",
       "title": "GDMO / Medical Officer (contract) – 12 posts",
       "org": "District Health & FW Samiti, Rampurhat Health District",
@@ -6055,6 +6081,31 @@
       "requirements": {
         "maxAge": 45,
         "ageOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "gmers-valsad-tutor-jr-forensic-psychiatry-walkin-2026-12-22",
+      "title": "Tutor / Junior Resident (Forensic Medicine 1, Psychiatry 1) – 2 posts, walk-in",
+      "org": "GMERS Medical College & Hospital, Valsad",
+      "category": "jr",
+      "location": "Valsad, Gujarat",
+      "state": "Gujarat",
+      "posts": 2,
+      "salary": null,
+      "mode": "Walk-in",
+      "lastDate": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Walk-in Tuesday 22.12.2026 for SR/JR/Tutor posts; 2 are Tutor/JR posts, the rest are Senior Resident. Submit the filled form (downloadable from gmersmcvalsad.com) at the college office 10:30 AM–12 noon; interview 12:30 PM. Bring original documents. GMC registration certificate is mandatory.",
+      "officialUrl": "https://www.gmersmcvalsad.com/",
+      "noticePdf": "https://www.gmersmcvalsad.com/UploadedDocs/News/22-12-26.pdf",
+      "sourceUrl": "https://www.gmersmcvalsad.com/",
+      "addedOn": "2026-12-20",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Gujarat Medical Council"
+        ]
       }
     },
     {
@@ -6930,6 +6981,56 @@
       "requirements": {
         "maxAge": 35,
         "ageOn": "2026-12-29"
+      }
+    },
+    {
+      "id": "nitrd-delhi-sr-walkin-2026-12-30",
+      "title": "Senior Resident – 9 posts, walk-in (PG, or MBBS + 2 years)",
+      "org": "National Institute of TB & Respiratory Diseases (NITRD)",
+      "category": "jr",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 9,
+      "salary": "Pay Level 11 (7th CPC)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-30",
+      "eventDate": "2026-12-30",
+      "eligibility": "after-internship",
+      "eligibilityNote": "TB & Respiratory Diseases 4, Pathology 2, Thoracic Surgery 1, Radiology 1, Anaesthesia 1. MBBS with PG degree/diploma in the speciality, failing which MBBS with 2 years' experience in the speciality in a government organisation; PG degree holders preferred. Register at 9:30 AM in the Administrative Block (no applications after 11:30 AM) with the Annexure-I form, originals and attested copies. Delhi Medical Council registration needed before joining; NOC if in government service. HRA not admissible.",
+      "officialUrl": "https://nitrd.mohfw.gov.in/walk-in-interview/",
+      "noticePdf": "https://nitrd.mohfw.gov.in/wp-content/uploads/2026/12/ADV-INTERVIEW-SENIOR-RESIDENT-1.pdf",
+      "sourceUrl": "https://nitrd.mohfw.gov.in/walk-in-interview/",
+      "addedOn": "2026-12-20",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 45,
+        "ageOn": "2026-12-30"
+      }
+    },
+    {
+      "id": "aiims-jodhpur-prs1-medical-sari-walkin-2026-12-30",
+      "title": "Project Research Scientist-I (Medical), CDC-funded SARI project – 1 post, walk-in (MPH + 2 years)",
+      "org": "AIIMS Jodhpur (Dept. of Community Medicine & Family Medicine)",
+      "category": "other",
+      "location": "Jodhpur, Rajasthan",
+      "state": "Rajasthan",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-30",
+      "eventDate": "2026-12-30",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS/BDS with MPH and 2 years' post-qualification research-project experience (physiotherapy and nursing routes also listed). 6 months, extendable. Age limit 30 years. Report 9–10 AM on 30.12.2026 at Community Medicine & Family Medicine, 2nd floor, Medical College Building, with the filled application, bio-data, originals and one self-attested set.",
+      "officialUrl": "https://aiimsjodhpur.edu.in/research-rec.php",
+      "noticePdf": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1797664649_PRS-I%20recruitment%20SARI%20(1).pdf",
+      "sourceUrl": "https://aiimsjodhpur.edu.in/research-rec.php",
+      "addedOn": "2026-12-20",
+      "verified": true,
+      "requirements": {
+        "maxAge": 30
       }
     },
     {
@@ -7997,5 +8098,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T01:36:43.159Z"
+  "updatedAt": "2026-12-20T06:10:48.491Z"
 }
