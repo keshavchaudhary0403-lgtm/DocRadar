@@ -6470,6 +6470,30 @@
       }
     },
     {
+      "id": "jipmer-prs2-medical-humane-2026-12-24",
+      "title": "Project Research Scientist-II (Medical), ICMR HUMANE study – 1 post (MPH/PG + 1 year)",
+      "org": "JIPMER, Puducherry (Dept. of Preventive & Social Medicine)",
+      "category": "other",
+      "location": "Puducherry, Puducherry",
+      "state": "Puducherry",
+      "posts": 1,
+      "salary": "₹96,000 per month (consolidated)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-24",
+      "eventDate": "2026-12-29",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt JIP/PSM/ICMR/HUM/001 dated 14.12.2026; likely duration 4 years. Essential: MBBS/BDS with a postgraduate degree (MD Community Medicine/MPH or equivalent) and at least 1 year of post-qualification experience; must be eligible and willing to register for a PhD. Valid driving licence mandatory; maximum age 40 on 24.12.2026. Email the prescribed application to humanestudy0@gmail.com; walk-in interview postponed from 23 Dec to 29 Dec 2026, 9:00 AM, 3rd Floor, JISPH Building.",
+      "officialUrl": "https://jipmer.edu.in/announcement/recruitment-advertisement-posts-project-research-scientist-iii-project-research",
+      "noticePdf": "https://jipmer.edu.in/sites/default/files/Advertisement_Updated_Corrected.pdf",
+      "sourceUrl": "https://jipmer.edu.in/announcement/jobs",
+      "addedOn": "2026-12-21",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40,
+        "ageOn": "2026-12-24"
+      }
+    },
+    {
       "id": "cmo-shravasti-nhm-mo-friday-walkin-2026-12",
       "title": "Medical Officer / Lady MO / EMO / General Physician (MBBS, NHM contract) – 13 posts, walk-in every Friday",
       "org": "Office of the Chief Medical Officer, Shravasti (District Health Society, NHM Uttar Pradesh)",
@@ -7621,11 +7645,12 @@
       "lastDate": "2027-01-10",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt MO/CAR-AI/Rec-3/2026 dated 12.12.2026, Dept. of Medical Oncology, ICMR-funded multi-centric validation of an AI decision-support system for early detection of lung metastases on CT; likely duration 4 years. Essential: MBBS/BDS; maximum age 35 on the last date. Email the application form, CV and documents by 5:00 PM, 10.01.2027 (address in the notice). Details from the aggregator listing; the JIPMER PDF could not be opened from here.",
-      "officialUrl": "https://jipmer.edu.in",
+      "eligibilityNote": "Advt MO/CAR-AI/Rec-3/2026 dated 12.12.2026, Dept. of Medical Oncology, ICMR-funded multi-centric validation of an AI decision-support system for early detection of lung metastases on CT; likely duration 4 years. Essential: MBBS/BDS; at least 1 year of post-internship research experience preferred; maximum age 35 on the last date. Email the prescribed application form, CV and documents as one PDF by 5:00 PM, 10.01.2027 to car.ai.jipmer@gmail.com. Selection by written test/interview; date notified one week in advance.",
+      "officialUrl": "https://jipmer.edu.in/announcement/recruitment-notice-post-project-research-scientist-i-medical-contract-basis-under-ai",
+      "noticePdf": "https://jipmer.edu.in/sites/default/files/Project_Research_Scientist-I%28Medical%29_Advertisement_AI-CAR.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/jipmer-project-research-scientist-i-medical-recruitment-2026-3091657",
       "addedOn": "2026-12-19",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 35,
         "ageOn": "2027-01-10"
@@ -8124,5 +8149,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T01:47:58.197Z"
+  "updatedAt": "2026-12-21T06:06:27.457Z"
 }
