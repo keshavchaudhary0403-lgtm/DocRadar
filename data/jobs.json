@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -6595,16 +6595,17 @@
       "salary": "As per University rules",
       "mode": "Apply offline",
       "lastDate": "2026-12-26",
-      "eventDate": null,
+      "eventDate": "2026-12-29",
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt 37124/JR/2026: Non-PG JR posts in U.E.D. and NABH. MBBS/BDS with an additional MD (Hospital Administration), MHA or MPH. Maximum age 45. Fee ₹3,000 (SC/ST ₹2,000). Offline application to reach by 26 Dec 2026; selection by walk-in interview. Details from FreeJobAlert; the KGMU PDF was behind a bot check.",
+      "eligibilityNote": "Ref 37124/JR/2026 dated 19.12.2026: Non-PG JR posts in U.E.D. (2: UR 1, OBC 1) and NABH (3: UR 1, OBC 1, SC 1). MBBS/BDS with an additional MD (Hospital Administration), MHA or MPH. Maximum age 45. Fee ₹3,000 (SC/ST ₹2,000). Application to reach the Medical Superintendent’s office by 26 Dec 2026; walk-in interview 29 Dec 2026, reporting 1:30 PM, interview 2:00 PM, Committee Hall, MS Office, Gandhi Memorial & Associated Hospitals.",
       "officialUrl": "https://www.kgmu.org",
       "sourceUrl": "https://www.freejobalert.com/articles/kgmu-recruitment-2026-junior-resident-non-pg-junior-resident-3092302",
       "addedOn": "2026-12-20",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 45
-      }
+      },
+      "noticePdf": "https://www.kgmu.org/upload_file/user_download/183896efbe3f31b686d05375f7573467.pdf"
     },
     {
       "id": "aiims-delhi-cder-prs1-medical-caries-ai-2026-12-27",
@@ -6800,6 +6801,31 @@
         "internshipBy": "eventDate",
         "maxAge": 30,
         "ageOn": "2026-12-28"
+      }
+    },
+    {
+      "id": "diu-health-epidemiologist-idsp-walkin-2026-12-28",
+      "title": "Epidemiologist (IDSP, NHM contract) – 1 post, walk-in",
+      "org": "Office of the Health Officer, Diu (UT Administration of DNH & Daman & Diu)",
+      "category": "other",
+      "location": "Diu, Dadra and Nagar Haveli and Daman and Diu",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "posts": 1,
+      "salary": "₹45,000 per month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. A-12034/1/2018-CHC GHO-Diu/561 dated 14.12.2026 (NHM, IDSP). MBBS with PG degree/diploma in PSM/Public Health/Epidemiology (MD, MPH, DPH, MAE etc.), or any medical graduate with 2 years’ experience in public health (non-medical routes also listed). Age limit 45. Walk-in 28 Dec 2026 at 11:00 AM, Office of the Collector, Diu; registration and document verification 10–11 AM. Contract up to 31 March under NHM; DNH-DD domicile preferred; residence at HQ compulsory; no TA/DA.",
+      "officialUrl": "https://diu.gov.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3beb22fb694d513edcf5533cf006dfeae/uploads/2026/12/17972373972916.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/health-department-diu-recruitment-2026-radiographer-x-ray-technician-3090255",
+      "addedOn": "2026-12-21",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 45
       }
     },
     {
@@ -8098,5 +8124,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T06:10:48.491Z"
+  "updatedAt": "2026-12-21T01:47:58.197Z"
 }
