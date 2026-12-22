@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -4245,7 +4245,7 @@
       "lastDate": "2026-12-11",
       "eventDate": "2027-01-01",
       "eligibility": "after-internship",
-      "eligibilityNote": "Notice dated 30.11.2026: selection on NEET-PG 2026 All India Rank, no test or interview. Internship completed between 01.01.2024 and 11.12.2026; not open to those who have already done 1 year of JR (Non-PG). Delhi Medical Council registration (or DMC acknowledgement) needed by 11.12.2026; no upper age limit stated. Apply only through the link on the hospital website; portal closes 11.12.2026 at 4 PM; joining 01.01.2027. 20 further posts are for BDS. Corrigendum dated 16.12.2026: provisional list now on 17.12.2026, final list on 19.12.2026; corrections in person at the Academic Section up to 4 PM (the notice prints the deadline as 18.02.2026, which does not fit this schedule; confirm with the hospital). Counselling schedule unchanged.",
+      "eligibilityNote": "Notice dated 30.11.2026: selection on NEET-PG 2026 All India Rank, no test or interview. Internship completed between 01.01.2024 and 11.12.2026; not open to those who have already done 1 year of JR (Non-PG). Delhi Medical Council registration (or DMC acknowledgement) needed by 11.12.2026; no upper age limit stated. Apply only through the link on the hospital website; portal closes 11.12.2026 at 4 PM; joining 01.01.2027. 20 further posts are for BDS. Corrigendum dated 16.12.2026: provisional list on 17.12.2026, final list on 19.12.2026. A later notice extends the deadline for representations on the merit list to 24.12.2026, 12 noon (in person at the Academic Section, or by email in exceptional cases). Counselling schedule unchanged.",
       "officialUrl": "https://vmmc-sjh.mohfw.gov.in/",
       "noticePdf": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2030.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Junior%20Resident%20(Non-PG)%20MBBS%20&%20BDS%20on%20Regular%20basis.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-recruitment-2026-junior-resident-mbbs-3086052",
@@ -5040,9 +5040,9 @@
       "salary": "Pay Level 10 (7th CPC)",
       "mode": "Apply offline",
       "lastDate": "2026-12-15",
-      "eventDate": null,
+      "eventDate": "2026-12-24",
       "eligibility": "after-internship",
-      "eligibilityNote": "Notification No. HGEN/JR/1/2025-Gen (Hosp): 6-month posts (1 Jan–30 Jun 2027) in Cardiology, CTVS, Casualty & Trauma, Neurology, Neurosurgery, Nephrology, Paediatrics, Plastic Surgery, PMR, Psychiatry, Respiratory Medicine, Urology and Endocrinology. MBBS with internship completed, registered with Manipur Medical Council/MCI; not more than 1 year after internship completion as on the notification date. First preference to fresh RIMS Imphal graduates; remaining posts to others by MBBS marks (FMGE marks for foreign graduates). Application in the prescribed format to the Medical Superintendent office, RIMS Hospital, by 4:30 PM on 15.12.2026; interview list on rims.edu.in.",
+      "eligibilityNote": "Notification No. HGEN/JR/1/2025-Gen (Hosp): 6-month posts (1 Jan–30 Jun 2027) in Cardiology, CTVS, Casualty & Trauma, Neurology, Neurosurgery, Nephrology, Paediatrics, Plastic Surgery, PMR, Psychiatry, Respiratory Medicine, Urology and Endocrinology. MBBS with internship completed, registered with Manipur Medical Council/MCI; not more than 1 year after internship completion as on the notification date. First preference to fresh RIMS Imphal graduates; remaining posts to others by MBBS marks (FMGE marks for foreign graduates). Application in the prescribed format to the Medical Superintendent office, RIMS Hospital, by 4:30 PM on 15.12.2026; interview list on rims.edu.in. Notice of 21.12.2026: eligibility list published; interview on 24.12.2026 at 11:00 AM, Conference Room (South), Jubilee Hall, RIMS Imphal.",
       "officialUrl": "https://rims.edu.in/",
       "noticePdf": "https://rims.edu.in/rimsman/wp-content/uploads/Notice-JR-07-12-2026.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/rims-junior-residents-non-academic-recruitment-2026-3088258",
@@ -7034,6 +7034,31 @@
       }
     },
     {
+      "id": "bavmc-pune-jr-walkin-2026-12-29",
+      "title": "Junior Resident (11-month contract) – 7 posts, walk-in",
+      "org": "Bharatratna Atal Bihari Vajpayee Medical College & Hospital (Pune Municipal Corporation Medical Education Trust)",
+      "category": "jr",
+      "location": "Pune, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 7,
+      "salary": "₹64,551 per month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement No. 1 dated 15 Dec 2026: 7 Junior Resident posts (General Medicine 2, Paediatrics 1, Psychiatry 1, OBGY 2, Radiology 1), temporary for 11 months; walk-in on 29 Dec 2026 at Naidu Campus, Pune (document scrutiny 9–11 AM, interview 2 PM), along with 25 SR and 13 Tutor posts. Qualification and age are given only as 'as per NMC Teachers Eligibility Qualifications (TEQ) 30 June 2025' under a 'Medical Postgraduates' heading, so MBBS-only eligibility is not stated explicitly; MMC registration and Marathi are asked for in the form.",
+      "officialUrl": "https://www.pmc.gov.in/",
+      "noticePdf": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/bavmc-jahirat-vidyarthi%3Dpade-15-12-2026.pdf",
+      "sourceUrl": "https://www.mysarkarinaukri.com/bavmc-jobs/172677/",
+      "addedOn": "2026-12-22",
+      "verified": false,
+      "requirements": {
+        "councils": [
+          "Maharashtra Medical Council"
+        ]
+      }
+    },
+    {
       "id": "nitrd-delhi-sr-walkin-2026-12-30",
       "title": "Senior Resident – 9 posts, walk-in (PG, or MBBS + 2 years)",
       "org": "National Institute of TB & Respiratory Diseases (NITRD)",
@@ -7162,7 +7187,7 @@
       "lastDate": "2026-12-30",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt RMLH/11/1/2023/Dr. RMLH/Micro/VRDL/109 (per FreeJobAlert): VRDL, Department of Microbiology – PRS-I (Medical) 1 post, MBBS/BVSc/BDS or equivalent, max age 45 on the last date (relaxation per ICMR rules). Contract, project-based; shifts/night duty and field visits possible. Apply by email by 30 Dec 2026; shortlisting then interview/skill/written test. Same notice: PRS-I (Non-Medical), Lab Technician/PTS-III (2), DEO, MTS.",
+      "eligibilityNote": "Advt RMLH/11/1/2023/Dr. RMLH/Micro/VRDL/109 (per FreeJobAlert): VRDL, Department of Microbiology – PRS-I (Medical) 1 post, MBBS/BVSc/BDS or equivalent, max age 45 on the last date (relaxation per ICMR rules). Contract, project-based; shifts/night duty and field visits possible. Apply by email by 30 Dec 2026; shortlisting then interview/skill/written test. Same notice: PRS-I (Non-Medical), Lab Technician/PTS-III (2), DEO, MTS. Applications by email close 30.12.2026 at 4:00 PM.",
       "officialUrl": "https://rmlh.mohfw.gov.in/",
       "sourceUrl": "https://www.freejobalert.com/articles/abvims-dr-rml-hospital-recruitment-2026-deo-mts-3089994",
       "addedOn": "2026-12-14",
@@ -7360,6 +7385,113 @@
       "requirements": {}
     },
     {
+      "id": "echs-meerut-mo-baghpat-2026-12-31",
+      "title": "Medical Officer, ECHS Polyclinic Baghpat (contract, 89 days) – 1 post",
+      "org": "ECHS, Station HQ (ECHS Cell) Meerut",
+      "category": "mo",
+      "location": "Baghpat, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": "₹95,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-31",
+      "eventDate": "2027-01-02",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with at least 3 years' work experience after internship; age below 66. Application in the prescribed format to OIC, Station HQ (ECHS Cell) Meerut by 31 Dec 2026, 1400 hrs (also accepted by email); interview 2 Jan 2027, report 0830 hrs; 10 days' unpaid on-the-job training.",
+      "officialUrl": "https://echs.gov.in/",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/STN%20HQ%20MEERUT.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-medical-officer-dental-hygienist-3092598",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "maxAge": 65
+      }
+    },
+    {
+      "id": "dhs-lakshadweep-gdmo-2026-12-31",
+      "title": "General Duty Medical Officer (contract, 11 months) – 4 posts",
+      "org": "Directorate of Health Services, UT of Lakshadweep",
+      "category": "mo",
+      "location": "Kavaratti, Lakshadweep",
+      "state": "Lakshadweep",
+      "posts": 4,
+      "salary": "₹65,000/month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-31",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS; contract for 11 months, likely to be extended (advertised with 6 specialist posts). Apply through the Google Form link/QR code in the notice by 31 Dec 2026, 6:00 PM; interview date and web link to be sent by email/mobile.",
+      "officialUrl": "https://lakshadweep.gov.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17978370561907.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/dhs-lakshadweep-recruitment-2026-3092532",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {}
+    },
+    {
+      "id": "vjti-mumbai-doctor-2026-12-31",
+      "title": "Doctor for Students and Staff (contract, 11 months) – 2 posts",
+      "org": "Veermata Jijabai Technological Institute (VJTI), Mumbai",
+      "category": "mo",
+      "location": "Matunga, Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 2,
+      "salary": "₹1,00,000/month (consolidated)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-31",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with at least 2 years' experience in reputed hospitals/clinics; MD (Medicine) preferred; age below 55. Email a single PDF of the application form and documents to the Registrar by 31 Dec 2026, 5:30 PM; interview date to be informed.",
+      "officialUrl": "https://vjti.ac.in",
+      "noticePdf": "https://vjti.ac.in/wp-content/uploads/2026/12/Recruitment-for-the-post-of-Doctor-for-Students-and-Staff-18-12.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/vjti-mumbai-doctor-recruitment-2026-3092394",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "maxAge": 54
+      }
+    },
+    {
+      "id": "bps-gmc-khanpur-jr-2026-12-31",
+      "title": "Junior Resident (MBBS, 6-month tenure) – 12 posts",
+      "org": "BPS Government Medical College for Women, Khanpur Kalan (Sonepat)",
+      "category": "jr",
+      "location": "Khanpur Kalan, Sonepat, Haryana",
+      "state": "Haryana",
+      "posts": 12,
+      "salary": "Rs 53,100 + NPA + DA + other allowances + Rs 8,000 special allowance per month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-31",
+      "eventDate": "2027-01-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. BPS/04/JR/2026: 12 JR (MBBS) posts (Gen-08, DSC-02, OSC-01, BCA-01) plus 2 BDS JR posts, six-month tenure. Apply on the prescribed form with a Rs 500 DD/cash fee (Rs 250 for SC and for female candidates of Haryana) by 31.12.2026, 4 PM. Documents are scrutinised on 04.01.2027 and the interview is on 08.01.2027 at 10 AM. The scanned notice is hard to read in places, and the application form asks for the internship completion date and registration number. The official PDF is only served over plain http (link under Source).",
+      "officialUrl": "http://www.bpsgmckhanpur.ac.in/recruitment.aspx",
+      "sourceUrl": "http://www.bpsgmckhanpur.ac.in/rwe/documents/92aa4_AdvDoc1.pdf",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {}
+    },
+    {
+      "id": "bps-gmc-khanpur-tutor-2026-12-31",
+      "title": "Tutor (6-month tenure) – 17 posts",
+      "org": "BPS Government Medical College for Women, Khanpur Kalan (Sonepat)",
+      "category": "jr",
+      "location": "Khanpur Kalan, Sonepat, Haryana",
+      "state": "Haryana",
+      "posts": 17,
+      "salary": "Rs 53,100 + NPA + DA + other allowances + Rs 8,000 special allowance per month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-31",
+      "eventDate": "2027-01-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. BPS/02/TUT/2026: 17 Tutor posts on six-month tenure (Gen-07, DSC-02, OSC-02, BCA-02, BCB-01, PH-01, EWS-01, ESM-01). Eligibility is MBBS from a recognised college. Apply on the prescribed form with a Rs 500 DD/cash fee by 31.12.2026, 4 PM. Document verification is on 04.01.2027 and the interview is at 10 AM; the notice prints the interview date as '08.01.2026', an evident typo for 08.01.2027, the same as the JR advert. The official PDF is only served over plain http (link under Source).",
+      "officialUrl": "http://www.bpsgmckhanpur.ac.in/recruitment.aspx",
+      "sourceUrl": "http://www.bpsgmckhanpur.ac.in/rwe/documents/5681b_AdvDoc1.pdf",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {}
+    },
+    {
       "id": "cmo-muzaffarnagar-nhm-mo-emo-2027-01-01",
       "title": "Medical Officer / Emergency Medical Officer (NHM contract) – 11 posts",
       "org": "Office of the Chief Medical Officer, Muzaffarnagar (NHM Uttar Pradesh)",
@@ -7384,6 +7516,32 @@
         ],
         "registration": "any",
         "maxAge": 65
+      }
+    },
+    {
+      "id": "bmc-mt-agarwal-mulund-icu-resident-officer-2027-01-01",
+      "title": "Resident Officer (5) & Registrar (2), ICU (contract till 31.03.2028) – 7 posts",
+      "org": "Smt. M.T. Agarwal Hospital, Mulund – Brihanmumbai Municipal Corporation (BMC)",
+      "category": "mo",
+      "location": "Mulund (West), Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 7,
+      "salary": "Resident Officer ₹90,000/month; Registrar ₹1,10,000 (MBBS) to ₹1,25,000 (MD/DNB)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-01",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Resident Officer: MBBS/FMG registered with Maharashtra Medical Council. Registrar: MBBS with 2 house posts in General Medicine or 1 year ICU experience (or MD/DNB Medicine). Age not above 38. Form issued after ₹1,027 challan by 31 Dec 2026; submit in person at Room 206 by 1 Jan 2027 (11 AM–4 PM); refundable deposit ₹20,000/₹30,000.",
+      "officialUrl": "https://portal.mcgm.gov.in",
+      "noticePdf": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/ICU%20Advt.%2017.12.2026.pdf",
+      "sourceUrl": "https://govtjobsalert.in/bmc-mt-agarwal-hospital-icu-recruitment-2026/",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Maharashtra Medical Council"
+        ],
+        "maxAge": 38
       }
     },
     {
@@ -7503,6 +7661,55 @@
       }
     },
     {
+      "id": "bmc-tb-hospital-sewri-mo-2027-01-04",
+      "title": "Medical Officer (contract, till 31.03.2027) – 4 posts",
+      "org": "TB Hospital Group, Sewri – Brihanmumbai Municipal Corporation (BMC), Public Health Department",
+      "category": "mo",
+      "location": "Sewri, Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 4,
+      "salary": "₹90,000/month (consolidated)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-04",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS from a recognised university with valid MMC registration; advertised with 1 SMC Paediatrician post. Applications 23 Dec 2026 to 4 Jan 2027 (office hours) with fee ₹870 + 18% GST; merit list from qualification and interview marks, interview details by email two days before.",
+      "officialUrl": "https://portal.mcgm.gov.in",
+      "noticePdf": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/NewwAdd_BIO%20DATA%202_merged.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/bmc-recruitment-2026-medical-officer-paediatrician-3092763",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Maharashtra Medical Council"
+        ]
+      }
+    },
+    {
+      "id": "cmo-barabanki-nhm-mo-emo-walkin-2027-01-05",
+      "title": "Medical Officer / General Physician / EMO / Lady Medical Officer (MBBS, NHM contract) – 7 posts, walk-in",
+      "org": "Office of the Chief Medical Officer, Barabanki (NHM Uttar Pradesh)",
+      "category": "mo",
+      "location": "Barabanki, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 7,
+      "salary": "₹1,00,000/month (approved honorarium)",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-05",
+      "eventDate": "2027-01-05",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Chikitsak SNCU Sirauligauspur (2), General Physician NP-NCD at CHC Dewa and Dariyabad (2), EMO at District Women's Hospital and District Hospital (2), Lady Medical Officer at CHC Haidergarh (1). MBBS with UP/Indian Medical Council registration; age not above 65; walk-in 11:00 AM–3:00 PM at the CMO office with originals and one set of self-attested copies.",
+      "officialUrl": "https://barabanki.nic.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3705f2172834666788607efbfca35afb3/uploads/2026/12/17978535748000.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/chief-medical-officer-barabanki-recruitment-2026-medical-officer-3092743",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 65
+      }
+    },
+    {
       "id": "hwb-so-c-gdmo-advt-1-2026-2027-01-06",
       "title": "Scientific Officer (C) – General Duty Medical Officer – 6 posts",
       "org": "Heavy Water Board (HWB), Department of Atomic Energy",
@@ -7565,7 +7772,7 @@
       "lastDate": "2027-01-06",
       "eventDate": "2027-01-04",
       "eligibility": "after-internship",
-      "eligibilityNote": "Walk-in 4–6 Jan 2027, reporting 9:30 AM, at HQ IGAR (North) Kohima, HQ IGAR (South) Mantripukhri Imphal and HQ IGAR (East) Srikona Silchar (venues as given by aggregators). MBBS with compulsory rotating internship and State/National Medical Council registration; posting anywhere in Assam Rifles; one-year contract, renewable, up to age 67. No TA/DA. Official notice not yet opened (assamrifles.gov.in unreachable); details from a copy of the notice.",
+      "eligibilityNote": "Walk-in 4–6 Jan 2027, reporting 9:30 AM, at HQ IGAR (North) Kohima, HQ IGAR (South) Mantripukhri Imphal and HQ IGAR (East) Srikona Silchar (venues as given by aggregators). MBBS with compulsory rotating internship and State/National Medical Council registration; posting anywhere in Assam Rifles; one-year contract, renewable, up to age 67. No TA/DA. Official notice not yet opened (assamrifles.gov.in unreachable); details from a copy of the notice. Candidates are asked to email their certificates to Assam Rifles before the walk-in.",
       "officialUrl": "https://www.assamrifles.gov.in/",
       "sourceUrl": "https://quicksarkari.com/assam-rifles-gdmo-recruitment/",
       "addedOn": "2026-12-20",
@@ -7573,6 +7780,59 @@
       "requirements": {
         "internshipBy": "eventDate",
         "registration": "any"
+      }
+    },
+    {
+      "id": "dhfws-howrah-art-mo-nacp-2027-01-06",
+      "title": "Medical Officer, ART Centre (NACP contract) – 2 posts",
+      "org": "District Health & FW Samiti, Howrah (CMOH Howrah)",
+      "category": "mo",
+      "location": "Howrah, West Bengal",
+      "state": "West Bengal",
+      "posts": 2,
+      "salary": "₹72,000/month",
+      "mode": "Apply online",
+      "lastDate": "2027-01-06",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "ART Clinic, District Hospital Howrah (EWS 1, ST 1). MBBS with West Bengal Medical Council registration and 6 months' work experience (clinical PG also considered); MD/Diploma Medicine preferred. Apply online on wbhealth.gov.in 22 Dec 2026–6 Jan 2027 (registration closes 5 Jan); selection by interview.",
+      "officialUrl": "https://wbhealth.gov.in",
+      "noticePdf": "https://hr.wbhealth.gov.in/Files/Recruitment_NACP_December_2026.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/dhfws-recruitment-2026-pharmacist-laboratory-technician-3092779",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "West Bengal Medical Council"
+        ],
+        "maxAge": 70,
+        "ageOn": "2026-01-01"
+      }
+    },
+    {
+      "id": "jnu-part-time-doctor-physician-2027-01-06",
+      "title": "Part Time Doctor (Physician-Allopathic), University Health Centre",
+      "org": "Jawaharlal Nehru University (JNU) – Health Centre",
+      "category": "mo",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": null,
+      "salary": "Rs 1,000 per hour",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-06",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS from a recognised institution, registered with the Delhi Medical Council, with a minimum of two years of experience; age limit 45 years. Temporary part-time engagement for one year (Advt No. Admn. III/Part Time Doctor (Physician-Allopathic)/2026); send application with bio-data to the University Health Centre within 30 days, i.e. by 06/01/2027.",
+      "officialUrl": "https://www.jnu.ac.in/career",
+      "sourceUrl": "https://www.jnu.ac.in/career",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 45
       }
     },
     {
@@ -8048,7 +8308,7 @@
       "salary": "₹75,000 per month",
       "mode": "Walk-in",
       "lastDate": null,
-      "eventDate": "2026-12-09",
+      "eventDate": "2026-12-23",
       "eligibility": "after-internship",
       "eligibilityNote": "11-month contract posts at the AMO office and ESIS dispensaries at Vile Parle, Chembur and Dahisar (Mumbai). MBBS with valid MCI/State Medical Council registration; Marathi and computer knowledge essential; age below 69 on interview day; no private practice. Walk-in on the second and fourth Wednesday of every month at AMO, MH-ESI Society, 3rd floor, ESIS Hospital, Ganpatrao Jadhav Marg, Worli, Mumbai 400018 (vacancies displayed on the notice board on the second Monday). Aggregator says ESIC portal lists the notice until 17 Apr 2027; official notice not opened.",
       "officialUrl": "https://esic.gov.in",
@@ -8071,13 +8331,13 @@
       "salary": null,
       "mode": "Apply online",
       "lastDate": null,
-      "eventDate": null,
+      "eventDate": "2027-05-22",
       "eligibility": "intern-ok",
-      "eligibilityNote": "Not announced yet. The previous (January 2027) session took registrations 16 Sep–13 Oct 2026 and held the exam on 1 Nov 2026. The internship cut-off date and other eligibility rules will be in the July 2027 prospectus.",
+      "eligibilityNote": "AIIMS key-dates calendar lists the INI-CET July 2027 session exam on 22 May 2027 (result 29 May 2027); registration dates will be declared later. The internship cut-off date and other eligibility rules will be in the July 2027 prospectus.",
       "officialUrl": "https://www.aiimsexams.ac.in",
-      "sourceUrl": "https://medicaldialogues.in/news/education/medical-admissions/aiims-invites-applications-for-ini-cet-january-2027-session-exam-on-november-1-179420",
+      "sourceUrl": "https://aiimsexams.ac.in/landingpage/key-dates",
       "addedOn": "2026-11-17",
-      "verified": false
+      "verified": true
     },
     {
       "id": "pims-puducherry-jr-tutor-rolling-2026",
@@ -8147,7 +8407,30 @@
         "maxAge": 33,
         "ageRelax": true
       }
+    },
+    {
+      "id": "iitb-part-time-mo-rolling-2026-12-21",
+      "title": "Part-Time Medical Officer (A) Emergency duty, Part-Time MO (A) & (B) – rolling advertisement M-12/2026-27",
+      "org": "IIT Bombay – Institute Hospital",
+      "category": "mo",
+      "location": "Powai, Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": null,
+      "salary": "Rs 64,010/month consolidated (MO A, 28 hrs/week); Rs 68,582/month (MO B, 30 hrs/week)",
+      "mode": "Apply offline",
+      "lastDate": null,
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS from a recognised university with one year of experience (as GDMO for Part-Time MO (A)); age limit 40 years; 1-year temporary tenure. Rolling advertisement dated 21.12.2026, valid for one year from publication; apply on plain paper to the Incharge Hospital, CMO (SAG), IIT Bombay Hospital.",
+      "officialUrl": "https://www.iitb.ac.in/announcement-staff/rolling-advertisement-part-time-medical-officer-emergency-duty-part-time-0",
+      "noticePdf": "https://www.iitb.ac.in/sites/default/files/2026-12/Rolling%20advertisement%20for%20Part%20Time%20Medical%20Officer%20A%20Emergency%20duty%20Part%20Time%20Medical%20Officer%20A%20and%20B.pdf",
+      "sourceUrl": "https://www.iitb.ac.in/en/careers/staff-recruitment",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40
+      }
     }
   ],
-  "updatedAt": "2026-12-21T06:06:27.457Z"
+  "updatedAt": "2026-12-22T01:47:06.915Z"
 }
