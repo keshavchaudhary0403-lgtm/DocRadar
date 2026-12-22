@@ -1,5 +1,10 @@
 # DocRadar update log
 
+## 2026-12-22 (catch-up)
+- New: 2 (NHM MP – contractual Medical Officer, 'Swasti' Police Hospital Bhopal, 1 post, apply online 21–27 Dec (Madhya Pradesh; official notice); GAIL Ranchi – Part-Time Medical Consultant (MBBS + 2 years), 1 post, walk-in 28 Dec (Jharkhand; official advertisement)) · Updated: 0
+- Sources: rescanned 213 failed from the morning · ok 176 · still failing 37: natboard.edu.in, careers.ntpc.co.in, powergrid.in, iocl.com, rpf.indianrailways.gov.in, vizagport.com, iitgn.ac.in, nirth.res.in, aiimspatna.edu.in, rmlh.mohfw.gov.in, appsc.gov.in, state.bihar.gov.in, rajswasthya.nic.in, health.sikkim.gov.in, nhm.up.gov.in, dgmhup.gov.in, spsnellore.ap.gov.in, gitam.edu, gmcrajamahendravaram.ap.gov.in, gmersgodhra.com, pgimsrohtak.ac.in, skimsmc.edu.in, skims.ac.in, jnmc.edu, bbmchbalangir.odisha.gov.in, gmchsng.odisha.gov.in, kims.kiit.ac.in, srmmch.odisha.gov.in, psgimsr.ac.in, llrmmedicalcollege.nic.in, asmcayodhya.ac.in, jalpaigurimedicalcollege.com, fortishealthcare.com, in.indeed.com, sjmch.odisha.gov.in, thanecity.gov.in, gmcr.jk.gov.in
+- Notes: Candidates already listed: CRPF GDMO, DVC MO, NITRD MO, AIIMS Bathinda MMU MO, AIIMS Bhubaneswar MAP-PE PRS-I, GMERS Valsad/Vadnagar, Purulia/Howrah MO, GMC Bhopal JR, BMC Sewri, CMO Barabanki. Skipped: BPCL Kochi Refinery MO (2023 advertisement), Ramgarh Cantt GDMO (walk-in was 12 Nov), AGMC Agartala JR (walk-in was 17 Dec, Tripura residents only), AIIMS Bhopal Tele MANAS (MD only), other new AIIMS Bhubaneswar/Bathinda project posts (non-medical), HP ESIH Parwanoo (specialists), ESIC Bihta (SR only), Goa DHS, DSHM and SVIMS walk-ins (already closed). gujhealth.gujarat.gov.in blocks downloads of its December 11-month contract advertisement, so it could not be checked.
+
 ## 2026-12-22
 - New: 12
   - CMO Barabanki (NHM UP) – MO / General Physician / EMO / Lady MO, 7 posts, walk-in 5 Jan 2027 (Uttar Pradesh; official PDF)

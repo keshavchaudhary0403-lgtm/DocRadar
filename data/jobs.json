@@ -6632,6 +6632,27 @@
       "noticePdf": "https://www.kgmu.org/upload_file/user_download/183896efbe3f31b686d05375f7573467.pdf"
     },
     {
+      "id": "nhm-mp-swasti-police-hospital-bhopal-mo-2026-12-27",
+      "title": "Contractual Medical Officer – Swasti Police Hospital, Bhopal (NHM MP), 1 post",
+      "org": "National Health Mission, Madhya Pradesh – 'Swasti' Police Hospital, Bhopal",
+      "category": "mo",
+      "location": "Bhopal, Madhya Pradesh",
+      "state": "Madhya Pradesh",
+      "posts": 1,
+      "salary": null,
+      "mode": "Apply online",
+      "lastDate": "2026-12-27",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "NHM MP notice no. NHM/HR/E-522440/2026/2846 dated 21-12-2026: online applications on the NHM MP portal (www.nhmmp.gov.in) for 1 contractual Medical Officer post (along with 1 Medicine Specialist and 1 Gynaecologist) at the Swasti Police Hospital, Bhopal, from 21-12-2026 to 27-12-2026. Offline applications will not be accepted. Pay and detailed eligibility are given on the online portal, not in the notice.",
+      "officialUrl": "https://www.nhmmp.gov.in/Vacancy.aspx",
+      "noticePdf": "https://www.nhmmp.gov.in/WebContent/Vacancy/20261221144738955_POLICE_SUCHNA_PATRA.pdf",
+      "sourceUrl": "https://www.nhmmp.gov.in/Vacancy.aspx",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {}
+    },
+    {
       "id": "aiims-delhi-cder-prs1-medical-caries-ai-2026-12-27",
       "title": "Project Research Scientist-I (Medical), ICMR AI occlusal-caries project – 1 post",
       "org": "AIIMS New Delhi (Division of Conservative Dentistry & Endodontics, Centre for Dental Education and Research)",
@@ -6652,6 +6673,30 @@
       "verified": true,
       "requirements": {
         "maxAge": 35
+      }
+    },
+    {
+      "id": "gail-ranchi-part-time-medical-consultant-walkin-2026-12-28",
+      "title": "Part-Time Medical Consultant (MBBS) – 1 post, walk-in",
+      "org": "GAIL (India) Limited – Eastern Region Headquarters, Ranchi",
+      "category": "mo",
+      "location": "Ranchi, Jharkhand",
+      "state": "Jharkhand",
+      "posts": 1,
+      "salary": "₹2,500 per hour + conveyance ₹14/km (max 30 km)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt. No. GAIL/Ranchi/Part-time/Doctor/2026. MCI/NMC-recognised MBBS with at least 2 years' post-qualification experience (PSU experience preferred). Valid NMC/State Medical Council registration is mandatory; female candidates are preferred. The work is one visit a week for 2 hours, initially for 6 months (extendable up to 3 years). Walk-in on 28-12-2026, reporting 11:00 AM, at GAIL ER HQ, Mauza-Murmu, Anchal-Nagari, Ranchi 835303. Bring the filled application form, resume, 2 photos, original certificates and one set of self-attested copies.",
+      "officialUrl": "https://www.gailonline.com/",
+      "noticePdf": "https://www.gailonline.com/careers/currentOpnning/Newspaoer-Advertisement-Hindi-English-21-12-2026.pdf",
+      "sourceUrl": "https://www.mysarkarinaukri.com/find/gail-india-limited-jobs/173734/",
+      "addedOn": "2026-12-22",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any"
       }
     },
     {
@@ -8432,5 +8477,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T01:47:06.915Z"
+  "updatedAt": "2026-12-22T07:35:00.992Z"
 }
