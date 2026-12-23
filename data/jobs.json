@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -6361,6 +6361,31 @@
       }
     },
     {
+      "id": "nhm-kannur-mo-walkin-2026-12-23",
+      "title": "Medical Officer (NHM contract) – walk-in",
+      "org": "NHM Kannur (District Health & FW Society, Arogyakeralam)",
+      "category": "mo",
+      "location": "Kannur, Kerala",
+      "state": "Kerala",
+      "posts": null,
+      "salary": "₹50,000 per month",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice NHM/KNR/128/2026-D2 dated 14.12.2026 (Malayalam). MBBS with permanent TCMC registration; age must not exceed 62. Walk-in interview at 10:00 AM on 23.12.2026 at the NHM Kannur office with original certificates, ID card and copies. Phone 0497 2709920.",
+      "officialUrl": "https://arogyakeralam.gov.in/2020/04/07/kannur-2/",
+      "noticePdf": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/DocScanner-14-Dec-2026-3-15%E2%80%AFpm-1-2.pdf",
+      "sourceUrl": "https://arogyakeralam.gov.in/2020/04/07/kannur-2/",
+      "addedOn": "2026-12-23",
+      "verified": true,
+      "requirements": {
+        "registration": "permanent",
+        "maxAge": 62,
+        "internshipBy": "eventDate"
+      }
+    },
+    {
       "id": "opsc-imo-esi-odisha-58-2026-12-24",
       "title": "Insurance Medical Officer (ESI Scheme, Odisha) – 58 posts",
       "org": "Odisha Public Service Commission (OPSC)",
@@ -6518,6 +6543,31 @@
         ],
         "maxAge": 65,
         "ageOn": "2026-11-20"
+      }
+    },
+    {
+      "id": "nhm-palakkad-mo-palliative-mo-2026-12-25",
+      "title": "Medical Officer & Palliative Medical Officer (MBBS), NHM contract",
+      "org": "NHM Palakkad (District Health & FW Society, Arogyakeralam)",
+      "category": "mo",
+      "location": "Palakkad, Kerala",
+      "state": "Kerala",
+      "posts": null,
+      "salary": "₹50,000 per month",
+      "mode": "Apply online",
+      "lastDate": "2026-12-25",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Career Notification No. NHM/PKD/9/2026-A3 dated 17-12-2026, contract posts and anticipated vacancies (no post count given). Medical Officer: MBBS with permanent TCMC/Kerala Medical Council registration; Palliative Medical Officer additionally needs the 1.5-month BCCPM course. Age limit 67 as on 01-10-2026. Apply via the Google Form linked on the NHM Palakkad page by 4:00 PM, 25-12-2026; selection by written test/interview.",
+      "officialUrl": "https://arogyakeralam.gov.in/2020/04/07/palakkad-2/",
+      "noticePdf": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/Career-Notification-3.pdf",
+      "sourceUrl": "https://arogyakeralam.gov.in/2020/04/07/palakkad-2/",
+      "addedOn": "2026-12-23",
+      "verified": true,
+      "requirements": {
+        "registration": "permanent",
+        "maxAge": 67,
+        "ageOn": "2026-10-01"
       }
     },
     {
@@ -6898,6 +6948,27 @@
       }
     },
     {
+      "id": "mpkv-gca-muktainagar-mo-clock-hour-2026-12-28",
+      "title": "Medical Officer (clock-hour basis, 6 months) – 1 post, re-notification",
+      "org": "Government College of Agriculture, Muktainagar (Mahatma Phule Krishi Vidyapeeth)",
+      "category": "mo",
+      "location": "Muktainagar, Jalgaon, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 1,
+      "salary": "₹1,500 per hour, up to ₹25,000/month",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-28",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Re-notification (December 2026) for a temporary, clock-hour Medical Officer for day-to-day and emergency care of students and staff, for a maximum of 6 months. Essential: MBBS or BAMS degree. Apply on plain paper in the given proforma to the Dean, Government College of Agriculture, Muktainagar 425306, Dist. Jalgaon, by post or by hand, by 28.12.2026, with documents and the receipt for the ₹500 online processing fee. Eligible candidates are interviewed by a selection committee.",
+      "officialUrl": "https://mpkv.ac.in/Adminstration/AdminsRecruitment",
+      "noticePdf": "https://mpkv.ac.in/Uploads/AKMU/20261222_094156_929986f5318334082aa4c282497b1308.pdf",
+      "sourceUrl": "https://mpkv.ac.in/Adminstration/AdminsRecruitment",
+      "addedOn": "2026-12-23",
+      "verified": true,
+      "requirements": {}
+    },
+    {
       "id": "wockhardt-mumbai-casualty-mo-dec-2026",
       "title": "Casualty Medical Officer – 1 post",
       "org": "Wockhardt Hospitals",
@@ -7046,13 +7117,17 @@
       "lastDate": "2026-12-29",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Notice of the Superintendent, DHQH Narayanpet: 10 contract doctor posts – General Medicine 2, General Surgery 1, OBG 1, Anaesthesia 2, Paediatrics 1, Orthopaedics 1, Radiology 1 and MBBS 1, for the three hospitals under the Superintendent. Collect the application form in person at the Superintendent’s office, Old Hospital, Narayanpet, from 20 to 29 Dec 2026, on payment of ₹3,000 by demand draft. Interview date to be announced. The notice states no pay or age limit.",
+      "eligibilityNote": "Notice of the Superintendent, DHQH Narayanpet: 10 contract doctor posts – General Medicine 2, General Surgery 1, OBG 1, Anaesthesia 2, Paediatrics 1, Orthopaedics 1, Radiology 1 and MBBS 1, for the three hospitals under the Superintendent. Collect the application form in person at the Superintendent’s office, Old Hospital, Narayanpet, from 20 to 29 Dec 2026, on payment of ₹3,000 by demand draft. Interview date to be announced. The notice states no pay or age limit. Registration with the Telangana State Medical Council is required.",
       "officialUrl": "https://narayanpet.telangana.gov.in/",
       "noticePdf": "https://cdn.s3waas.gov.in/s343feaeeecd7b2fe2ae2e26d917b6477d/uploads/2026/12/17976734182655.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/dhqh-narayanpet-recruitment-2026-doctor-3092284",
       "addedOn": "2026-12-20",
       "verified": true,
-      "requirements": {}
+      "requirements": {
+        "councils": [
+          "Telangana State Medical Council"
+        ]
+      }
     },
     {
       "id": "aiims-kalyani-prs1-medical-migraine-2026-12-29",
@@ -7537,6 +7612,29 @@
       "requirements": {}
     },
     {
+      "id": "aiims-delhi-set-education-content-consultant-2026-12-31",
+      "title": "Education Content Consultant, National Medical College Network project – 1 post",
+      "org": "AIIMS New Delhi (SET Facility)",
+      "category": "other",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 1,
+      "salary": "₹1,25,000 (period not stated)",
+      "mode": "Apply online",
+      "lastDate": "2026-12-31",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Contractual post for 1 year under the NMCN research project, Dept. of SET Facility. MBBS with 3 years' experience, or MD/MS/PhD; age up to 70. Send resume to nresetfacility@aiims.edu (or the QR-code form) by 31 Dec 2026; only shortlisted candidates are interviewed, no TA/DA.",
+      "officialUrl": "https://www.aiims.edu",
+      "noticePdf": "https://www.aiims.edu/images/pdf/recruitment/advertisement/Set%20Facility-22-12-26.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-new-delhi-education-content-consultant-recruitment-2026-3092902",
+      "addedOn": "2026-12-23",
+      "verified": true,
+      "requirements": {
+        "maxAge": 70
+      }
+    },
+    {
       "id": "cmo-muzaffarnagar-nhm-mo-emo-2027-01-01",
       "title": "Medical Officer / Emergency Medical Officer (NHM contract) – 11 posts",
       "org": "Office of the Chief Medical Officer, Muzaffarnagar (NHM Uttar Pradesh)",
@@ -7587,6 +7685,55 @@
           "Maharashtra Medical Council"
         ],
         "maxAge": 38
+      }
+    },
+    {
+      "id": "aiims-nagpur-prs1-medical-m-lattice-2027-01-02",
+      "title": "Project Research Scientist-I (Medical), ICMR M-LATTICE cervical cancer trial (Radiation Oncology) – 1 post",
+      "org": "AIIMS Nagpur (Dept. of Radiation Oncology)",
+      "category": "other",
+      "location": "Nagpur, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA (₹80,400) per month",
+      "mode": "Apply online",
+      "lastDate": "2027-01-02",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice No. AIIMS/NGP/RO/2026/78 dated 21.12.2026: ICMR-sponsored M-LATTICE trial, 6 months extendable. Essential MBBS/BVSc/BDS or equivalent (BAMS can also apply); research/clinical-trial experience and publications desirable. Upload the filled Annexure-1 application with documents via the Google Form by 2 January 2027; shortlisted candidates (written test if needed) will be told the interview date by email. Upper age 35 (SC/ST +5, OBC +3).",
+      "officialUrl": "https://aiimsnagpur.edu.in/recruitment?category=Project",
+      "noticePdf": "https://aiimsnagpur.edu.in/upload/recruitment/Advt_M_LATTICE_Trial_Radiation_Oncology_21122026.pdf",
+      "sourceUrl": "https://aiimsnagpur.edu.in/upload/recruitment/Advt_M_LATTICE_Trial_Radiation_Oncology_21122026.pdf",
+      "addedOn": "2026-12-23",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "mc-baroda-vrdl-ss-prs1-medical-2027-01-02",
+      "title": "Project Research Scientist-I (Medical), VRDL Syndromic Surveillance (DHR-ICMR) – 1 post",
+      "org": "Medical College Baroda & SSG Hospital (Dept. of Microbiology, VRDL)",
+      "category": "other",
+      "location": "Vadodara, Gujarat",
+      "state": "Gujarat",
+      "posts": 1,
+      "salary": "₹67,000 + HRA",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-02",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Contract post under the DHR-ICMR VRDL Syndromic Surveillance scheme. Essential: MBBS/BVSc/BDS with valid MCI/NMC/DCI/VCI registration, age up to 35 (relaxation for SC/ST/SEBC/EWS candidates of Gujarat origin and for women). Desirable: MD in Microbiology/Pathology/PSM and experience in molecular virology, RT-PCR, ELISA and outbreak investigation. Apply on the prescribed form, by hand or post/courier, at the Dept. of Microbiology by 12:00 noon on 02/01/2027, with self-attested copies of documents; bring originals to the interview. If no suitable medical candidate is found after three interviews, the post may be converted to non-medical.",
+      "officialUrl": "https://www.medicalcollegebaroda.edu.in/",
+      "noticePdf": "https://www.medicalcollegebaroda.edu.in/pdf/VRDL2026.pdf",
+      "sourceUrl": "https://www.medicalcollegebaroda.edu.in/",
+      "addedOn": "2026-12-23",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 35,
+        "ageRelax": true
       }
     },
     {
@@ -7897,6 +8044,30 @@
       "sourceUrl": "https://www.drlogy.com/jobs/hyderabad/duty-medical-officer-6874",
       "addedOn": "2026-11-12",
       "verified": false
+    },
+    {
+      "id": "cau-ccsc-tura-part-time-mo-walkin-2027-01-08",
+      "title": "Part-time Medical Officer (contract, 179 days) – 1 post, walk-in",
+      "org": "College of Community Science, Tura (Central Agricultural University, Imphal)",
+      "category": "mo",
+      "location": "Tura, Meghalaya",
+      "state": "Meghalaya",
+      "posts": 1,
+      "salary": "₹50,000/month + conveyance ₹10,000/month",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-08",
+      "eventDate": "2027-01-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice CHS/CAU/232/VMO/2016 dated 21.12.2026: MBBS degree and registration with the Medical Council of India and the State; maximum age 65. Part-time doctor visits the college 5 days a week for at least 3 hours a day in office hours, and attends emergencies after hours. Engagement for 179 days or until a regular Medical Officer is appointed. Walk-in at 11:00 AM on 08.01.2027 at College of Community Science, Sangsanggre, Tura 794005; bring application with all testimonials.",
+      "officialUrl": "https://cau.ac.in/walk-in-interview-for-the-post-of-1-part-time-medical-officer-of-college-of-community-science-tura-meghalaya/",
+      "noticePdf": "https://cau.ac.in/wp-content/uploads/2026/12/VMO-advertisment.pdf",
+      "sourceUrl": "https://cau.ac.in/recruitment-cau-imphal/",
+      "addedOn": "2026-12-23",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 65
+      }
     },
     {
       "id": "ragavi-hospital-kukatpally-dmo-jan-2027",
@@ -8477,5 +8648,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T07:35:00.992Z"
+  "updatedAt": "2026-12-23T01:57:26.156Z"
 }
