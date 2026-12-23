@@ -7307,11 +7307,12 @@
       "lastDate": "2026-12-30",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt RMLH/11/1/2023/Dr. RMLH/Micro/VRDL/109 (per FreeJobAlert): VRDL, Department of Microbiology – PRS-I (Medical) 1 post, MBBS/BVSc/BDS or equivalent, max age 45 on the last date (relaxation per ICMR rules). Contract, project-based; shifts/night duty and field visits possible. Apply by email by 30 Dec 2026; shortlisting then interview/skill/written test. Same notice: PRS-I (Non-Medical), Lab Technician/PTS-III (2), DEO, MTS. Applications by email close 30.12.2026 at 4:00 PM.",
+      "eligibilityNote": "ICMR-funded VRDL, Department of Microbiology: PRS-I (Medical) 1 post, MBBS/BVSc/BDS or equivalent, maximum age 45 on the last date (relaxation as per ICMR rules). Contract initially for one year (FY 2026-27), extendable; shifts/night duty and field visits possible. Email the prescribed form with self-attested documents as a single PDF to vrdlabvims@gmail.com by 30.12.2026, 4:00 PM; shortlisted candidates are told of the interview/skill/written test by email. Same notice: PRS-I (Non-Medical), Lab Technician/PTS-III (2), DEO, MTS.",
       "officialUrl": "https://rmlh.mohfw.gov.in/",
+      "noticePdf": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/vrdl_removedb43eaabc-7343-4f4b-ae19-229b3eae7b3d.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/abvims-dr-rml-hospital-recruitment-2026-deo-mts-3089994",
       "addedOn": "2026-12-14",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 45,
         "ageOn": "2026-12-30"
@@ -8648,5 +8649,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T01:57:26.156Z"
+  "updatedAt": "2026-12-23T06:12:37.413Z"
 }
