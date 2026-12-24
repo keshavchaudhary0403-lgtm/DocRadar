@@ -1,5 +1,13 @@
 # DocRadar update log
 
+## 2026-12-24 (catch-up)
+- New: 2
+  - AIIMS Bathinda – Project Research Scientist-I (Medical), ICMR AI bone-tumour project, 1 post, by 20 Jan 2027, 5 PM (Punjab; official PDF)
+  - UPUMS Saifai – Research Scientist-I (Scientist B), DHR MRU, 1 post, email by 30 Dec 4 PM, walk-in 31 Dec (Uttar Pradesh; official PDF)
+- Updated: 1 (AIIMS Bhopal PRS-I VRDL/IRDL: official PDF now read and matches, marked verified)
+- Sources: rescanned 218 failed from the morning · ok 179 · still failing 39: natboard.edu.in, careers.ntpc.co.in, powergrid.in, iocl.com, rpf.indianrailways.gov.in, vizagport.com, iitgn.ac.in, nirth.res.in, aiimspatna.edu.in, appsc.gov.in, state.bihar.gov.in, rajswasthya.nic.in, rpsc.rajasthan.gov.in, health.sikkim.gov.in, nhm.up.gov.in, dgmhup.gov.in, spsnellore.ap.gov.in, gitam.edu, gmcrajamahendravaram.ap.gov.in, gmersmcjunagadh.org, gmersgodhra.com, pgimsrohtak.ac.in, rpgmc.ac.in, ajims.edu.in, jnmc.edu, gmchsng.odisha.gov.in, kims.kiit.ac.in, srmmch.odisha.gov.in, pacificmedical.ac.in, psgimsr.ac.in, gmcvikarabad.ac.in, llrmmedicalcollege.nic.in, asmcayodhya.ac.in, jalpaigurimedicalcollege.com, fortishealthcare.com, in.indeed.com, sjmch.odisha.gov.in, thanecity.gov.in, gmcr.jk.gov.in
+- Notes: Skipped after reading the notice: ESIC Noida SR 32 posts 5 Jan, ESIC Tiruppur SR 28 Dec, ESIC Sanathnagar SR/faculty 4–8 Jan (PG needed); ESIC Faridabad MRU Research Scientist-II (MBBS + 3 years' research, closed today); AGMC Agartala JR (walk-in was 17 Dec). ESIC Tirunelveli rolling Advt 06/2026 (SR 1-year, MBBS + 2 years) runs to 31 Dec but gives only the 16 Dec interview; watch esic.gov.in for a new date. ANGRAU Pulivendula and BHEL GDMO official PDFs still not found, so both stay unverified. skims.ac.in and the GMERS 10-colleges page load without content.
+
 ## 2026-12-24
 - New: 8
   - CMO Etah (NHM UP) – MBBS Medical Officer 4 + Lady MO 1, walk-in 24 Dec, 11:30 AM (Uttar Pradesh; official PDF)
@@ -817,10 +825,3 @@
 - Searches run: ~160 (all 29 section-2a queries incl. extended reruns, 15+ state-rotation queries, coverage/site: fallbacks) · Sources scanned: ~65 (All India: 32, today's states + priority-1: 33) · failed: esic.gov.in, join.afms.gov.in, joinindiannavy.gov.in, upsc.gov.in, assamrifles.gov.in, rectt.bsf.gov.in, cisfrectt.cisf.gov.in, indianrailways.gov.in, sail.co.in/sailcareers.com, nhm.assam.gov.in, apsc.nic.in, health.sikkim.gov.in, wbhealth.gov.in, hr.wbhealth.gov.in, wbhrb.in, psc.wb.gov.in, uppsc.up.nic.in, llrmmedicalcollege.nic.in, asacs.assam.gov.in, aiimsbhopal.edu.in, shs.bihar.gov.in, in.indeed.com, naukri.com, maxhealthcare.in (all covered by site:/aggregator searches)
 - Sources added: 14 (SAIL Careers, ICMR employment, TMC, Drlogy, ASACS, AMCH Dibrugarh, ANIIMS, A&N vacancies, DHS Meghalaya, Birbhum district, Budaun district, THDC, IHBAS, IGH Dwarka)
 - Notes: ICMR-NIE last date 26 Nov per official PDF (aggregator claims 6 Dec extension, unconfirmed). IHBAS Delhi JR walk-in (11 Nov) cancelled, no new date yet. Bihar SHS drive expected late Nov but first phase reportedly has no MO posts. INI-CET Jan 2027 exam done (1 Nov); July 2027 notice expected ~Mar 2027. No NEET-PG 2027 dates from NBEMS yet. ESIC Kolhapur rolling MO walk-in lead unconfirmed. AIIMS Delhi project ads (Pediatrics 23 Nov, Neurology 18 Nov) and Delhi Prisons JR reschedule PDF are image-only — need manual check. Kothagudem (Telangana) NHM MO posts closed today, MO count unconfirmed.
-
-## 2026-11-12 (manual all-India run)
-- New: 25 across 15 states/UTs + national: CRPF GDMO walk-in (2 Dec), IGIMS Patna JR 109 posts (Bihar), NEIGRIHMS JR 14 posts (Meghalaya), UPUMS Saifai JR walk-in (UP), CMO Raebareli NHM MO 18 posts (UP), GMC Udhampur JR 18 posts (J&K), Rampurhat GDMO/MO 12 posts (West Bengal), AMCH Dibrugarh MO + 4 ASACS ART/OST MO walk-ins (Assam), Haveri NHM MO 13 posts + UAS Dharwad MO walk-in + St John's JR rolling (Karnataka), ANGRAU Pulivendula MO walk-in (Andhra Pradesh), AIIMS Bhubaneswar ICMR project scientist (Odisha), 8 private RMO/duty MO posts (Apollo Bengaluru & Navi Mumbai, FMRI Gurugram, Wockhardt Mumbai, Aarogya Delhi, Renova & Ragavi Hyderabad, Zydus Vadodara)
-- Updated: 1 (AFMS SSC MO verified against the official notification + corrigendum)
-- State group covered: all 36 states/UTs (manual full sweep)
-- Searches run: ~130 across 5 parallel research passes · Sources: 150 in sources.json (122 added today, URLs checked)
-- Notes: Bihar State Health Society reportedly plans a large MO drive (~11,000 posts) with a notice expected late Nov — recheck. Private job-board listings are unverified (employer careers pages not reachable). Many state walk-ins found had already closed (Sept–early Nov). igims.org and several state sites time out or fail TLS.

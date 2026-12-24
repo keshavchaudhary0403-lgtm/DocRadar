@@ -7418,6 +7418,27 @@
       }
     },
     {
+      "id": "upums-saifai-mru-rs1-walkin-2026-12-31",
+      "title": "Research Scientist-I (Scientist B), DHR MRU – 1 post, walk-in",
+      "org": "UP University of Medical Sciences (UPUMS), Saifai",
+      "category": "other",
+      "location": "Saifai, Etawah, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": "₹56,000 + HRA",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-30",
+      "eventDate": "2026-12-31",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt 02/UPUMS/RC/26-27 dated 23.12.2026. MBBS is one of the accepted degrees (also BE/BTech Biotechnology, MSc and others). Email the application form and CV to mruupums@gmail.com by 4 PM on 30.12.2026, then walk in at 9:30 AM on 31.12.2026 at the DHR-MRU, behind the Medical College, UPUMS. Contract up to one year. The same notice has Research Scientist-II, which needs MBBS + 8 years' R&D/teaching.",
+      "officialUrl": "https://www.upums.ac.in/",
+      "noticePdf": "https://www.upums.ac.in/assets/pdf/Recruitment/Walk%20in%20interview%20for%20contractual%20post%20under%20DHR%20MRU.pdf",
+      "sourceUrl": "https://www.mysarkarinaukri.com/find/upums-jobs/174217/",
+      "addedOn": "2026-12-24",
+      "verified": true,
+      "requirements": {}
+    },
+    {
       "id": "echs-clement-town-mo-dehradun-2026-12-29",
       "title": "Medical Officer, ECHS Polyclinic Clement Town (contract) – 1 post",
       "org": "ECHS, Station Headquarters (ECHS Cell) Clement Town",
@@ -8148,11 +8169,12 @@
       "lastDate": "2027-01-07",
       "eventDate": "2027-01-07",
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt AIIMS/BPL/MB/26/E-office: 32233 dated 23.11.2026 (read from an aggregator copy; aiimsbhopal.edu.in not reachable from here). MBBS from an NMC-recognised institute; MD Microbiology desirable; max age 35 on the walk-in date. Report 10:00 AM on 07.01.2027 to the PI, Dept. of Microbiology, Ground Floor, Medical College Building, AIIMS Bhopal.",
+      "eligibilityNote": "Advt AIIMS/BPL/MB/26/E-office: 32233 dated 23.11.2026. MBBS from an NMC-recognised institute; MD Microbiology desirable; max age 35 on the walk-in date. Report 10:00 AM on 07.01.2027 to the PI, Dept. of Microbiology, Ground Floor, Medical College Building, AIIMS Bhopal.",
       "officialUrl": "https://www.aiimsbhopal.edu.in/",
+      "noticePdf": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/IRDL%20Project%20Staff%20Advertisement.pdf",
       "sourceUrl": "https://files.govtjobsalert.in/2026/12/IRDL-Project-Staff-Advertisement.pdf",
       "addedOn": "2026-12-24",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "internshipBy": "eventDate",
         "maxAge": 35
@@ -8357,6 +8379,31 @@
         "internshipBy": "eventDate",
         "maxAge": 65,
         "ageOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "aiims-bathinda-prs1-medical-ai-bone-tumour-2027-01-20",
+      "title": "Project Research Scientist-I (Medical), ICMR AI bone-tumour project – 1 post",
+      "org": "AIIMS Bathinda (Dept. of Radiodiagnosis)",
+      "category": "other",
+      "location": "Bathinda, Punjab",
+      "state": "Punjab",
+      "posts": 1,
+      "salary": "₹67,000 + HRA",
+      "mode": "Apply online",
+      "lastDate": "2027-01-20",
+      "eventDate": "2027-01-27",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Ref AIIMS/BTI/DEAN-RES/2026/291 dated 23.12.2026; 1 UR post. MBBS/BVSc/BDS or equivalent; no experience required; age up to 35 on the last date. Apply by the Google Form in the notice, with the application form, by 5 PM on 20.01.2027. Shortlisted candidates are interviewed on 27.01.2027 (report 9:00 AM, none after 10:00 AM), Seminar Room B-104, Forensic Medicine & Toxicology; outstation candidates may attend online. 1 year, extendable up to 3.",
+      "officialUrl": "https://aiimsbathinda.edu.in/Recruitment.aspx?type=4",
+      "noticePdf": "https://aiimsbathinda.edu.in/images/Reqruitment/20261223121205.pdf",
+      "sourceUrl": "https://aiimsbathinda.edu.in/Recruitment.aspx?type=4",
+      "addedOn": "2026-12-24",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2027-01-20",
+        "ageRelax": true
       }
     },
     {
@@ -8854,5 +8901,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T01:51:48.489Z"
+  "updatedAt": "2026-12-24T09:12:53.894Z"
 }
