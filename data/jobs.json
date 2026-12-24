@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -6337,30 +6337,6 @@
       }
     },
     {
-      "id": "cmc-coimbatore-vrdl-prs1-medical-2026-12-23",
-      "title": "Project Research Scientist-I (Medical), State-level VRDL – 1 post",
-      "org": "Coimbatore Medical College & Hospital (Dept. of Microbiology, VRDL)",
-      "category": "other",
-      "location": "Coimbatore, Tamil Nadu",
-      "state": "Tamil Nadu",
-      "posts": 1,
-      "salary": "₹67,000 + HRA",
-      "mode": "Apply offline",
-      "lastDate": "2026-12-23",
-      "eventDate": null,
-      "eligibility": "after-internship",
-      "eligibilityNote": "Advt. No. VRDL-CMC-CBE/02/2026, contract for one year under DHR/ICMR VRDL routine and syndromic surveillance. Essential: MBBS (or BDS/B.V.Sc with experience); MD, post-doctoral research and two years' R&D experience are desirable. Send application in the prescribed format by registered/speed post to the Dean, Coimbatore Medical College by 23 Dec 2026, with an advance copy to cmcvrdl@gmail.com. Max age 35 with relaxation per GoI rules. (Notice gives 5 PM in one place and 3 PM in another; aim for 3 PM.)",
-      "officialUrl": "https://cmccbe.ac.in/notice/",
-      "noticePdf": "https://cmccbe.ac.in/wp-content/uploads/2024/08/CMC-VRDL-Recruitment-Notification-Dec-2026.pdf",
-      "sourceUrl": "https://cmccbe.ac.in/notice/",
-      "addedOn": "2026-12-18",
-      "verified": true,
-      "requirements": {
-        "maxAge": 35,
-        "ageRelax": true
-      }
-    },
-    {
       "id": "nhm-kannur-mo-walkin-2026-12-23",
       "title": "Medical Officer (NHM contract) – walk-in",
       "org": "NHM Kannur (District Health & FW Society, Arogyakeralam)",
@@ -6516,6 +6492,33 @@
       "requirements": {
         "maxAge": 40,
         "ageOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "cmo-etah-nhm-mo-walkin-2026-12-24",
+      "title": "Medical Officer (MBBS) & Lady Medical Officer (NHM contract) – 5 posts, walk-in",
+      "org": "Office of the Chief Medical Officer, Etah (District Health Society, NHM UP)",
+      "category": "mo",
+      "location": "Etah, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 5,
+      "salary": null,
+      "mode": "Walk-in",
+      "lastDate": "2026-12-24",
+      "eventDate": "2026-12-24",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice CMO/NHM/Samvida/2026-27/973 dated 22.12.2026 (Hindi): LMO CHC Aliganj 1, MO U-AAM Aliganj 1, MO UPHC 1, MO SNCU District Women Hospital 2, contract for one financial year. MBBS registered with the UP Medical Council; experience preferred; age not over 65 on the advertisement date; NOC if employed. Walk-in from 11:30 AM on 24.12.2026 at the Collectorate Sabhagar, DM Office, Etah.",
+      "officialUrl": "https://etah.nic.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s30336dcbab05b9d5ad24f4333c7658a0e/uploads/2026/08/17980191125809.pdf",
+      "sourceUrl": "https://www.freejobalert.com/medical-hospital-jobs/",
+      "addedOn": "2026-12-24",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "councils": [
+          "Uttar Pradesh Medical Council"
+        ],
+        "maxAge": 65
       }
     },
     {
@@ -7179,6 +7182,30 @@
       }
     },
     {
+      "id": "cmc-coimbatore-vrdl-prs1-medical-2026-12-23",
+      "title": "Project Research Scientist-I (Medical), State-level VRDL – 1 post",
+      "org": "Coimbatore Medical College & Hospital (Dept. of Microbiology, VRDL)",
+      "category": "other",
+      "location": "Coimbatore, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "posts": 1,
+      "salary": "₹67,000 + HRA",
+      "mode": "Apply offline",
+      "lastDate": "2026-12-30",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt. No. VRDL-CMC-CBE/02/2026, contract for one year under DHR/ICMR VRDL routine and syndromic surveillance. Essential: MBBS (or BDS/B.V.Sc with experience); MD, post-doctoral research and two years' R&D experience are desirable. Send application in the prescribed format by registered/speed post to the Dean, Coimbatore Medical College by 30 Dec 2026 (extended from 23 Dec; paper advertisement of 22 Dec gives 30/12/2026, 5 PM), with an advance copy to cmcvrdl@gmail.com. Max age 35 with relaxation per GoI rules.",
+      "officialUrl": "https://cmccbe.ac.in/notice/",
+      "noticePdf": "https://cmccbe.ac.in/wp-content/uploads/2024/08/CMC-VRDL-Recruitment-Notification-Dec-2026.pdf",
+      "sourceUrl": "https://cmccbe.ac.in/notice/",
+      "addedOn": "2026-12-18",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageRelax": true
+      }
+    },
+    {
       "id": "nitrd-delhi-sr-walkin-2026-12-30",
       "title": "Senior Resident – 9 posts, walk-in (PG, or MBBS + 2 years)",
       "org": "National Institute of TB & Respiratory Diseases (NITRD)",
@@ -7689,6 +7716,35 @@
       }
     },
     {
+      "id": "dhs-jagtial-art-centre-mo-2027-01-01",
+      "title": "Medical Officer, ART Centre GGH Jagtial (contract) – 1 post",
+      "org": "District Health Society, Jagtial (TGSACS)",
+      "category": "mo",
+      "location": "Jagtial, Telangana",
+      "state": "Telangana",
+      "posts": 1,
+      "salary": null,
+      "mode": "Apply offline",
+      "lastDate": "2027-01-01",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notification No. 3294/2026 dated 23.12.2026, one-year contract. MBBS with valid Telangana Medical Council registration and computer knowledge; MD General Medicine, HIV Medicine fellowship or DPH preferred. Age 18–46 as on 01.07.2026 (SC/ST/BC/EWS +5, ex-servicemen +3, PH +10). Submit the form in person at the Medical Superintendent's office, GGH Jagtial, 23.12.2026–01.01.2027 (5 PM) with ₹500 DD (SC/ST/PH exempt); a walk-in interview may be held.",
+      "officialUrl": "https://jagtial.telangana.gov.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s33988c7f88ebcb58c6ce932b957b6f332/uploads/2026/12/17980030398515.pdf",
+      "sourceUrl": "https://www.freejobalert.com/medical-hospital-jobs/",
+      "addedOn": "2026-12-24",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "councils": [
+          "Telangana State Medical Council"
+        ],
+        "maxAge": 46,
+        "ageOn": "2026-07-01",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "aiims-nagpur-prs1-medical-m-lattice-2027-01-02",
       "title": "Project Research Scientist-I (Medical), ICMR M-LATTICE cervical cancer trial (Radiation Oncology) – 1 post",
       "org": "AIIMS Nagpur (Dept. of Radiation Oncology)",
@@ -7879,6 +7935,28 @@
       }
     },
     {
+      "id": "angrau-agri-college-pulivendula-ptmo-walkin-2027-01-04",
+      "title": "Part-time Medical Officer (11-month contract) – 1 post, walk-in",
+      "org": "ANGRAU – Agricultural College, Pulivendula",
+      "category": "mo",
+      "location": "Pulivendula, Andhra Pradesh",
+      "state": "Andhra Pradesh",
+      "posts": 1,
+      "salary": "₹25,000 per month consolidated",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-04",
+      "eventDate": "2027-01-04",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Roc.No.1/AGC-PLVDL/Medical Officer/2026-27 dated 23.12.2026, per aggregator listings (official PDF on angrau.ac.in could not be opened from here). MBBS. Walk-in on 04.01.2027, reporting 10:30 AM, APCARL Building, Agricultural College, Pulivendula. Separate from the November College of Food Science & Technology notice.",
+      "officialUrl": "https://angrau.ac.in",
+      "sourceUrl": "https://www.freejobalert.com/medical-hospital-jobs/",
+      "addedOn": "2026-12-24",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "eventDate"
+      }
+    },
+    {
       "id": "cmo-barabanki-nhm-mo-emo-walkin-2027-01-05",
       "title": "Medical Officer / General Physician / EMO / Lady Medical Officer (MBBS, NHM contract) – 7 posts, walk-in",
       "org": "Office of the Chief Medical Officer, Barabanki (NHM Uttar Pradesh)",
@@ -7900,6 +7978,35 @@
       "requirements": {
         "registration": "any",
         "maxAge": 65
+      }
+    },
+    {
+      "id": "pjmch-dumka-jr-nonacad-walkin-2027-01-05",
+      "title": "Junior Resident (Non-Academic) – 11 posts, walk-in",
+      "org": "Phulo Jhano Medical College Hospital (PJMCH), Dumka",
+      "category": "jr",
+      "location": "Dumka, Jharkhand",
+      "state": "Jharkhand",
+      "posts": 11,
+      "salary": "₹70,000 per month",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-05",
+      "eventDate": "2027-01-05",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Hindi notice: Medicine 3, Surgery 2, Skin & VD 2, Psychiatry 1, Obs & Gynae 1, Dentistry 1 (BDS), Orthopaedics 1 (ST 8, EWS 3; numbers may change). MBBS/BDS with one-year rotating internship, permanent Jharkhand State Medical Council registration, less than 4 years since internship; max age 40 for all categories. One year, extendable to 3; no private practice. Walk-in at 11:00 AM on 05.01.2027, Office of the Superintendent, PJMCH Dumka.",
+      "officialUrl": "https://dumka.nic.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s363538fe6ef330c13a05a3ed7e599d5f7/uploads/2026/12/17980246031073.pdf",
+      "sourceUrl": "https://www.freejobalert.com/medical-hospital-jobs/",
+      "addedOn": "2026-12-24",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "permanent",
+        "councils": [
+          "Jharkhand State Medical Council"
+        ],
+        "maxAge": 40,
+        "ageRelax": false
       }
     },
     {
@@ -8029,6 +8136,29 @@
       }
     },
     {
+      "id": "aiims-bhopal-irdl-prs1-medical-walkin-2027-01-07",
+      "title": "Project Research Scientist-I (Medical), VRDL & IRDL – 1 post, walk-in",
+      "org": "AIIMS Bhopal (Dept. of Microbiology)",
+      "category": "other",
+      "location": "Bhopal, Madhya Pradesh",
+      "state": "Madhya Pradesh",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-07",
+      "eventDate": "2027-01-07",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt AIIMS/BPL/MB/26/E-office: 32233 dated 23.11.2026 (read from an aggregator copy; aiimsbhopal.edu.in not reachable from here). MBBS from an NMC-recognised institute; MD Microbiology desirable; max age 35 on the walk-in date. Report 10:00 AM on 07.01.2027 to the PI, Dept. of Microbiology, Ground Floor, Medical College Building, AIIMS Bhopal.",
+      "officialUrl": "https://www.aiimsbhopal.edu.in/",
+      "sourceUrl": "https://files.govtjobsalert.in/2026/12/IRDL-Project-Staff-Advertisement.pdf",
+      "addedOn": "2026-12-24",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 35
+      }
+    },
+    {
       "id": "renova-nigl-hyderabad-dmo-jan-2027",
       "title": "Duty Medical Officer – 1 post",
       "org": "Renova NIGL Hospital, Banjara Hills",
@@ -8068,6 +8198,32 @@
       "requirements": {
         "registration": "any",
         "maxAge": 65
+      }
+    },
+    {
+      "id": "kuvempu-univ-female-doctor-2027-01-08",
+      "title": "Female Doctor, University Health Centre (1-year contract) – 1 post",
+      "org": "Kuvempu University, Jnana Sahyadri, Shankaraghatta",
+      "category": "mo",
+      "location": "Shankaraghatta, Shivamogga, Karnataka",
+      "state": "Karnataka",
+      "posts": 1,
+      "salary": "₹60,000 per month (MBBS)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-08",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notification KU:MaSaNi-4(13):1900:2026-27:4255 dated 23.12.2026 (Kannada). MBBS (or BAMS at ₹35,000) with Karnataka Medical Council registration certificate; max age 50; selection on degree marks; must stay in university quarters for women's hostel emergencies. Send biodata and testimonials to the Registrar by 08.01.2027. (Official PDF is on plain http, linked as the source.)",
+      "officialUrl": "https://www.kuvempu.ac.in",
+      "sourceUrl": "http://www.kuvempu.ac.in/web_notification/Notifi/notification/Notification%20Doctor.pdf",
+      "addedOn": "2026-12-24",
+      "verified": true,
+      "requirements": {
+        "maxAge": 50,
+        "gender": "female",
+        "councils": [
+          "Karnataka Medical Council"
+        ]
       }
     },
     {
@@ -8134,6 +8290,30 @@
       }
     },
     {
+      "id": "nhm-kendrapada-mo-walkin-2027-01-12",
+      "title": "Medical Officer (MBBS), NHM – UPHC Pattamundai, DEIC & others, walk-in",
+      "org": "Zilla Swasthya Samiti / DPMU NHM, Kendrapada",
+      "category": "mo",
+      "location": "Kendrapada, Odisha",
+      "state": "Odisha",
+      "posts": null,
+      "salary": "₹72,336 per month + PI",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-12",
+      "eventDate": "2027-01-12",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement dated 17.12.2026 (scanned, partly unreadable): Medical Officer UPHC Pattamundai, Medical Officer (MBBS) DEIC 1, Medical Officers MBBS 1, full time, co-terminus with the scheme. Age 21 (as on 30.11.2026) up to 68. Registration 10:30 AM–12:30 PM on 12.01.2027 at the Office of the CDM & PHO, Old DHH, Kendrapada.",
+      "officialUrl": "https://kendrapada.odisha.gov.in",
+      "noticePdf": "https://kendrapada.odisha.gov.in/sites/default/files/2026-12/CDMO%20Tender%20Douments_6696_17122026_0.pdf",
+      "sourceUrl": "https://kendrapada.odisha.gov.in",
+      "addedOn": "2026-12-24",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 68
+      }
+    },
+    {
       "id": "echs-shimla-mo-2027-01-15",
       "title": "Medical Officer – 1 post, ECHS Polyclinic Shimla",
       "org": "ECHS Cell, Station HQ Shimla",
@@ -8153,6 +8333,31 @@
       "addedOn": "2026-12-04",
       "verified": true,
       "requirements": {}
+    },
+    {
+      "id": "csir-neist-jorhat-part-time-doctor-walkin-2027-01-18",
+      "title": "Part-time Doctor, Clinical Centre (contract) – 1 post, walk-in",
+      "org": "CSIR-North East Institute of Science & Technology (CSIR-NEIST), Jorhat",
+      "category": "mo",
+      "location": "Jorhat, Assam",
+      "state": "Assam",
+      "posts": 1,
+      "salary": "₹46,020 per month consolidated (3 hrs/day)",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-18",
+      "eventDate": "2027-01-18",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt 12/2026-REC: six months, extendable. MBBS; PG degree/diploma in Medicine, Paediatrics or Gynaecology with 2 years' experience desirable; upper age 65 as on 23.12.2026; medically fit. Walk-in (tentative date) 18.01.2027 at 11:00 AM, Conference Room, Recruitment Section, CSIR-NEIST.",
+      "officialUrl": "https://www.neist.res.in",
+      "noticePdf": "https://www.neist.res.in/public/storage/documents/1798003598_PTD_Advertisement_English.pdf",
+      "sourceUrl": "https://www.freejobalert.com/medical-hospital-jobs/",
+      "addedOn": "2026-12-24",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 65,
+        "ageOn": "2026-12-23"
+      }
     },
     {
       "id": "upsc-cms-2027",
@@ -8601,20 +8806,20 @@
     },
     {
       "id": "aiims-deoghar-jr-nonacad-rolling-2026-12-15",
-      "title": "Junior Resident (Non-Academic) – 13 posts, walk-in every Tuesday & Friday",
+      "title": "Junior Resident (Non-Academic) – 4 posts, walk-in on Wednesdays",
       "org": "AIIMS Deoghar",
       "category": "jr",
       "location": "Deoghar, Jharkhand",
       "state": "Jharkhand",
-      "posts": 13,
+      "posts": 4,
       "salary": "₹56,100 (Pay Level 10) + NPA + allowances",
       "mode": "Walk-in",
       "lastDate": null,
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Updated notice No. AIIMS/DEO/ACAD.SEC./REGISTRAR/2026-27/957 dated 18.12.2026 (supersedes the 15.12.2026 notice for 24 posts): 13 posts (UR 9, SC 2, EWS 2), six months extendable to a maximum of 18 months. MBBS from a recognised university; internship completion certificate and MCI/State Medical Council registration (FMGE for foreign graduates) in the document checklist; candidates who have completed 18 months of JR are not considered. Walk-in every Tuesday and Friday (subject to seat availability), reporting 11 AM–4 PM, 3rd Floor, Academic Building, Registrar Office, with filled application form and DD fee (UR ₹3,000; OBC/EWS ₹1,000; SC/ST/PwD/women exempt). Age up to 33 on the interview date (SC/ST +5, OBC +3), as in the 15.12.2026 notice.",
+      "eligibilityNote": "Updated notice No. AIIMS/DEO/ACAD.SEC./REGISTRAR/2026-27/1065 dated 23.12.2026 (supersedes the 18.12.2026 notice for 13 posts): 4 posts (UR 3, SC 1; 5% PwD horizontal), six months extendable to a maximum of 18 months. MBBS from a recognised university; internship completion and State Medical Council/NMC registration in the document checklist; candidates who have completed 18 months of JR are not considered. Walk-in on Wednesdays, likely every week subject to seat availability (exact dates on the website), reporting 11 AM–4 PM, 3rd Floor, Academic Building, Registrar Office, with DD fee (UR ₹3,000; OBC/EWS ₹1,000; SC/ST/PwD/women exempt). Age up to 33 on the interview date (SC/ST +5, OBC +3).",
       "officialUrl": "https://www.aiimsdeoghar.edu.in",
-      "noticePdf": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/jr_updated_notice_18122026022742740.pdf",
+      "noticePdf": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/updated_notice_jr_nonacademic_23122026_23122026094029684.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/aiims-deoghar-junior-resident-non-academic-recruitment-2026-3091954",
       "addedOn": "2026-12-16",
       "verified": true,
@@ -8649,5 +8854,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T06:12:37.413Z"
+  "updatedAt": "2026-12-24T01:51:48.489Z"
 }
