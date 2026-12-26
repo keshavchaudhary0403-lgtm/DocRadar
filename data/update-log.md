@@ -1,5 +1,10 @@
 # DocRadar update log
 
+## 2026-12-26 (catch-up)
+- New: 0 · Updated: 0
+- Sources: rescanned 240 failed from the morning · ok 199 · still failing 41: natboard.edu.in, careers.ntpc.co.in, powergrid.in, iocl.com, rpf.indianrailways.gov.in, vizagport.com, mormugaoport.gov.in, iitgn.ac.in, nirth.res.in, nitsikkim.ac.in, aiimspatna.edu.in, state.bihar.gov.in, jharkhand.gov.in, medicaleducation.rajasthan.gov.in, rajswasthya.nic.in, nhm.rajasthan.gov.in, health.sikkim.gov.in, nhm.up.gov.in, dgmhup.gov.in, spsnellore.ap.gov.in, gitam.edu, gmcrajamahendravaram.ap.gov.in, gmersgodhra.com, pgimsrohtak.ac.in, rpgmc.ac.in, ajims.edu.in, jnmc.edu, gmcmiraj.edu.in, gmchsng.odisha.gov.in, kims.kiit.ac.in, srmmch.odisha.gov.in, pacificmedical.ac.in, gmcvikarabad.ac.in, llrmmedicalcollege.nic.in, asmcayodhya.ac.in, jalpaigurimedicalcollege.com, fortishealthcare.com, in.indeed.com, sjmch.odisha.gov.in, thanecity.gov.in, gmcr.jk.gov.in
+- Notes: Every digest section reviewed. Open MBBS-level notices found were already listed (CRPF GDMO, DVC MO, NITRD MO/SR, NHM MP Swasti Police Hospital MO, Howrah ART MO under NACP, CMHO Bijapur MO, AIIMS Bathinda/Bhubaneswar and RML PRS-I posts, GMC Bhopal JR, GMERS Vadnagar). Skipped after reading the notice: BPCL Kochi Refinery contract MO (advert from May 2023), Ramgarh Cantonment GDMO (walk-in was 12 Nov), GMERS Valsad 29 Dec (SR posts only), Assam SACS MO/SMO ART/OST (walk-ins 10–19 Nov, already listed), AMCH Dibrugarh MO page (May 2026), Goa DHS contract adverts (interviews in Oct), RMLIMS Non-PG JR (walk-in was 25 Mar), DME Assam notice (Food Safety Officer interview), AGMC Agartala JR (walk-in was 17 Dec). Not verifiable: Gujarat Health 11-month advert of 16 Dec (the link still returns HTML, not a PDF).
+
 ## 2026-12-26
 - New: 3
   - ESIC – Insurance Medical Officer Grade-II, 871 posts, only for CMSE-2025 candidates on UPSC Pratibha Setu, by 1 Feb 2027 by Speed Post (All India; unverified: esic.gov.in resets connections, details from aggregators that agree)
