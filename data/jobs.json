@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -6994,7 +6994,8 @@
       "requirements": {
         "registration": "permanent",
         "maxAge": 40
-      }
+      },
+      "noticePdf": "https://gmcazamgarh.com/2026/221226.pdf"
     },
     {
       "id": "wockhardt-mumbai-casualty-mo-dec-2026",
@@ -8678,6 +8679,75 @@
       }
     },
     {
+      "id": "ims-sum-brahmapur-rmo-jan-2027",
+      "title": "Resident Medical Officer",
+      "org": "IMS and SUM Hospital, Brahmapur",
+      "category": "private",
+      "location": "Berhampur, Odisha",
+      "state": "Odisha",
+      "posts": null,
+      "salary": null,
+      "mode": "Apply online",
+      "lastDate": "2027-01-23",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS or equivalent with valid medical council registration; prior experience preferred but not required. Apply through the hospital’s LinkedIn job post. The last date is the job board’s listing expiry, not a date from the employer.",
+      "officialUrl": "https://www.linkedin.com/jobs/view/4503832723/",
+      "sourceUrl": "https://meditechnika.org/resident-medical-officer-job-ims-sum-hospital-brahmapur/",
+      "addedOn": "2026-12-26",
+      "verified": false,
+      "requirements": {
+        "registration": "any"
+      }
+    },
+    {
+      "id": "adwaita-cancer-hospital-surat-rmo-jan-2027",
+      "title": "Resident Medical Officer (full-time, rotational shifts)",
+      "org": "Adwaita Cancer Hospital, ICU & Research Center",
+      "category": "private",
+      "location": "Surat, Gujarat",
+      "state": "Gujarat",
+      "posts": null,
+      "salary": null,
+      "mode": "Apply online",
+      "lastDate": "2027-01-24",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS or equivalent with valid medical council registration; rotational shifts including nights, weekends and holidays. ICU or oncology experience is an advantage, not a requirement. Apply through the LinkedIn job post. The last date is the job board’s listing expiry.",
+      "officialUrl": "https://www.linkedin.com/jobs/view/4502839245/",
+      "sourceUrl": "https://meditechnika.org/resident-medical-officer-job-adwaita-cancer-hospital-surat/",
+      "addedOn": "2026-12-26",
+      "verified": false,
+      "requirements": {
+        "registration": "any"
+      }
+    },
+    {
+      "id": "esic-imo-gr2-cmse2025-871-2027-02-01",
+      "title": "Insurance Medical Officer Grade-II – 871 posts (only CMSE-2025 candidates on UPSC Pratibha Setu)",
+      "org": "Employees’ State Insurance Corporation (ESIC)",
+      "category": "mo",
+      "location": "ESIC hospitals & dispensaries, All India (apply to ESIC HQ, New Delhi)",
+      "state": "All India",
+      "posts": 871,
+      "salary": "Level 10 (₹56,100–1,77,500) + NPA, DA, HRA, TA",
+      "mode": "Apply offline",
+      "lastDate": "2027-02-01",
+      "eventDate": null,
+      "eligibility": "intern-ok",
+      "eligibilityNote": "Advertisement dated 3 Dec 2026. Only candidates whose CMSE-2025 details are on UPSC’s Pratibha Setu portal as on 1 Feb 2027 may apply; selection on CMSE-2025 marks plus document verification. Internship must be completed before appointment. Age not over 35 on 01.08.2025, usual relaxations. Signed application by Speed Post to the Joint Director (Recruitment), ESIC, Panchdeep Bhawan, CIG Marg, New Delhi-110002, to arrive by 1 Feb 2027 (8 Feb 2027 for notified remote areas). Split: UR 438, OBC 143, SC 129, ST 87, EWS 74 (82 PwBD within). Details from aggregators; the official PDF on esic.gov.in could not be opened.",
+      "officialUrl": "https://www.esic.gov.in/recruitments",
+      "sourceUrl": "https://www.freejobalert.com/articles/esic-insurance-medical-officer-grade-ii-recruitment-2027-3088625",
+      "addedOn": "2026-12-26",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "maxAge": 35,
+        "ageOn": "2025-08-01",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "upsc-cms-2027",
       "title": "UPSC Combined Medical Services (CMS) 2027 – notification",
       "org": "UPSC",
@@ -9172,5 +9242,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T07:08:39.072Z"
+  "updatedAt": "2026-12-26T01:46:58.520Z"
 }
