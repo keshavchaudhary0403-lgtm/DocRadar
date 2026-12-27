@@ -229,6 +229,12 @@ kbd{font-family:"Geist Mono",monospace;font-size:11px;padding:2px 7px;border-rad
 .save[aria-pressed=true] .ic{fill:currentColor;animation:pop .4s var(--ease)}
 @keyframes pop{40%{transform:scale(1.35)}}
 
+/* Day headings: openings grouped by the date they were added */
+.day{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin:24px 0 10px}
+.sec + .day{margin-top:4px}
+.day h3{margin:0;font-size:14.5px;font-weight:650;letter-spacing:-.01em}
+.day span{font-size:13px;color:var(--muted)}
+
 /* Skeleton */
 .sk{height:178px;border-radius:var(--r);background:linear-gradient(90deg,var(--bg-2) 25%,var(--line) 50%,var(--bg-2) 75%);background-size:200% 100%;animation:shimmer 1.3s infinite}
 @keyframes shimmer{to{background-position:-200% 0}}
@@ -753,6 +759,24 @@ const tone = d => d === null ? "var(--faint)" : d <= 3 ? "var(--red)" : d <= 7 ?
 const byDeadline = (a, b) => (a.lastDate ?? "9999").localeCompare(b.lastDate ?? "9999");
 const byLatest = (a, b) => (b.addedOn || "").localeCompare(a.addedOn || "") || byDeadline(a, b);
 
+/* ---------- Grouping by the day an opening was added ---------- */
+const OLD_DAYS = 14;   // days older than this share one "Added earlier" group
+const dayKey = j => j.addedOn && days(j.addedOn) >= -OLD_DAYS ? j.addedOn : "earlier";
+function addedText(date){
+  const d = days(date);
+  return d >= 0 ? "Added today" : d === -1 ? "Added yesterday" : `Added ${fmt(date, {day:"numeric", month:"short", ...(date.slice(0, 4) !== isoToday().slice(0, 4) && { year:"numeric" })})}`;
+}
+function byDayHTML(list){
+  const groups = new Map();
+  list.forEach(j => { const k = dayKey(j); groups.has(k) ? groups.get(k).push(j) : groups.set(k, [j]); });
+  let i = 0;
+  return [...groups].map(([k, js]) => {
+    const old = k === "earlier";
+    const label = old ? "Added earlier" : `${addedText(k)} · ${fmt(k, days(k) >= -1 ? {weekday:"short", day:"numeric", month:"short"} : {weekday:"short"})}`;
+    return `<div class="day"><h3>${label}</h3><span>${js.length} opening${js.length === 1 ? "" : "s"}</span></div><div class="grid">${js.map(j => card(j, i++, old)).join("")}</div>`;
+  }).join("");
+}
+
 /* ---------- Personal eligibility ---------- */
 const RELAX = { UR:0, EWS:0, OBC:3, SC:5, ST:5 };
 const P = () => state.profile;
@@ -853,7 +877,7 @@ function placeLabel(j){
   if (!st || st === "All India" || same(city, st)) return city || st;
   return `${city}, ${SHORT[st] || st}`;
 }
-function card(j, i){
+function card(j, i, showAdded = true){   // the date is left off where a day heading already says it
   const c = CAT[j.category] || CAT.other, d = days(j.lastDate);
   const saved = !!state.saved[j.id], applied = !!state.applied[j.id];
   return `<article class="card ${applied ? "applied" : ""} ${d !== null && d <= 3 ? "urgent" : ""}" style="--c:${c.c};--i:${i}" data-open="${esc(j.id)}" tabindex="0" role="button" aria-label="${esc(j.title)}">
@@ -863,6 +887,7 @@ function card(j, i){
       ${ring(d)}
     </div>
     <div class="facts">
+      ${showAdded && j.addedOn ? `<span class="fact">${ic("cal")}<span>${addedText(j.addedOn)}</span></span>` : ""}
       ${j.posts ? `<span class="fact">${ic("users")}<span>${j.posts} posts</span></span>` : ""}
       ${j.salary ? `<span class="fact">${ic("wallet")}<span>${esc(j.salary.split("+")[0].trim())}</span></span>` : ""}
     </div>
@@ -1048,7 +1073,7 @@ function resultsHTML(){
   const closed = JOBS.filter(j => !isOpen(j)).filter(inArea).sort((a, b) => b.lastDate.localeCompare(a.lastDate));
   const title = state.quick === "soon" ? "Closing this week" : state.quick === "new" ? "Fresh in the last 48 hours" : state.cat !== "all" ? CAT[state.cat].label : "All openings";
   return `<div class="sec"><h2>${title}</h2><div class="sec-r"><span>${list.length} result${list.length === 1 ? "" : "s"}${state.region === "mine" ? " in My locations" : ""}</span><div class="seg" role="group" aria-label="Sort by">${[["latest","Latest"], ["deadline","Deadline"]].map(([k, l]) => `<button data-sort="${k}" aria-pressed="${state.sort === k}">${l}</button>`).join("")}</div></div></div>
-    ${list.length ? `<div class="grid">${list.map(card).join("")}</div>`
+    ${list.length ? (state.sort === "latest" ? byDayHTML(list) : `<div class="grid">${list.map((j, i) => card(j, i)).join("")}</div>`)
       : `<div class="empty">${ic("radar")}<b>Nothing on the radar here yet</b>${state.region === "mine" ? `No openings in your locations right now. <button class="link" data-region="all">Show Anywhere</button> or <button class="link" data-goto-pf="states">add more cities</button>.` : "Try a different filter. New openings land every morning."}</div>`}
     ${closed.length ? `<details class="closed"><summary>${ic("archive")}Recently closed · ${closed.length}${ic("chev")}</summary>
       ${closed.map(j => mini(j, "closed " + fmt(j.lastDate, {day:"numeric", month:"short"}))).join("")}</details>` : ""}`;
@@ -1094,7 +1119,7 @@ function viewSaved(){
     <div class="stats">${Object.entries(F).map(([k, [l, i, t, arr]]) =>
       `<button class="stat" data-sv="${k}" aria-pressed="${savedFilter === k}" style="--tone:${t}"><span class="lbl">${ic(i)}${l}</span><div class="num">${arr.length}</div></button>`).join("")}</div>
     <div class="sec"><h2>${title}</h2><span>${list.length} open · sorted by deadline</span></div>
-    ${list.length ? `<div class="grid">${list.map(card).join("")}</div>`
+    ${list.length ? `<div class="grid">${list.map((j, i) => card(j, i)).join("")}</div>`
       : `<div class="empty">${ic(F[savedFilter][1])}<b>Nothing here right now</b>${savedFilter === "applied" ? "Open a saved opening and tap Mark applied once you've applied." : savedFilter === "soon" ? "None of your saved openings close in the next 7 days." : "Tap the star on any opening to keep it here."}</div>`}
     ${closed.length ? `<details class="closed"><summary>${ic("archive")}Closed · ${closed.length}${ic("chev")}</summary>
       ${closed.map(j => mini(j, (state.applied[j.id] ? "applied · " : "") + "closed " + fmt(j.lastDate, {day:"numeric", month:"short"}))).join("")}</details>` : ""}`;
@@ -1320,6 +1345,7 @@ function openSheet(id, focus){
       ${j.mode ? (j.officialUrl ? `<a class="tap" href="${esc(j.officialUrl)}" target="_blank" rel="noopener"><dt>${ic("bolt")}How to apply</dt><dd>${esc(j.mode)}</dd><span class="hint">${ic("external")}Official site</span></a>` : `<div><dt>${ic("bolt")}How to apply</dt><dd>${esc(j.mode)}</dd></div>`) : ""}
       ${j.salary ? `<div class="pay"><dt>${ic("wallet")}Pay</dt><dd>${esc(j.salary)}</dd></div>` : ""}
       ${j.eventDate && j.eventDate !== j.lastDate ? `<button type="button" class="tap" data-ics="${esc(j.id)}" data-when="event"><dt>${ic("cal")}${j.category === "exam" ? "Exam date" : "Interview"}</dt><dd>${fmt(j.eventDate, {weekday:"short", day:"numeric", month:"long", year:"numeric"})}</dd><span class="hint">${ic("calplus")}Add to calendar</span></button>` : ""}
+      ${j.addedOn ? `<div><dt>${ic("cal")}Added on DocRadar</dt><dd>${fmt(j.addedOn, {weekday:"short", day:"numeric", month:"long", year:"numeric"})}</dd></div>` : ""}
     </dl>
     ${eligBlock(j, ok)}
     ${j.verified ? "" : `<div class="callout" style="--tone:var(--muted);--tone-soft:var(--bg-2)">${ic("info")}<div>Found by automated search and not yet checked against the official notice. Confirm before applying.</div></div>`}
