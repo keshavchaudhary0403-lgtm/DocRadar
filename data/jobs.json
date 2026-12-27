@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -7733,6 +7733,32 @@
       }
     },
     {
+      "id": "gmc-srinagar-mo-aab-137-2026-12-31",
+      "title": "Medical Officer (Academic Arrangement Basis) – 137 posts",
+      "org": "Government Medical College & Associated Hospitals, Srinagar",
+      "category": "mo",
+      "location": "Srinagar, Jammu and Kashmir",
+      "state": "Jammu and Kashmir",
+      "posts": 137,
+      "salary": "Consolidated pay equal to the minimum of the MO scale (Pay Level-9) + DA",
+      "mode": "Apply online",
+      "lastDate": "2026-12-31",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt Notification No. 02-AH of 2026 (14 Dec 2026), only for candidates of the UT of Jammu & Kashmir (domicile certificate). MBBS with CRMI completed and permanent registration with J&K Medical Council (or another council plus J&K Medical Council authorisation); provisionally registered candidates are not eligible. Apply online on gmcs.ac.in until 31 Dec 2026, 4:30 PM; fee ₹1,000. Selection by MCQ written test (40% benchmark); engagement for 1 year, extendable up to 6 years; max age 50.",
+      "officialUrl": "https://www.gmcs.ac.in/default.aspx",
+      "noticePdf": "https://www.gmcs.ac.in/Photos/12-14-2608-22-30-GMC-Advertisement%20of%20Medical%20Officer%20posts%20on%20AAB%20in%20GMC%20Srinagar%202026-compressed.pdf",
+      "sourceUrl": "https://jkadworld.com/jammu-kashmir-jobs/190-posts-gmc-srinagar-recruitment-2026/",
+      "addedOn": "2026-12-27",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "permanent",
+        "maxAge": 50,
+        "ageOn": "2026-12-31"
+      }
+    },
+    {
       "id": "cmo-muzaffarnagar-nhm-mo-emo-2027-01-01",
       "title": "Medical Officer / Emergency Medical Officer (NHM contract) – 11 posts",
       "org": "Office of the Chief Medical Officer, Muzaffarnagar (NHM Uttar Pradesh)",
@@ -8328,6 +8354,29 @@
       }
     },
     {
+      "id": "andhra-university-health-centre-mo-walkin-2027-01-06",
+      "title": "Medical Officer, University Health Centre (temporary, 11 months) – 2 posts, walk-in",
+      "org": "Andhra University – Health Centre",
+      "category": "mo",
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "state": "Andhra Pradesh",
+      "posts": 2,
+      "salary": "₹40,000/month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-06",
+      "eventDate": "2027-01-06",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with valid Medical Council registration; experience in hospitals or health centres preferred. Walk-in from 10:30 AM at the Health Centre, Andhra University, with the filled application form, original certificates, a set of self-attested copies, registration certificate, Aadhaar and two photos. 11-month term with shift and night duty. Details from an aggregator; the official notice could not be opened.",
+      "officialUrl": "https://andhrauniversity.edu.in/",
+      "sourceUrl": "https://www.freejobalert.com/articles/andhra-university-recruitment-2026-medical-officer-radiographer-3094346",
+      "addedOn": "2026-12-27",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any"
+      }
+    },
+    {
       "id": "aiims-bhopal-irdl-prs1-medical-walkin-2027-01-07",
       "title": "Project Research Scientist-I (Medical), VRDL & IRDL – 1 post, walk-in",
       "org": "AIIMS Bhopal (Dept. of Microbiology)",
@@ -8627,6 +8676,30 @@
       "addedOn": "2026-12-04",
       "verified": true,
       "requirements": {}
+    },
+    {
+      "id": "nit-goa-medical-officer-2027-01-15",
+      "title": "Medical Officer (temporary, 6 months) – 1 post",
+      "org": "National Institute of Technology Goa",
+      "category": "mo",
+      "location": "Cuncolim, Goa",
+      "state": "Goa",
+      "posts": 1,
+      "salary": "₹60,000/month (consolidated)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt. NITGOA/Admin/2026/OW/66 dated 26 Dec 2026. MBBS registered with a State Medical Council or the Indian Medical Register and at least 1 year of work experience as a medical practitioner; MD (General Medicine) desirable; age limit 60. Temporary for 6 months, extendable by 6 months. Apply through the Google Form with the application and documents as one PDF; interview details are sent by email.",
+      "officialUrl": "https://www.nitgoa.ac.in/recruitment.html",
+      "noticePdf": "https://nitgoa.ac.in/uploads/Advt-MedicalOfficer-26dec2026.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/nit-goa-medical-officer-recruitment-2026-3094352",
+      "addedOn": "2026-12-27",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 60
+      }
     },
     {
       "id": "csir-neist-jorhat-part-time-doctor-walkin-2027-01-18",
@@ -9242,5 +9315,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T13:43:38.370Z"
+  "updatedAt": "2026-12-27T01:54:21.097Z"
 }

@@ -6424,6 +6424,38 @@
       "state": "Odisha",
       "priority": 2,
       "why": "Odisha-focused aggregator that lists NHM/CDMPHO medical officer walk-ins and DMET junior resident notices"
+    },
+    {
+      "name": "Government Medical College Srinagar",
+      "url": "https://www.gmcs.ac.in/default.aspx",
+      "group": "Medical colleges",
+      "state": "Jammu and Kashmir",
+      "priority": 2,
+      "why": "Posts MO (AAB), JR and SR adverts; ran a 137-post MO drive in Dec 2026"
+    },
+    {
+      "name": "Atal Medical & Research University, HP",
+      "url": "https://amruhp.ac.in/",
+      "group": "State Govt",
+      "state": "Himachal Pradesh",
+      "priority": 2,
+      "why": "Runs central SR/tutor/MO selections for all HP govt medical colleges"
+    },
+    {
+      "name": "NHM Chandigarh",
+      "url": "https://nrhmchd.gov.in/",
+      "group": "State Govt",
+      "state": "Chandigarh",
+      "priority": 2,
+      "why": "Regular MO/GDMO walk-ins"
+    },
+    {
+      "name": "Dept of Health & Family Welfare, Punjab",
+      "url": "https://health.punjab.gov.in/",
+      "group": "State Govt",
+      "state": "Punjab",
+      "priority": 2,
+      "why": "Posts Aam Aadmi Clinic MO empanelment walk-ins"
     }
   ]
 }

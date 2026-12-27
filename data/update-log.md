@@ -1,5 +1,18 @@
 # DocRadar update log
 
+## 2026-12-27
+- New: 3
+  - GMC Srinagar – Medical Officer (Academic Arrangement Basis), 137 posts, J&K domicile, apply online by 31 Dec, 4:30 PM (Jammu and Kashmir; official PDF, scanned, read by OCR)
+  - NIT Goa – Medical Officer (temporary, 6 months), 1 post, MBBS + 1 year, by 15 Jan 2027 (Goa; official PDF)
+  - Andhra University Health Centre – Medical Officer, 2 posts, walk-in 6 Jan 2027 (Andhra Pradesh; unverified: andhrauniversity.edu.in resets connections, details from FreeJobAlert)
+- Updated: 0. Checked, no change: NEET-PG 2027 (no bulletin), INI-CET July 2027 (exam 22 May 2027), UPSC CMS 2027 (calendar dates stand), NExT (deferred), AFMS/Navy/IAF (no new 2027 entry), NHM Uttarakhand MO (no January extension yet), AIIMS Delhi JR Jan 2027 (signed S3 PDF link only, not used), DHFWS Rohtak ART MO, BPS Khanpur JR, NFL Bathinda, ECHS Shimla, OUAT Bhawanipatna (still unverified), GIPMER JR, CIMS Chhindwara, GMERS Morbi/Vadnagar, BJMC VRDL, Howrah ART MO, ICMR-CHAMP.
+- State group covered: Sunday – Punjab, Haryana, Himachal Pradesh, Jammu and Kashmir, Ladakh, Chandigarh (all 3 queries per state incl. NHM for Ladakh/Chandigarh, January 2027 variants, "doctor vacancy" reruns for Punjab, Haryana, J&K). Produced GMC Srinagar MO 137. Nothing else open: AMRU HP ~529 SR/Tutor (PG), GMC Kathua/Srinagar faculty, AIIMS Bilaspur SR, HPPSC MO 228 and BFUHS MO 630 closed, GMCH-32 closed, Ladakh only appointment orders; HP's announced 300 MO posts not yet notified.
+- Listing tables: rows read about 351 (FreeJobAlert 252 on one page, dated rows 16 Jul–26 Dec; GovtJobsAlert 89 links; SahiSarkariJobs 6; CentralStateJobs 4 doctor rows; MySarkariNaukri blocked by a Cloudflare challenge, site: searches returned only category pages; Medical Dialogues stale, newest Nov 2025) · FreeJobAlert MBBS-eligible open rows about 53: already listed 48 · added 2 (NIT Goa, Andhra University) · skipped about 30: AIIMS Bathinda JR 10 + SR 28 (advt 2548 of 26 Dec; aggregators give walk-in 26 Dec and also "30 Dec"; official PDF unreachable, earlier date used, so not added), BJRMH Delhi SR 5 (30 Dec) and other Delhi SR walk-ins with an MBBS + 2 years fallback (LBSH, ANH, Burari, SRHC, MCD Kasturba/Mata Gujri SR, Lok Nayak, GGSGH; SR posts, not listed, as on earlier days), TESIS Tripura IMO (only for applicants under the 3 Dec EOI), BSLC Birmitrapur (MBBS + 5 years), AIAHL/DTC/port/SAI/ICAR CMO-SMO posts (long experience or deputation), GSVM Senior MO ART, ICMR-NIRDH consultant, MRU research posts (PG or long R&D), PGICH Noida physician (MD/DNB), DHS Vellore/Thiruvarur/Ranipet/NHM Sindhudurg/ZP Amravati (AYUSH only). Reconciliation: FreeJobAlert table re-read at the end; no rows after 26 Dec; every MBBS-eligible open row is listed or skipped above; 0 missing.
+- Searches run: about 126 (2a 1–18 + January variants and extended reruns: 32; 2a 19–37 + exam/defence checks: 40; 2b: 37; tables: 7; section 7 and verification: 10) · Sources: scanned 803 of 803 · ok 561 · failed 242 (847 s) · digest reviewed in full in four ranges by subagents; failed sources retried once with curl; loaded on retry: coalindia.in, powergrid.in, bharatpetroleum.in, iocl.com, mahanadicoal.in, nmdc.co.in, iimk.ac.in, niih.org.in, aiimspatna.edu.in (via api.aiimspatna.edu.in JSON), GMERS Valsad/Vadnagar, TGPSC, GMC Chandrapur/Gadchiroli, nhm.up.gov.in, hr.wbhealth.gov.in, sknmcgh.org, sarkariresult.com (nothing new open) · failed and still not covered (~220, listed in data/scan-failed.json for the catch-up): natboard.edu.in, esic.gov.in, rectt.bsf.gov.in, join.afms.gov.in, joinindiannavy.gov.in, CAPF sites, indianrailways.gov.in and all zonal sites, all *.cantt.gov.in boards, careers.ntpc.co.in, careers.bhel.in, npcil, cpcl, nlcindia, dvc, cghs, ncdc, nitrd, ports, AIIMS Guwahati/Rajkot/Bhopal/Bhubaneswar/Bathinda/Jodhpur/Bibinagar, RML Hospital, most state PSCs and state health/NHM portals, all 14 Assam medical colleges, all *.odisha.gov.in medical colleges, Rajasthan, TN, Telangana, AP, WB, UP DGMH/DGME, Haryana DMER/PGIMS Rohtak, rpgmc, SKIMS, jnmc.edu, rcctvm, gmcbhopal, bavmcpune, kgmc, fortishealthcare.com, in.indeed.com, thanecity, pcmcindia, gmcr.jk.gov.in (DNS failure).
+- Sources added (4, after the scan): GMC Srinagar (gmcs.ac.in/default.aspx), Atal Medical & Research University HP (amruhp.ac.in), NHM Chandigarh (nrhmchd.gov.in), Dept of Health & FW Punjab (health.punjab.gov.in).
+- Section 7: no open defence listing (no 2027 AFMS/Navy/IAF entry announced). States with nothing open or closing within 3 days (Arunachal Pradesh, Bihar, Manipur, Mizoram, Nagaland, Tripura, Tamil Nadu, Andaman and Nicobar Islands, Chandigarh, DNH&DD, Ladakh) searched again: only closed notices (BCECE JR, IGIMS JR, HBCH&RC Muzaffarpur MO 21 Dec, Mizoram PSC Jr Grade MHS closed May/Jun, Arunachal DHS MO, NIT Agartala, ANIIMS LMO, DHS Chengalpattu 19 Dec).
+- Notes: For the catch-up run: AIIMS Bathinda advt 2548 PDF https://aiimsbathinda.edu.in/images/Reqruitment/20261226124754.pdf (add the 10 JR posts if the walk-in is 30 Dec); SABVGMC Chhainsa posted a JR advertisement scan on 26 Dec (Cloudflare challenge, unread); Andhra University MO notice PDF (to verify the new listing); Punjab Aam Aadmi Clinic MO empanelment walk-ins (health.punjab.gov.in reset); Yenepoya YHC Natekal MO PDF (Cloudflare). Skipped: Raana Clinic Ulundurpet female duty doctor (Docthub post only, no closing date or clinic page), IISER Berhampur part-time (specialists), IPGMER PRS-II (MD), MMC Chennai VRDL PRS-I (4 years' R&D), GMERS Valsad/Junagadh 29 Dec (SR only), Budaun CMO MO (closed 27 Nov), Birbhum GDMO (document verification). ajims.edu.in careers page still 404; gmcmiraj.edu.in still broken; gmcr.jk.gov.in DNS failure (no new URLs found).
+
 ## 2026-12-26 (catch-up)
 - New: 0 · Updated: 0
 - Sources: rescanned 240 failed from the morning · ok 199 · still failing 41: natboard.edu.in, careers.ntpc.co.in, powergrid.in, iocl.com, rpf.indianrailways.gov.in, vizagport.com, mormugaoport.gov.in, iitgn.ac.in, nirth.res.in, nitsikkim.ac.in, aiimspatna.edu.in, state.bihar.gov.in, jharkhand.gov.in, medicaleducation.rajasthan.gov.in, rajswasthya.nic.in, nhm.rajasthan.gov.in, health.sikkim.gov.in, nhm.up.gov.in, dgmhup.gov.in, spsnellore.ap.gov.in, gitam.edu, gmcrajamahendravaram.ap.gov.in, gmersgodhra.com, pgimsrohtak.ac.in, rpgmc.ac.in, ajims.edu.in, jnmc.edu, gmcmiraj.edu.in, gmchsng.odisha.gov.in, kims.kiit.ac.in, srmmch.odisha.gov.in, pacificmedical.ac.in, gmcvikarabad.ac.in, llrmmedicalcollege.nic.in, asmcayodhya.ac.in, jalpaigurimedicalcollege.com, fortishealthcare.com, in.indeed.com, sjmch.odisha.gov.in, thanecity.gov.in, gmcr.jk.gov.in
@@ -789,66 +802,3 @@
   - Not MBBS-level: ISRO HSFC Medical Officer-SD needs MD/DNB (deadline extended to 22 Nov).
   - IPGMER house staff is for own alumni only.
   - GAIL Usar MO (needs an industrial-health diploma or 3 years' experience) has no publication date, so it is left out until a date is confirmed.
-
-## 2026-11-13 (run 4, full scan)
-- New: 13. SAIL CFP GDMO walk-in (Maharashtra), Jamnagar MC MO Class-2 5 posts (Gujarat), Sainik School Tilaiya MO (Jharkhand), NITRD MO 2 posts (Delhi, unverified), UCMS MRU Research Scientist-I (Delhi), GSVM Kanpur MRU Research Scientist-I (Uttar Pradesh), AIIMS Delhi Radiation Oncology PRS-I Medical (Delhi, closes today), AIIMS Mangalagiri Tutor/Demonstrator 2 posts (Andhra Pradesh), ECHS INS Angre Mumbai MO (Maharashtra), ECHS Barnala MO 2 posts (Punjab), and rolling non-PG JR walk-ins at ASMC Lalitpur, MPT Medical College Siddharthnagar and GMC Badaun (Uttar Pradesh).
-- Updated: 3. DMFT Chatra and DMFT Dhanbad are now verified with their official PDFs. ECHS Leh is verified from its official PDF, with ₹95,000 pay, 5 years' post-internship experience and an interview in the third week of December.
-- State group covered: Friday (West Bengal, Assam, Sikkim, Meghalaya, Andaman and Nicobar Islands), with all 14 rotation queries plus extended reruns. Nothing new; the open WB district notices are AYUSH, nursing or pharmacist only.
-- Listing tables:
-  - FreeJobAlert medical table: 221 rows read (all open rows, back to Oct and earlier). About 30 already listed, 6 added, the rest skipped (SR/faculty/PG-only, AYUSH/BDS/nursing, non-medical).
-  - MySarkariNaukri: 220 rows read, 3 candidates.
-  - GovtJobsAlert: 108 rows read, 1 candidate.
-  - SahiSarkariJobs: 7 rows read, 0 new.
-  - CentralStateJobs: about 82 rows read, 3 candidates.
-  - Medical Dialogues jobs: 24 rows, all stale (latest Feb 2026).
-  - Reconciliation, every open MBBS row in the FJA table is either listed or skipped. Skips and reasons:
-    - IIM Mumbai MO (needs 5 years' experience, closes today)
-    - GMC Haldwani Scientist-B (qualification not stated in the notice)
-    - BCECEB SR/Tutor 575 (appears PG-oriented, unclear)
-    - ESIC Delhi SR-against-GDMO (PG preferred / MBBS with 2 years, notice not reachable)
-    - ESIC Korba, Chennai and Ludhiana SR (PG)
-    - NIEPMD (per-visit doctor)
-    - Jhargram, Rampurhat, Purulia, Birbhum, Tirunelveli MO posts (AYUSH)
-    - PGIMER MO (MHA/MPH)
-    - IPGMER-SSKM house staff (own alumni only, closes today)
-    - ECHS Meerut (BAMS)
-    - RIMS JR (BDS)
-    - Visva-Bharati radiologist (MD)
-    - Chennai Port Sr Dy CMO (senior)
-- Searches run: about 125 web searches, plus about 300 page/PDF fetches via curl.
-- Sources: scanned 779 of 779 · ok 533 · failed 246.
-  - Every section of the digest was reviewed by index range.
-  - On retry, 23 failed sources loaded (powergrid, nclcil, nmdc, hindustancopper, bharatpetroleum, niih, cochinport, coalindia, iocl, TGPSC, GMERS Vadnagar/Valsad, Sumandeep, RPGMC Tanda, GMC Chandrapur/Gadchiroli, NIT Nagaland/Jalandhar, BBAU, AIIMS Patna, LHMC, sknmcgh, sarkariresult).
-  - Central/PSU/defence failures were covered by site:/topic searches: NTPC, BHEL, BEL, MCL, NALCO, NLC, NPCIL, CPCL, RCF, CGHS, BMHRC, ITBP, CISF, Assam Rifles, BSF, railway CMP, cantonment boards, AIIMS Guwahati/Rajkot/Jodhpur/Bibinagar/Patna, JIPMER, GMCH Chandigarh, RML, AMU, ESIC. Nothing new and open.
-  - Failed and still not covered: about 150 state-government and medical-college hosts that reset the connection from the cloud. These include most *.gov.in / *.nic.in state portals (Rajasthan, Tripura, Telangana, TN, UP DGMH/DGME/UPPSC, WB health/HR/PSC, AP DME, Haryana DMER, Gujarat, Karnataka, MP, Odisha, Punjab, Bihar, Assam NHM/PSC), all 14 Assam medical colleges, the Odisha medical colleges (SCB, MKCG, VSS etc.), RCC Trivandrum, SCTIMST, AFMC, ESIC Andheri, AIIMS Bhopal/Jodhpur/Rajkot/Bibinagar/Guwahati, and the zonal railway and cantonment sites. Plus 403s: natboard, careers.ntpc, rectt.bsf, iitgn, gitam, skims, jnmc, gmcparbhani, kims.kiit, medicalcollegekolkata, fortis, max.
-- Sources: rmlh.nic.in changed to rmlh.mohfw.gov.in and kpsc.kar.nic.in to kpsc.karnataka.gov.in. Added Jamnagar MC recruitment, Sainik School Tilaiya careers, and GSVM Medical College Kanpur. bbmb.gov.in and ruhscms.org/Recruitments.aspx now redirect to error pages; no replacement found.
-- Coverage check: Odisha, Rajasthan, Chhattisgarh, HP, Goa, Puducherry, Chandigarh, Arunachal, Manipur, Mizoram, Nagaland, Sikkim, DNH&DD and Lakshadweep each got a search; all leads found were closed. No category is empty.
-- Leads not listed:
-  - NHM Uttarakhand MO walk-in, 16 vacancies, held today 13 Nov in Dehradun. The next date is not announced; the second Friday of December is likely.
-  - ASMC Firozabad EMO (non-PG JR) walk-in, today.
-  - CIMS Chhindwara JR rolling walk-in (Tue/Thu; JR eligibility unreadable in the scan).
-  - GMERS Morbi JR/Tutor rolling walk-in (next date not stated).
-  - GMC Mahasamund JR/Tutor walk-in (page blocked).
-  - IIT Indore locum MO (rolling since July, 2 years' experience, apply page 404).
-  - MANUU Hyderabad campus doctors (5+ years).
-  - IHBAS Delhi JR walk-in cancelled; fresh notification awaited.
-  - RUHS MODRE-2026 written exam reportedly 13 Dec and HPPSC MO screening exam pending (both unconfirmed).
-  - ISRO HSFC MO extended to 22 Nov but needs MD/DNB.
-  - No NEET-PG 2027, INI-CET July 2027 or NExT notice yet. UPSC calendar matches CMS 2027 (notification 3 Mar, last date 23 Mar, exam 18 Jul 2027).
-  - The ANIIMS Lady MO notice was re-published on andamannicobar.gov.in, with no date change.
-
-## 2026-11-13 (run 3, INCOMPLETE: fetch and search limits)
-- New: 2, both unverified: CMO Baghpat NHM MO/Female MO, 23 posts (Uttar Pradesh), ECHS Leh MO (Ladakh)
-- Updated: 0. NHPC eventDate (19 Nov) and KSSM, ASACS and AFMS dates were rechecked, with no confirmed change.
-- State group covered: Friday (West Bengal, Assam, Sikkim, Meghalaya, Andaman and Nicobar Islands). The rotation searches did NOT run because the search budget was used up. WB, Assam and Meghalaya were covered only through source and table results.
-- Listing tables: FreeJobAlert pages could not be opened (WebFetch permission prompt timed out), so only the 1 Nov+ index titles were read. MySarkariNaukri, GovtJobsAlert and SahiSarkariJobs: about 175 rows read · 19 already listed · added 2 · about 140 skipped (about 75 closed, 7 AYUSH/BDS, about 15 PG-only, about 45 non-medical). MPKV "Rahuri" MO is the same notice as the listed MPKV Nandurbar entry.
-- Leads not added because the official notice or eligibility could not be checked: SCI Assistant Medical Officer 4 posts (last 19 Nov), RIMS JR 4 posts (last 23 Nov; Ranchi or Imphal unclear), BBCI Guwahati Project Consultant & MO 9 posts (15 Nov), AIIMS Delhi Paediatrics ICMR PRS-I (23 Nov), UCMS MRU RS-I (1 Dec), Dr RMLIMS 74 posts (20 Nov), AIIMS Jammu Group-A non-faculty (14 Dec), ESIC Rohini SR (GDMO) (26 Nov), ISRO HSFC MO 'SD' (extended, likely needs MD), IIT Indore locum MO (rolling, 2 yrs exp), NHM Uttarakhand MO vacancy list (12 Nov), Punjab Aam Aadmi Clinic MO empanelment, VMMC O&G project posts, Delhi Prisons JR reschedule (wcjh_6.pdf). Closing today, unverified: IIM Mumbai MO, ECHS Meerut MO, IPGMER-SSKM house staff (own graduates), GMC Mahabubnagar MRU.
-- Searches run: about 120 (the 200-search shared budget ran out). Queries 1–37 ran in standard mode, plus a few extended reruns; extended reruns for 5–13, 18–29 and 32–37 were not run · Sources: scanned about 150 of 779 (N does NOT equal TOTAL) · failed: WebFetch of source URLs was refused for every batch (PROVENANCE_REQUIRED, permission prompt unanswered in this unattended run), and site: fallbacks stopped when the search budget ran out. About 630 sources were not checked this run, including most PSUs, AIIMS, state portals (Kerala, MP, Maharashtra, Odisha, Punjab, Rajasthan, TN, Telangana, UP, Uttarakhand), Telangana/UP/AP/Assam medical colleges, and aggregators/private boards.
-- Notes: One source batch (541–600) was read with curl after WebFetch was refused. Those results were discarded and that batch counts as not scanned. The next run needs WebFetch allowed for source domains (or pre-approved) to meet the scan-every-source rule.
-
-## 2026-11-13 (merge from failed 6:40 AM run)
-- New: 4 verified listings that the 6:40 AM run found but couldn't push: OCPL MO (Odisha), MPKV Nandurbar MO (Maharashtra), NHPC MO 2 posts (Jammu and Kashmir), IIT Gandhinagar resident doctor (Gujarat)
-- New (unverified, official notice not reachable): 8 – GBPUAT Pantnagar EMO (Uttarakhand), KSSM MO walk-in (Kerala), DMFT Chatra MO 15 + DMFT Dhanbad MO 48 (Jharkhand), ECHS Missamari MO (Assam), IOCL Mughalsarai retainer doctor (Uttar Pradesh), DH Chandrapur ART MO (Maharashtra), NIT Agartala MO (Tripura)
-- Skipped: IPGME&R-SSKM house staff (own graduates only, closes today)
-- Audit: all 13 missed listings came from the FreeJobAlert medical table, which the second run never read row by row; 11 of 13 were in states outside Friday's group and 11 were non-hospital employers (PSUs, IIT/NIT, agri universities, ECHS, DMFT). Playbook now has section 1b (listing-table sweep first), queries 30–37 for those employers, and a reconciliation check in section 7.
-- Sources: FreeJobAlert URL set to its medical/hospital jobs table; added hr.wbhealth.gov.in
