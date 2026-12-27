@@ -682,8 +682,8 @@ const store = {
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)) }catch{} }
 };
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const today = new Date(); today.setHours(0,0,0,0);
-const days = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 864e5) : null;
+// worked out on every call: a tab left open for days must not keep counting from the day it was loaded
+const days = d => d ? Math.round((new Date(d + "T00:00:00") - new Date().setHours(0,0,0,0)) / 864e5) : null;
 const fmt = (d, o={day:"numeric", month:"short", year:"numeric"}) => d ? new Date(d + "T00:00:00").toLocaleDateString("en-IN", o) : "";
 
 const state = {
@@ -1598,7 +1598,11 @@ let lastCheck = Date.now(), renderedDay = isoToday(), pending = null, checking =
 const busy = () => /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || "")
   || $("#sheet").classList.contains("open") || $("#pop").classList.contains("show") || placeAdding || dobOpen;
 function applyPending(){
-  if (!pending || busy()) return;
+  if (busy()) return;
+  if (!pending) {
+    if (loaded && renderedDay !== isoToday()) { const y = scrollY; renderedDay = isoToday(); render(); scrollTo(0, y); } // new day: refresh "days left", even offline
+    return;
+  }
   const before = new Set(JOBS.map(j => j.id)), d = pending; pending = null;
   const y = scrollY; applyData(d); renderedDay = isoToday(); render(); scrollTo(0, y);
   const added = JOBS.filter(j => !before.has(j.id) && isOpen(j)).length;
@@ -1611,7 +1615,6 @@ async function checkForUpdates(){
   try {
     const jobs = await fetch("data/jobs.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw r.status; return r.json(); });
     if ((jobs.updatedAt || jobs.updated) !== (UPDATED_AT || UPDATED)) pending = await loadAll("no-cache");
-    else if (renderedDay !== isoToday() && !busy()) { renderedDay = isoToday(); render(); } // new day: refresh "days left"
   } catch {} finally { checking = false; }
   applyPending();
 }
