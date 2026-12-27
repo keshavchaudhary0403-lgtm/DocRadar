@@ -7208,6 +7208,33 @@
       }
     },
     {
+      "id": "aiims-bathinda-jr-nonacad-adhoc-walkin-2026-12-30",
+      "title": "Junior Resident (Non-Academic, ad hoc 89 days) – 10 posts, walk-in",
+      "org": "AIIMS Bathinda",
+      "category": "jr",
+      "location": "Bathinda, Punjab",
+      "state": "Punjab",
+      "posts": 10,
+      "salary": "₹56,100 (Level 10) + NPA + allowances",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-30",
+      "eventDate": "2026-12-30",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Ad hoc engagement for 89 days in General Medicine and General Surgery (UR 4, OBC 3, SC 1, ST 1, EWS 1; 1 PwBD); general candidates against reserved posts get 44 days only. Walk-in 30 Dec 2026 ('12:00 AM onwards' per the notice) at the Ground Floor, College Council Hall, Medical College Building (interview notice 2548 of 26 Dec 2026, under advt 2129). MBBS with Central/State Medical Council registration; age up to 37 on the walk-in day with SC/ST/OBC/PwBD relaxation. Fill the Google Form before the interview and bring the typed 'Brief Profile', originals and one set of attested copies.",
+      "officialUrl": "https://aiimsbathinda.edu.in/Recruitment.aspx?type=3",
+      "noticePdf": "https://aiimsbathinda.edu.in/images/Reqruitment/20261226124754.pdf",
+      "sourceUrl": "https://aiimsbathinda.edu.in/Recruitment.aspx?type=3",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 37,
+        "ageOn": "2026-12-30",
+        "ageRelax": true
+      },
+      "addedOn": "2026-12-27"
+    },
+    {
       "id": "ipgmer-sskm-house-staff-2026-12-30",
       "title": "Stipendiary House Staff – 14 posts",
       "org": "IPGME&R – SSKM Hospital, Kolkata",
@@ -8366,11 +8393,12 @@
       "lastDate": "2027-01-06",
       "eventDate": "2027-01-06",
       "eligibility": "after-internship",
-      "eligibilityNote": "MBBS with valid Medical Council registration; experience in hospitals or health centres preferred. Walk-in from 10:30 AM at the Health Centre, Andhra University, with the filled application form, original certificates, a set of self-attested copies, registration certificate, Aadhaar and two photos. 11-month term with shift and night duty. Details from an aggregator; the official notice could not be opened.",
+      "eligibilityNote": "MBBS with valid Medical Council registration; experience in hospitals or health centres preferred. Walk-in from 10:30 AM at the Health Centre, Andhra University, with the filled application form, original certificates, a set of self-attested copies, registration certificate, Aadhaar and two photos. 11-month term (extendable) with shift and night duty. Notice S.II(3)/AUHC/2026 dated 22-12-2026.",
       "officialUrl": "https://andhrauniversity.edu.in/",
+      "noticePdf": "https://andhrauniversity.edu.in/file-desk/notices/notice_1798278178_6b2f8c228ed61.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/andhra-university-recruitment-2026-medical-officer-radiographer-3094346",
       "addedOn": "2026-12-27",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "internshipBy": "eventDate",
         "registration": "any"
@@ -9315,5 +9343,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T01:54:21.097Z"
+  "updatedAt": "2026-12-27T07:51:27.338Z"
 }
