@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -6974,6 +6974,33 @@
       "requirements": {}
     },
     {
+      "id": "sabvgmc-faridabad-jr-walkin-2026-12-28",
+      "title": "Junior Resident (fixed tenure) – 4 posts, walk-in",
+      "org": "Shri Atal Bihari Vajpayee Government Medical College, Chhainsa (Faridabad)",
+      "category": "jr",
+      "location": "Faridabad, Haryana",
+      "state": "Haryana",
+      "posts": 4,
+      "salary": "₹56,100 + NPA + DA",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. SABVGMC/Rectt./2026/26 dated 26.12.2026; 4 posts (GEN 2, EWS 1, BC-A 1). Application in the prescribed form with documents and fee (₹1000 general, ₹250 reserved Haryana domicile) by 28.12.2026, 10:00 AM; scrutiny and interview the same day at the Director’s office. MBBS with valid NMC or Haryana State Medical Council registration; FMGs must have passed FMGE. Age 22–45 on the closing date (relaxation for Haryana domiciles). Six-month tenure, extendable.",
+      "officialUrl": "https://www.sabvgmcfbd.edu.in/recruitment.html",
+      "noticePdf": "https://www.sabvgmcfbd.edu.in/assets/pdf/DocScanner%2026%20Dec%202026%203-27%E2%80%AFpm.pdf",
+      "sourceUrl": "https://www.sabvgmcfbd.edu.in/recruitment.html",
+      "addedOn": "2026-12-28",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 45,
+        "ageOn": "2026-12-28",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "gmc-azamgarh-jr-walkin-2026-12-29",
       "title": "Junior Resident – 14 posts, walk-in",
       "org": "Government Medical College & Super Facility Hospital, Azamgarh",
@@ -8429,6 +8456,30 @@
       }
     },
     {
+      "id": "bmc-kmjp-vikhroli-icu-house-officer-registrar-2027-01-07",
+      "title": "House Officer (4) & Registrar (4), ICU (contract) – 8 posts",
+      "org": "Krantiveer Mahatma Jyotiba Phule Municipal General Hospital, Vikhroli – Brihanmumbai Municipal Corporation (BMC)",
+      "category": "mo",
+      "location": "Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 8,
+      "salary": "₹90,000/month (House Officer); ₹1,10,000–1,25,000 (Registrar)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-07",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt HO/3664/KMJP dated 21.12.2026 for the new 24x7 ICU. House Officer: MBBS with Maharashtra Medical Council registration. Registrar: MD/DNB Medicine, or 1 year of housepost/ICU experience in a government or municipal hospital. Handwritten application by hand to the CMO’s office, 24 Dec 2026 to 7 Jan 2027 till 4 PM; interview date to be sent by phone or e-mail. Refundable security deposit ₹20,000 (HO) / ₹30,000 (Registrar). Details from an aggregator copy of the notice; the official MCGM PDF was not found.",
+      "officialUrl": "https://portal.mcgm.gov.in",
+      "sourceUrl": "https://govtjobsalert.in/bmc-mahatma-jyotiba-phule-hospital-icu-recruitment-2026/",
+      "addedOn": "2026-12-28",
+      "verified": false,
+      "requirements": {
+        "councils": [
+          "Maharashtra Medical Council"
+        ]
+      }
+    },
+    {
       "id": "renova-nigl-hyderabad-dmo-jan-2027",
       "title": "Duty Medical Officer – 1 post",
       "org": "Renova NIGL Hospital, Banjara Hills",
@@ -8494,6 +8545,29 @@
         "councils": [
           "Karnataka Medical Council"
         ]
+      }
+    },
+    {
+      "id": "cs-nalanda-art-centre-mo-walkin-2027-01-08",
+      "title": "Medical Officer, ART Centre (contract) – 1 post, walk-in",
+      "org": "Office of the Civil Surgeon-cum-Chief Medical Officer, Nalanda (Bihar State AIDS Control Society)",
+      "category": "mo",
+      "location": "Bihar Sharif, Bihar",
+      "state": "Bihar",
+      "posts": 1,
+      "salary": "₹72,000 per month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-08",
+      "eventDate": "2027-01-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS from a recognised institution, valid State Medical Council registration and at least six months’ work experience; MD preferred. Report by 10:00 AM (last reporting 1:00 PM) at the Auditorium, Sadar Hospital, Bihar Sharif. Details are from a secondary source; the official notice was not found on nalanda.nic.in.",
+      "officialUrl": "https://nalanda.nic.in/",
+      "sourceUrl": "https://dmc-education.com/2026/12/24/nalanda-art-centre-recruitment-2027-walk-in-interview-for-medical-officer-staff-nurse-data-manager-posts-in-bihar/",
+      "addedOn": "2026-12-28",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any"
       }
     },
     {
@@ -9343,5 +9417,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T07:51:27.338Z"
+  "updatedAt": "2026-12-28T01:43:34.013Z"
 }
