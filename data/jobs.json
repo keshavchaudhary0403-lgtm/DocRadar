@@ -8023,6 +8023,29 @@
       }
     },
     {
+      "id": "gmc-jagtial-tutor-walkin-2027-01-04",
+      "title": "Tutor (MBBS, contract) – 14 posts, walk-in",
+      "org": "Government Medical College, Jagtial",
+      "category": "jr",
+      "location": "Jagtial, Telangana",
+      "state": "Telangana",
+      "posts": 14,
+      "salary": "₹55,000 per month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-04",
+      "eventDate": "2027-01-04",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Tutor posts need MBBS registered with the Telangana State Medical Council; candidates from other states must get registered there within one week of selection. Contract up to 31.03.2027 with a one-year bond; selection on MBBS marks, local candidates get first preference. Walk-in 4 Jan 2027, 10 AM–5 PM, Principal's office, with the application form and original documents. The same notice has 84 faculty posts that need MD/MS/DNB.",
+      "officialUrl": "https://jagtial.telangana.gov.in/notice_category/recruitment/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s33988c7f88ebcb58c6ce932b957b6f332/uploads/2026/12/17984412232710.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/gmc-jagtial-recruitment-2026-professor-associate-professor-3094488",
+      "addedOn": "2026-12-29",
+      "verified": true,
+      "requirements": {
+        "registration": "any"
+      }
+    },
+    {
       "id": "aarogya-delhi-rmo-jan-2027",
       "title": "Resident Medical Officer – 1 post",
       "org": "Aarogya Multi Speciality Hospital, Chitra Vihar",
@@ -8681,6 +8704,29 @@
       "addedOn": "2026-12-14",
       "verified": true,
       "requirements": {}
+    },
+    {
+      "id": "icmr-nirwh-mumbai-prs2-medical-clinical-research-2027-01-10",
+      "title": "Project Research Scientist-II (Medical), Dept. of Clinical Research – 1 post (MBBS + 3 years or PG/PhD)",
+      "org": "ICMR-National Institute for Research on Women's Health (NIRWH), Parel",
+      "category": "other",
+      "location": "Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 1,
+      "salary": "₹1,04,000/month (₹80,000 + 30% HRA)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-10",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Temporary one-year project post through outsourcing agency GA Digital Web Word. Essential: MBBS with 3 years' post-qualification experience, or MBBS with MD/DGO (Obstetrics & Gynaecology) or MPH, or MBBS with PhD (BDS with MPH, PhD or 3 years' experience also accepted). Work includes the NIRWH clinic OPD and project research. Age limit 40 years. Apply online at gad-hrms.frevo.co.in/careers (Job ID JOB-B498E70D06C94BA18B40205464E73CF8) by 10 Jan 2027; only shortlisted candidates are called for interview.",
+      "officialUrl": "https://nirwoh.icmr.gov.in/",
+      "noticePdf": "https://nirwoh.icmr.gov.in/wp-content/uploads/2026/12/Final-Requisition-15-Dr-AP-1.pdf",
+      "sourceUrl": "https://nirwoh.icmr.gov.in/",
+      "addedOn": "2026-12-29",
+      "verified": true,
+      "requirements": {
+        "maxAge": 40
+      }
     },
     {
       "id": "jipmer-prs1-medical-medonc-ai-2027-01-10",
@@ -9469,5 +9515,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T01:55:38.788Z"
+  "updatedAt": "2026-12-29T08:02:15.308Z"
 }
