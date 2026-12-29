@@ -6456,6 +6456,22 @@
       "state": "Punjab",
       "priority": 2,
       "why": "Posts Aam Aadmi Clinic MO empanelment walk-ins"
+    },
+    {
+      "name": "Goa Medical College & Hospital, Bambolim",
+      "url": "https://gmcgoa.edu.in/",
+      "group": "Medical colleges",
+      "state": "Goa",
+      "priority": 2,
+      "why": "Posts JR / short-term MBBS walk-in adverts (files under /wp-content/uploads/)"
+    },
+    {
+      "name": "Collectorate Bhandara – recruitment notices",
+      "url": "https://bhandara.gov.in/notice_category/recruitment/",
+      "group": "State Govt",
+      "state": "Maharashtra",
+      "priority": 2,
+      "why": "Lists Zilla Parishad contract MO advertisements"
     }
   ]
 }

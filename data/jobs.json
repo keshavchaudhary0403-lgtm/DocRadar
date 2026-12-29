@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -7235,6 +7235,34 @@
       }
     },
     {
+      "id": "gmc-goa-jr-short-post-walkin-2026-12-29",
+      "title": "Junior Resident (Short Post, 1 year) – 56 posts, walk-in",
+      "org": "Goa Medical College & Hospital, Bambolim",
+      "category": "jr",
+      "location": "Bambolim, Goa",
+      "state": "Goa",
+      "posts": 56,
+      "salary": "₹80,000 per month (consolidated)",
+      "mode": "Walk-in",
+      "lastDate": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement No. 11/2026 dated 24/12/2026. MBBS from Goa University or another NMC-recognised university; one-year posts in CVTS, Plastic Surgery & Burns, Urology, Nephrology, Neurology, Neurosurgery, Medical Oncology, Paediatric Surgery, Endocrinology, Cardiology, Geriatric Medicine, Radio Diagnosis, Transfusion Medicine, Medical Insurance Cell and OPD-13. Internship completion certificate and permanent Goa Medical Council registration required; age not over 45. Report for document verification at 10 AM (no entry after 10:30 AM); interview 3 PM, Conference Hall, Dean's Office. Selected candidates must join within 5–6 days.",
+      "officialUrl": "https://gmcgoa.edu.in/",
+      "noticePdf": "https://gmcgoa.edu.in/wp-content/uploads/2026/12/advt-11-OF-2026.pdf",
+      "sourceUrl": "https://digitalgoa.com/gmc-to-recruit-118-personnel-including-117-doctors-through-walk-in-interviews/",
+      "addedOn": "2026-12-29",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "permanent",
+        "councils": [
+          "Goa Medical Council"
+        ],
+        "maxAge": 45
+      }
+    },
+    {
       "id": "aiims-bathinda-jr-nonacad-adhoc-walkin-2026-12-30",
       "title": "Junior Resident (Non-Academic, ad hoc 89 days) – 10 posts, walk-in",
       "org": "AIIMS Bathinda",
@@ -7968,6 +7996,30 @@
           "Maharashtra Medical Council"
         ],
         "maxAge": 58
+      }
+    },
+    {
+      "id": "hbch-varanasi-physician-assistant-pmjay-2027-01-03",
+      "title": "Physician Assistant (AB-PMJAY), contract – 1 post",
+      "org": "Homi Bhabha Cancer Hospital & MPMMCC, Varanasi (Tata Memorial Centre), via M/s SBC Exports Ltd",
+      "category": "other",
+      "location": "Varanasi, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": "₹65,000/month for freshers (₹70,000–80,000 with 1–3+ years' experience)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-03",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt OS/VAR/2026/54 dated 28.12.2026, issued by outsourcing agency M/s SBC Exports Ltd for deployment at HBCH & MPMMCC Varanasi. MBBS/BDS/BAMS/BHMS/BUMS; experience as an AB-PMJAY medical coordinator preferred. Six months initially, extendable. Age limit 45 on the last date. Apply via the online Google Form by 5 PM on 03.01.2027; shortlisted candidates are told of the written test/interview by email. No accommodation.",
+      "officialUrl": "https://tmc.gov.in",
+      "noticePdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2895",
+      "sourceUrl": "https://www.freejobalert.com/articles/hbch-mpmmcc-varanasi-physician-assistant-ab-pmjay-recruitment-2026-3094692",
+      "addedOn": "2026-12-29",
+      "verified": true,
+      "requirements": {
+        "maxAge": 45,
+        "ageOn": "2027-01-03"
       }
     },
     {
@@ -9417,5 +9469,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T01:43:34.013Z"
+  "updatedAt": "2026-12-29T01:55:38.788Z"
 }
