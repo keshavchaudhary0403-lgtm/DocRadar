@@ -8312,6 +8312,32 @@
       }
     },
     {
+      "id": "mhesis-hospital-thane-mo-walkin-2027-01-06",
+      "title": "Medical Officer (contract, 11 months) – 5 posts, walk-in",
+      "org": "MH-Employees State Insurance Society (ESIS) Hospital, Thane",
+      "category": "mo",
+      "location": "Thane, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 5,
+      "salary": "₹75,000/month",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-06",
+      "eventDate": "2027-01-06",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Minimum qualification MBBS, with MMC/MCI registration; age up to 69 on the interview date. Posts: OBC 2, ST 1, EWS 1, SEBC 1; if no candidate of a category is available, the post is filled from other categories on merit. Registration 11:00 AM–1:00 PM on 6 Jan 2027 at the hospital, Wagle Estate Road No. 33, Thane 400604; bring originals, 2 sets of photocopies and 2 photos. 8 hours a day, 6 days a week; basic computer knowledge expected; does not count towards bond service. Separate PG Medical Officer (2) and part-time specialist (4) posts need a PG qualification.",
+      "officialUrl": "https://esic.gov.in/recruitments",
+      "noticePdf": "https://esic.gov.in/attachments/recruitmentfile/Interview_Of_Contractual_Part_Time_Specialist_PTS_Specialist_Medical_Officer_SMO_amp_Medical_Officer_MO_1798535948.pdf",
+      "sourceUrl": "https://esic.gov.in/recruitments",
+      "addedOn": "2026-12-29",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 69,
+        "ageOn": "2027-01-06"
+      }
+    },
+    {
       "id": "aiims-jodhpur-project-coordinator-silicosis-walkin-2027-01-06",
       "title": "Project Coordinator, silicosis genetics research project – 1 post, walk-in",
       "org": "AIIMS Jodhpur (Dept. of Community Medicine & Family Medicine)",
@@ -9391,7 +9417,7 @@
       "salary": "₹75,000 per month",
       "mode": "Walk-in",
       "lastDate": null,
-      "eventDate": "2026-12-23",
+      "eventDate": "2027-01-13",
       "eligibility": "after-internship",
       "eligibilityNote": "11-month contract posts at the AMO office and ESIS dispensaries at Vile Parle, Chembur and Dahisar (Mumbai). MBBS with valid MCI/State Medical Council registration; Marathi and computer knowledge essential; age below 69 on interview day; no private practice. Walk-in on the second and fourth Wednesday of every month at AMO, MH-ESI Society, 3rd floor, ESIS Hospital, Ganpatrao Jadhav Marg, Worli, Mumbai 400018 (vacancies displayed on the notice board on the second Monday). Aggregator says ESIC portal lists the notice until 17 Apr 2027; official notice not opened.",
       "officialUrl": "https://esic.gov.in",
@@ -9515,5 +9541,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T08:02:15.308Z"
+  "updatedAt": "2026-12-29T10:07:43.453Z"
 }
