@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -7923,6 +7923,29 @@
       }
     },
     {
+      "id": "aiims-delhi-prs1-medical-neuro-metformin-stroke-2027-01-01",
+      "title": "Project Research Scientist-I (Medical), ICMR metformin-in-stroke trial, Neurology – 1 post",
+      "org": "AIIMS New Delhi (Dept. of Neurology)",
+      "category": "other",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 1,
+      "salary": null,
+      "mode": "Apply online",
+      "lastDate": "2027-01-01",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice dated 25 Dec 2026, ICMR-funded project I-2089 (oral metformin in acute ischaemic stroke, multicentric RCT); purely temporary. MBBS/BDS from a recognised university; clinical research experience, data management and publications desirable, postgraduates preferred. Upper age 35 as per ICMR rules; pay as per ICMR guidelines. Apply via Google Form with documents by 1 Jan 2027, 5 PM; shortlisted candidates informed by email.",
+      "officialUrl": "https://www.aiims.edu",
+      "noticePdf": "https://www.aiims.edu/images/pdf/recruitment/advertisement/neuro-26-12-26.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-new-delhi-neurology-recruitment-2026-project-research-scientist-3094261",
+      "addedOn": "2026-12-30",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35
+      }
+    },
+    {
       "id": "aiims-nagpur-prs1-medical-m-lattice-2027-01-02",
       "title": "Project Research Scientist-I (Medical), ICMR M-LATTICE cervical cancer trial (Radiation Oncology) – 1 post",
       "org": "AIIMS Nagpur (Dept. of Radiation Oncology)",
@@ -8206,6 +8229,53 @@
       "verified": false,
       "requirements": {
         "internshipBy": "eventDate"
+      }
+    },
+    {
+      "id": "dhs-thoothukudi-uhwc-mo-2027-01-04",
+      "title": "Medical Officer, UHWC Pandarampatti (NHM contract) – 1 post",
+      "org": "District Health Society, Thoothukudi (NHM Tamil Nadu)",
+      "category": "mo",
+      "location": "Thoothukudi, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "posts": 1,
+      "salary": "₹63,000/month (consolidated)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-04",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Contract post at the Urban Health & Wellness Centre, Pandarampatti, in a District Health Society notification of 36 NHM posts. MBBS from a recognised university; must be under 40 on the date of appointment. Send the application in the prescribed form, in person or by post, to the District Health Officer, Thoothukudi – 628 002, by 04-01-2027.",
+      "officialUrl": "https://thoothukudi.nic.in/notice_category/recruitment/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3019d385eb67632a7e958e23f24bd07d7/uploads/2026/12/17980189377590.pdf",
+      "sourceUrl": "https://govtjobsalert.in/dhs-thoothukudi-recruitment-2026-2/",
+      "addedOn": "2026-12-30",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "maxAge": 39
+      }
+    },
+    {
+      "id": "aims-mohali-prs2-medical-icmr-2027-01-04",
+      "title": "Project Research Scientist-II (Medical), ICMR project, Community Medicine – 1 post",
+      "org": "Dr. B.R. Ambedkar State Institute of Medical Sciences (AIMS), Mohali",
+      "category": "other",
+      "location": "Mohali, Punjab",
+      "state": "Punjab",
+      "posts": 1,
+      "salary": "₹80,000 consolidated + 20% HRA",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-04",
+      "eventDate": "2027-01-05",
+      "eligibility": "after-internship",
+      "eligibilityNote": "ICMR-funded project (maternal and child health, male participation model). Essential: MBBS/BVSc/BDS with three years' post-qualification experience, or a PG degree (MD/MVSc/MDS/MPH or equivalent), or PhD. Upper age 40 on the last date. Apply by email, post or in person by 4 Jan 2027; interview 5 Jan 2027, 10:00 AM, MEU, 4th floor, Medical College Building, AIMS Mohali. Details from an aggregator; the official PDF could not be opened from here.",
+      "officialUrl": "https://aimsmohali.punjab.gov.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/aims-mohali-project-research-scientist-ii-medical-recruitment-2026-3092993",
+      "addedOn": "2026-12-30",
+      "verified": false,
+      "requirements": {
+        "maxAge": 40,
+        "ageOn": "2027-01-04"
       }
     },
     {
@@ -8569,16 +8639,17 @@
       "lastDate": "2027-01-07",
       "eventDate": null,
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt HO/3664/KMJP dated 21.12.2026 for the new 24x7 ICU. House Officer: MBBS with Maharashtra Medical Council registration. Registrar: MD/DNB Medicine, or 1 year of housepost/ICU experience in a government or municipal hospital. Handwritten application by hand to the CMO’s office, 24 Dec 2026 to 7 Jan 2027 till 4 PM; interview date to be sent by phone or e-mail. Refundable security deposit ₹20,000 (HO) / ₹30,000 (Registrar). Details from an aggregator copy of the notice; the official MCGM PDF was not found.",
+      "eligibilityNote": "Advt HO/3664/KMJP dated 21.12.2026 for the new 24x7 ICU. House Officer: MBBS with Maharashtra Medical Council registration. Registrar: MD/DNB Medicine, or 1 year of housepost/ICU experience in a government or municipal hospital. Handwritten application by hand to the CMO’s office, 24 Dec 2026 to 7 Jan 2027 till 4 PM; interview date to be sent by phone or e-mail. Refundable security deposit ₹20,000 (HO) / ₹30,000 (Registrar).",
       "officialUrl": "https://portal.mcgm.gov.in",
       "sourceUrl": "https://govtjobsalert.in/bmc-mahatma-jyotiba-phule-hospital-icu-recruitment-2026/",
       "addedOn": "2026-12-28",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "councils": [
           "Maharashtra Medical Council"
         ]
-      }
+      },
+      "noticePdf": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/ICU%20Adver%2024.12.2026.pdf"
     },
     {
       "id": "renova-nigl-hyderabad-dmo-jan-2027",
@@ -8928,6 +8999,29 @@
       }
     },
     {
+      "id": "echs-panaji-mo-2027-01-15",
+      "title": "Medical Officer – 2 posts, ECHS Polyclinic Panaji (contract)",
+      "org": "ECHS, Station HQ (ECHS Cell) Panaji",
+      "category": "mo",
+      "location": "Panaji, Goa",
+      "state": "Goa",
+      "posts": 2,
+      "salary": "₹95,000/month fixed",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-15",
+      "eventDate": "2027-01-24",
+      "eligibility": "after-internship",
+      "eligibilityNote": "MBBS with minimum 3 years' experience after internship; additional qualification in Medicine/Surgery preferable; age limit 66; vacancy w.e.f. 01 May 2027. One-year contract, renewable. Application in duplicate on the ECHS format with self-attested testimonials to Stn HQ ECHS Cell Panaji (S V Road, Panaji 403001) by 1400 hrs, 15 Jan 2027; interview 24 Jan 2027, report 0900 hrs at ECHS Cell, Stn HQ Panaji. Preference to ex-servicemen; no TA/DA.",
+      "officialUrl": "https://www.echs.gov.in/advertisement.php",
+      "noticePdf": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20panaji.pdf",
+      "sourceUrl": "https://www.mysarkarinaukri.com/find/ex-servicemen-contributory-health-scheme-echs-jobs/174640",
+      "addedOn": "2026-12-30",
+      "verified": true,
+      "requirements": {
+        "maxAge": 66
+      }
+    },
+    {
       "id": "csir-neist-jorhat-part-time-doctor-walkin-2027-01-18",
       "title": "Part-time Doctor, Clinical Centre (contract) – 1 post, walk-in",
       "org": "CSIR-North East Institute of Science & Technology (CSIR-NEIST), Jorhat",
@@ -8997,6 +9091,33 @@
       "verified": false,
       "requirements": {
         "registration": "any"
+      }
+    },
+    {
+      "id": "nitk-surathkal-medical-officer-2027-01-23",
+      "title": "Medical Officer (Group A, regular) – 2 posts",
+      "org": "National Institute of Technology Karnataka (NITK), Surathkal",
+      "category": "mo",
+      "location": "Mangaluru, Karnataka",
+      "state": "Karnataka",
+      "posts": 2,
+      "salary": "Pay Level 10 (7th CPC) + DA, HRA and admissible allowances",
+      "mode": "Apply online",
+      "lastDate": "2027-01-23",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt No. NITK/NTR-A-REG/2026/01 dated 24-12-2026, regular post under NIT Recruitment Rules 2019: MBBS registered in a State Medical Register or the Indian Medical Register, with the compulsory rotating internship certificate; PG (preferably MD General Medicine) desirable. Upper age 35 as on 23-01-2027; preference to a female applicant for one post. Apply online at recruitment.nitk.ac.in by 23-01-2027, 11:59 PM; fee ₹1,770 (UR/OBC/EWS), ₹885 (SC/ST/PwBD/ESM/women).",
+      "officialUrl": "https://www.nitk.ac.in/recruitment-for-group-a-non-teaching-post",
+      "noticePdf": "https://www.nitk.ac.in/document/attachments/10489/Detailed_Advertisement_of_NITK-Group-A_Non-Teaching.pdf",
+      "sourceUrl": "https://karnataka.sarkarijobs.com/nitk-surathkal-medical-officer-recruitment-2027/",
+      "addedOn": "2026-12-30",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "any",
+        "maxAge": 35,
+        "ageOn": "2027-01-23",
+        "ageRelax": true
       }
     },
     {
@@ -9541,5 +9662,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T10:07:43.453Z"
+  "updatedAt": "2026-12-30T01:49:19.640Z"
 }
