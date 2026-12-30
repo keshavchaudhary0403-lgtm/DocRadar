@@ -8268,11 +8268,12 @@
       "lastDate": "2027-01-04",
       "eventDate": "2027-01-05",
       "eligibility": "after-internship",
-      "eligibilityNote": "ICMR-funded project (maternal and child health, male participation model). Essential: MBBS/BVSc/BDS with three years' post-qualification experience, or a PG degree (MD/MVSc/MDS/MPH or equivalent), or PhD. Upper age 40 on the last date. Apply by email, post or in person by 4 Jan 2027; interview 5 Jan 2027, 10:00 AM, MEU, 4th floor, Medical College Building, AIMS Mohali. Details from an aggregator; the official PDF could not be opened from here.",
+      "eligibilityNote": "ICMR-funded project (maternal and child health, male participation model). Essential: MBBS/BVSc/BDS with three years' post-qualification experience, or with a PG degree (MD/MVSc/MDS/MPH or equivalent), or with a PhD. Upper age 40 on the last date. Notice AIMS/CM/MCH/2026/05 dated 22 Dec 2026: apply in the prescribed format by email or post by 4 Jan 2027, or hand in the hard copy at the interview; test and interview 5 Jan 2027, 10:00 AM, MEU, 4th floor, Medical College Building, AIMS Mohali. 12-month contract, extendable up to 26 months; no private practice.",
       "officialUrl": "https://aimsmohali.punjab.gov.in",
+      "noticePdf": "https://aimsmohali.punjab.gov.in/media/documents/2027_Advertisement_for_Project_scientist_II_Medical.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/aims-mohali-project-research-scientist-ii-medical-recruitment-2026-3092993",
       "addedOn": "2026-12-30",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 40,
         "ageOn": "2027-01-04"
@@ -8600,6 +8601,31 @@
       "requirements": {
         "internshipBy": "eventDate",
         "registration": "any"
+      }
+    },
+    {
+      "id": "nhm-chandigarh-mo-mch-walkin-2027-01-07",
+      "title": "Medical Officer – MCH (NHM contract) – 4 posts, walk-in",
+      "org": "National Health Mission, Chandigarh (Health & Family Welfare Department)",
+      "category": "mo",
+      "location": "Chandigarh, Chandigarh",
+      "state": "Chandigarh",
+      "posts": 4,
+      "salary": "₹72,072/month consolidated",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-07",
+      "eventDate": "2027-01-07",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt NHM-UT/19/2026-27 dated 30 Dec 2026. MBBS with one-year internship, State Medical Council/MCI registration, and a six-month house job or at least six months' post-qualification work experience; Gynae & Obs/Paeds experience and CCC+ preferred. Backlog posts (SC 2, OBC 2), but General candidates can also apply: if no reserved candidate appears, posts are filled from General on a conditional basis up to 31.03.2028. Registration strictly 9:30–10:30 AM on 7 Jan 2027 at the Office of Mission Director NHM, 4th Floor, Administrative Block, GMSH Sector 16; bring the application format, originals, self-attested copies and a photo attested by a Gazetted Officer.",
+      "officialUrl": "https://nrhmchd.gov.in/",
+      "noticePdf": "https://nrhmchd.gov.in/cadmin/uploads/filemanagers/1798603584.pdf",
+      "sourceUrl": "https://www.mysarkarinaukri.com/find/national-rural-health-mission-chandigarh-jobs/174769/",
+      "addedOn": "2026-12-30",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 60
       }
     },
     {
@@ -9662,5 +9688,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T01:49:19.640Z"
+  "updatedAt": "2026-12-30T07:26:39.218Z"
 }
