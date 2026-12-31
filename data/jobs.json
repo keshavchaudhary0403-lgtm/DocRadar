@@ -8292,11 +8292,12 @@
       "lastDate": "2027-01-04",
       "eventDate": "2027-01-04",
       "eligibility": "after-internship",
-      "eligibilityNote": "Advt HBCH&RC/PROJECT/2026/P37 dated 30 Dec 2026 (as reported by the aggregator; the TMC notice could not be opened from the cloud). MBBS recognised by NMC; oncology experience preferred; age limit 45 on the interview date. Six months or project duration; posting at Muzaffarpur or any of 38 Bihar districts. Report 9–10 AM at HBCH&RC, Umanagar, Muzaffarpur with resume, original certificates, PAN and Aadhaar.",
+      "eligibilityNote": "Advt HBCH&RC/PROJECT/2026/P37 dated 30 Dec 2026. MBBS recognised by NMC; oncology experience preferred; age limit 45 on the interview date. Six months or till the project continues, whichever is earlier; posting at Muzaffarpur or any of 38 Bihar districts. Report 9–10 AM at HBCH&RC, Umanagar, Muzaffarpur with resume, original certificates, PAN, Aadhaar and one self-attested set of copies. Selection may include a written exam and/or interview.",
       "officialUrl": "https://tmc.gov.in",
+      "noticePdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=ibdtvAtgTTq7gPq489FZrQ==",
       "sourceUrl": "https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-pharmacist-medical-officer-3095402",
       "addedOn": "2026-12-31",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "internshipBy": "eventDate",
         "maxAge": 45,
@@ -8763,11 +8764,12 @@
       "lastDate": "2027-01-07",
       "eventDate": "2027-01-12",
       "eligibility": "after-internship",
-      "eligibilityNote": "As reported by the aggregator from a notice dated 29 Dec 2026 (the AIIMS Jodhpur PDF could not be opened from the cloud): ICMR project on diabetes and hypertension screening of youth in Rajasthan, six months, extendable. MBBS/MVSc/BDS; MPH and NCD project experience desirable; age up to 35 as on 7 Jan 2027. Apply by email by 7 Jan 2027; online interview 12 Jan 2027.",
-      "officialUrl": "https://aiimsjodhpur.edu.in",
+      "eligibilityNote": "Advt AIIMS/JDH/SPH/MKG/RES/2026/318 dated 29 Dec 2026: ICMR project on diabetes and hypertension screening of youth in Rajasthan, six months, extendable. MBBS/MVSc/BDS; MPH and NCD project experience desirable; age up to 35 as on 7 Jan 2027. Email the prescribed form, bio-data and self-attested documents to sphaiimsjnpncd@gmail.com by 7 Jan 2027; online interview for shortlisted candidates on 12 Jan 2027.",
+      "officialUrl": "https://aiimsjodhpur.edu.in/research-rec.php",
+      "noticePdf": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1798608355_RESEARCH%20PROJECT%20RECRUITMENT%20NOTICE%20NP%20NCD.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-i-medical-recruitment-2026-3095081",
       "addedOn": "2026-12-31",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "maxAge": 35,
         "ageOn": "2027-01-07"
@@ -9938,5 +9940,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T01:41:32.587Z"
+  "updatedAt": "2026-12-31T08:12:30.818Z"
 }
