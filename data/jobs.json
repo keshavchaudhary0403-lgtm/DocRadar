@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -8280,6 +8280,30 @@
       }
     },
     {
+      "id": "hbch-muzaffarpur-mo-p37-walkin-2027-01-04",
+      "title": "Medical Officer (project, Day-Care Cancer Centres) – 10 posts, walk-in",
+      "org": "Homi Bhabha Cancer Hospital & Research Centre, Muzaffarpur (Tata Memorial Centre)",
+      "category": "mo",
+      "location": "Muzaffarpur, Bihar",
+      "state": "Bihar",
+      "posts": 10,
+      "salary": "₹84,000–1,00,000/month consolidated",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-04",
+      "eventDate": "2027-01-04",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt HBCH&RC/PROJECT/2026/P37 dated 30 Dec 2026 (as reported by the aggregator; the TMC notice could not be opened from the cloud). MBBS recognised by NMC; oncology experience preferred; age limit 45 on the interview date. Six months or project duration; posting at Muzaffarpur or any of 38 Bihar districts. Report 9–10 AM at HBCH&RC, Umanagar, Muzaffarpur with resume, original certificates, PAN and Aadhaar.",
+      "officialUrl": "https://tmc.gov.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-pharmacist-medical-officer-3095402",
+      "addedOn": "2026-12-31",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "maxAge": 45,
+        "ageOn": "2027-01-04"
+      }
+    },
+    {
       "id": "cmho-bijapur-dmf-mo-walkin-2027-01-05",
       "title": "Medical Officer (DMF, contract) – 2 posts, walk-in",
       "org": "Chief Medical & Health Officer, Bijapur",
@@ -8358,6 +8382,29 @@
         ],
         "maxAge": 40,
         "ageRelax": false
+      }
+    },
+    {
+      "id": "kgmu-paeds-prs1-medical-mccd-2027-01-05",
+      "title": "Project Research Scientist-I (Medical), ICMR cause-of-death certification project, Paediatrics – 1 post",
+      "org": "King George's Medical University, Lucknow (Dept. of Paediatrics, DHR-MRU)",
+      "category": "other",
+      "location": "Lucknow, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA (₹80,400)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-05",
+      "eventDate": "2027-01-06",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice dated 24 Dec 2026, ICMR extramural project on medical certification of cause of death (PI Prof S N Singh). MBBS/BVSc/BDS; MD/PhD and research experience desirable. Age 35 as per ICMR rules, with up to 5 years' relaxation for government research experience. Email CV to kgmudhrmru@kgmcindia.edu by 5 Jan 2027, 5 PM; interview 6 Jan 2027, 10 AM, Office of the Head, Paediatrics.",
+      "officialUrl": "https://www.kgmu.org",
+      "noticePdf": "https://www.kgmu.org/upload_file/user_download/1c3cc4f91fb98a4d2184eb0967e9e552.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/kgmu-recruitment-2026-project-research-scientist-3094286",
+      "addedOn": "2026-12-31",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35
       }
     },
     {
@@ -8678,6 +8725,55 @@
       "noticePdf": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/ICU%20Adver%2024.12.2026.pdf"
     },
     {
+      "id": "cmho-korea-dmf-mo-walkin-2027-01-07",
+      "title": "Medical Officer (DMF, contract), CHC Podi (Bachra) – 1 post, walk-in",
+      "org": "Chief Medical & Health Officer, Korea (Baikunthpur)",
+      "category": "mo",
+      "location": "Baikunthpur, Chhattisgarh",
+      "state": "Chhattisgarh",
+      "posts": 1,
+      "salary": "₹70,350/month",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-07",
+      "eventDate": "2027-01-07",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt 4555/NHM/2026 dated 22 Dec 2026 (DMF-funded, one-year contract; the same notice has a Gynaecologist post). MBBS with live council registration (45 days allowed to produce it); candidates from all states eligible; age 18–70 as on 1 Jan 2027; NOC needed if employed; private practice not allowed. Walk-in 11 AM–2 PM at the CMHO office, Korea.",
+      "officialUrl": "https://korea.gov.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s37750ca3559e5b8e1f44210283368fc16/uploads/2026/12/17986150221846.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/chief-medical-and-health-officer-korea-recruitment-2026-gynaecologist-3095165",
+      "addedOn": "2026-12-31",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 70,
+        "ageOn": "2027-01-01"
+      }
+    },
+    {
+      "id": "aiims-jodhpur-prs1-medical-ncd-screening-2027-01-07",
+      "title": "Project Research Scientist-I (Medical), ICMR youth NCD screening economic evaluation – 1 post",
+      "org": "AIIMS Jodhpur (Dept. of Community Medicine & Family Medicine)",
+      "category": "other",
+      "location": "Jodhpur, Rajasthan",
+      "state": "Rajasthan",
+      "posts": 1,
+      "salary": "₹67,000 + 20% HRA (₹80,400)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-07",
+      "eventDate": "2027-01-12",
+      "eligibility": "after-internship",
+      "eligibilityNote": "As reported by the aggregator from a notice dated 29 Dec 2026 (the AIIMS Jodhpur PDF could not be opened from the cloud): ICMR project on diabetes and hypertension screening of youth in Rajasthan, six months, extendable. MBBS/MVSc/BDS; MPH and NCD project experience desirable; age up to 35 as on 7 Jan 2027. Apply by email by 7 Jan 2027; online interview 12 Jan 2027.",
+      "officialUrl": "https://aiimsjodhpur.edu.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-i-medical-recruitment-2026-3095081",
+      "addedOn": "2026-12-31",
+      "verified": false,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2027-01-07"
+      }
+    },
+    {
       "id": "renova-nigl-hyderabad-dmo-jan-2027",
       "title": "Duty Medical Officer – 1 post",
       "org": "Renova NIGL Hospital, Banjara Hills",
@@ -8766,6 +8862,35 @@
       "requirements": {
         "internshipBy": "eventDate",
         "registration": "any"
+      }
+    },
+    {
+      "id": "bmc-peripheral-hospitals-house-officer-2027-01-08",
+      "title": "House Officer (RMO tenure post), 16 peripheral & 5 special hospitals – apply offline",
+      "org": "Brihanmumbai Municipal Corporation (Peripheral Hospitals, K. B. Bhabha Hospital, Bandra)",
+      "category": "jr",
+      "location": "Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "posts": null,
+      "salary": "₹83,826/month (House Officer, total)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-08",
+      "eventDate": "2027-01-29",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice CMS & HOD/SHCS/10654 dated 28 Dec 2026; tenure post till 31 Jul 2027 (the same notice also has Registrar posts, which need PG). Minimum qualification MBBS with valid Maharashtra Medical Council registration; internship completion and MBBS attempt certificates required. Age limit 33 years as on 1 Feb 2027 (born after 1 Feb 1994), 38 for backward class candidates. Buy the form (₹507 cash) and submit it in person at the CMS & HOD (SHCS) office, K. B. Bhabha Hospital, Bandra (W), 1–8 Jan 2027 (weekdays only); no postal applications. Selection list 28 Jan, counselling 29 Jan 2027 at 11 AM with originals and a ₹10,000 DD deposit. Number of posts not fixed.",
+      "officialUrl": "https://www.mcgm.gov.in",
+      "noticePdf": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/16%20Peripheral%20%26%2005%20Special%20Hospital%20RMO%20Advt.No.%20CMS%20%26%20HOD%20SHCS%2010654%20%20Dt.28.12.2026.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/bmc-recruitment-2026-registrar-house-officer-3095214",
+      "addedOn": "2026-12-31",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "councils": [
+          "Maharashtra Medical Council"
+        ],
+        "maxAge": 32,
+        "ageOn": "2027-02-01",
+        "ageRelax": true
       }
     },
     {
@@ -8926,6 +9051,31 @@
       }
     },
     {
+      "id": "aiims-delhi-prs1-medical-radonc-cervix-2027-01-13",
+      "title": "Project Research Scientist-I (Medical), ICMR cervical cancer IG-IMRT trial, Radiation Oncology – 1 post",
+      "org": "AIIMS New Delhi (Dept. of Radiation Oncology)",
+      "category": "other",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "posts": 1,
+      "salary": "₹67,000 + HRA",
+      "mode": "Apply online",
+      "lastDate": "2027-01-13",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Vacancy notice dated 30 Dec 2026, ICMR project I-2044 (PI Dr Surendra Kumar Saini); contractual, co-terminus with the project. Qualification as per ICMR guidelines; clinical trial or public health experience desirable. Upper age 35 on the last date, relaxation as per GoI/ICMR rules. Both the Google Form and an email (CV, photo, degree, marksheet) to drsuren.clinonco@aiims.edu are required by 13 Jan 2027, 5 PM; shortlisted candidates will be told the interview date.",
+      "officialUrl": "https://www.aiims.edu",
+      "noticePdf": "https://www.aiims.edu/images/pdf/recruitment/advertisement/RADIATION%20-29-12-26.pdf",
+      "sourceUrl": "https://meditechnika.org/aiims-new-delhi-project-research-scientist-medical-2027/",
+      "addedOn": "2026-12-31",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35,
+        "ageOn": "2027-01-13",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "mcd-mata-gujri-jr-walkin-2027-01-14",
       "title": "Junior Resident (MBBS, 6 months) – 10 posts, walk-in",
       "org": "Mata Gujri Hospital, Tilak Nagar (Municipal Corporation of Delhi)",
@@ -9048,6 +9198,29 @@
       }
     },
     {
+      "id": "jipmer-prs1-medical-pharmacology-iren-2027-01-15",
+      "title": "Project Research Scientist-I (Medical), ICMR I-REN migraine trial, Pharmacology – 1 post",
+      "org": "JIPMER Puducherry (Dept. of Pharmacology)",
+      "category": "other",
+      "location": "Puducherry, Puducherry",
+      "state": "Puducherry",
+      "posts": 1,
+      "salary": "₹80,400/month consolidated (incl. HRA)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-15",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice JIP/Pharm/ICMR/Rect/2026/Dec dated 28 Dec 2026, ICMR-sanctioned I-REN study (remote electrical neuromodulation in chronic migraine); one year, extendable. MBBS/BVSc/BDS; fluency in English and Tamil required; research experience desirable. Age up to 35 as on the interview date. Send the application by speed/registered post to the PI by 15 Jan 2027; interview date to be intimated about a week ahead.",
+      "officialUrl": "https://jipmer.edu.in",
+      "noticePdf": "https://jipmer.edu.in/sites/default/files/2026-12/Recruitment%20to%20the%20Post%20of%20Project%20Research%20Scientist-I%20under%20the%20ICMR-Sanctioned%20I-REN%20Study,%20Department%20of%20Pharmacology,%20JIPMER.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/jipmer-project-research-scientist-i-medical-recruitment-2026-3095075",
+      "addedOn": "2026-12-31",
+      "verified": true,
+      "requirements": {
+        "maxAge": 35
+      }
+    },
+    {
       "id": "csir-neist-jorhat-part-time-doctor-walkin-2027-01-18",
       "title": "Part-time Doctor, Clinical Centre (contract) – 1 post, walk-in",
       "org": "CSIR-North East Institute of Science & Technology (CSIR-NEIST), Jorhat",
@@ -9073,6 +9246,32 @@
       }
     },
     {
+      "id": "cau-chf-pasighat-mo-walkin-2027-01-20",
+      "title": "Medical Officer (contract) – 1 post, walk-in",
+      "org": "College of Horticulture & Forestry, Pasighat (Central Agricultural University, Imphal)",
+      "category": "mo",
+      "location": "Pasighat, Arunachal Pradesh",
+      "state": "Arunachal Pradesh",
+      "posts": 1,
+      "salary": "₹50,000/month + conveyance",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-18",
+      "eventDate": "2027-01-20",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement CHF/CAU/Estt-5/05 dated 29 Dec 2026; temporary, 179 days. MBBS with NMC/State Medical Council registration; age not over 65; 3–4 years' experience desirable. Email the filled form and scanned documents to chfdeanpsg@gmail.com by 18 Jan 2027, then walk-in on 20 Jan 2027 at 11 AM, Dean's Conference Room, with originals including the internship completion certificate.",
+      "officialUrl": "https://www.cau.ac.in",
+      "noticePdf": "https://cau.ac.in/wp-content/uploads/2026/12/CHF_4988.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/chf-cau-medical-officer-recruitment-2026-3095186",
+      "addedOn": "2026-12-31",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 65,
+        "ageOn": "2027-01-20"
+      }
+    },
+    {
       "id": "aiims-bathinda-prs1-medical-ai-bone-tumour-2027-01-20",
       "title": "Project Research Scientist-I (Medical), ICMR AI bone-tumour project – 1 post",
       "org": "AIIMS Bathinda (Dept. of Radiodiagnosis)",
@@ -9095,6 +9294,32 @@
         "maxAge": 35,
         "ageOn": "2027-01-20",
         "ageRelax": true
+      }
+    },
+    {
+      "id": "cmoh-murshidabad-nhm-mo-mbbs-2027-01-22",
+      "title": "Medical Officer (MBBS), NHM / NUHM / Urban HWC – 26 posts, apply online",
+      "org": "Chief Medical Officer of Health & DH&FWS, Murshidabad",
+      "category": "mo",
+      "location": "Berhampore, West Bengal",
+      "state": "West Bengal",
+      "posts": 26,
+      "salary": "₹60,000/month",
+      "mode": "Apply online",
+      "lastDate": "2027-01-22",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notification HFW-45025(99)/906/2026-MSD-CMOH dated 29 Dec 2026, contractual under NHM till 31 Mar 2027 (extendable). 9 MO posts at upgraded BPHCs/PHCs, 7 at UPHCs (Berhampur, Domkal, Dhuliyan, Jiaganj, Jangipur) and 10 at Urban HWCs (Berhampur, Beldanga, Domkal, Jangipur, Kandi). MBBS with Medical Council registration, held by the date of the advertisement; maximum age 62 as on 1 Jan 2026. Selection: 80 marks from MBBS professional exam percentages plus interview. Apply online on wbhealth.gov.in (Online Recruitment): registration closes 20 Jan, final submission 22 Jan 2027 midnight; verification and interview dates will be posted on the website.",
+      "officialUrl": "https://www.wbhealth.gov.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17985469599214.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/cmoh-murshidabad-recruitment-2026-apply-online-for-131-pharmacist-medical-officer-and-more-posts-3095111",
+      "addedOn": "2026-12-31",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "2026-12-29",
+        "registration": "any",
+        "maxAge": 62,
+        "ageOn": "2026-01-01"
       }
     },
     {
@@ -9166,6 +9391,31 @@
       "verified": false,
       "requirements": {
         "registration": "any"
+      }
+    },
+    {
+      "id": "ohpc-ukhep-bariniput-mo-2027-01-31",
+      "title": "Medical Officer (contract), Project Hospital – 2 posts",
+      "org": "Odisha Hydro Power Corporation – Upper Kolab Hydro Electric Project",
+      "category": "mo",
+      "location": "Bariniput, Koraput, Odisha",
+      "state": "Odisha",
+      "posts": 2,
+      "salary": "₹85,000/month consolidated (incl. ₹20,000 place-based incentive)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-31",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advertisement no. 6312 dated 11 Dec 2026; contract for one year, extendable. MBBS with valid registration for medical practice; below 70 years as on 31 Dec 2026; experience preferred. Send bio-data, attested certificates and photo in an envelope marked 'Application for: The Post of Medical Officers' to the Unit Head, UKHEP, Bariniput, Koraput 764006, to reach by 31 Jan 2027. Quarters as per availability.",
+      "officialUrl": "https://www.ohpc.co.in",
+      "noticePdf": "https://www.ohpc.co.in/wp-content/uploads/2026/12/6312-dated-11.12.2026.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/ohpc-medical-officer-recruitment-2026-3095176",
+      "addedOn": "2026-12-31",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 69,
+        "ageOn": "2026-12-31"
       }
     },
     {
@@ -9688,5 +9938,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T07:26:39.218Z"
+  "updatedAt": "2026-12-31T01:41:32.587Z"
 }
