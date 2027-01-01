@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -8409,6 +8409,61 @@
       }
     },
     {
+      "id": "gtbh-delhi-jr-adhoc-2027-01-12",
+      "title": "Junior Resident (MBBS), ad hoc – 39 posts",
+      "org": "Guru Teg Bahadur Hospital (GTBH), Govt of NCT of Delhi",
+      "category": "jr",
+      "location": "Dilshad Garden, Delhi",
+      "state": "Delhi",
+      "posts": 39,
+      "salary": "₹56,100 + NPA + allowances (Level 10)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-05",
+      "eventDate": "2027-01-12",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Fill the Google form (https://forms.gle/2S5zA1ZPFb14u1Rd8) by 5 Jan 2027, 2:00 PM, then attend the interview on 12 Jan 2027 at 10:30 AM, Advance Skill Lab, Room 372, Administrative Block, with the signed form; fee ₹500 DD for UR/OBC. Internship must be completed on or after 12.01.2025; DMC registration (or proof of applying) needed at interview. Age on 12.01.2027: UR/EWS 30, OBC 33, SC/ST 35, PH 40. 44-day terms extendable up to one year; post count may vary.",
+      "officialUrl": "https://health.delhi.gov.in/vacancy",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgtb_37.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/gtbh-junior-resident-mbbs-recruitment-2026-3095677",
+      "addedOn": "2027-01-01",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "2025-01-12",
+        "registration": "any",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 30,
+        "ageOn": "2027-01-12",
+        "ageRelax": true
+      }
+    },
+    {
+      "id": "cmo-auraiya-nhm-mbbs-mo-2027-01-05",
+      "title": "MBBS Medical Officer (NHM contract: Telemedicine, NCD clinic, NUHM UPHC/UAAM) – 8 posts",
+      "org": "Office of the Chief Medical Officer, Auraiya (NHM Uttar Pradesh)",
+      "category": "mo",
+      "location": "Auraiya, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 8,
+      "salary": "₹1,00,000/month (Telemedicine, NCD); ₹80,000 + ₹20,000 (NUHM posts)",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-05",
+      "eventDate": "2027-01-08",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice of 30 Dec 2026 (Hindi): MBBS with State/GoI council registration; age up to 65 on 31.01.2027. Send the application with self-attested documents by registered post to the CMO office, Auraiya, by 5 Jan 2027, 5 PM; document verification 6 Jan; interview 8 Jan 2027, 10 AM, CMO office. Candidates may also attend the interview directly with the form and documents. Appointment valid for one financial year.",
+      "officialUrl": "https://auraiya.nic.in",
+      "noticePdf": "https://cdn.s3waas.gov.in/s3f718499c1c8cef6730f9fd03c8125cab/uploads/2026/12/17987068228536.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/cmo-auraiya-recruitment-2026-mbbs-doctor-3095719",
+      "addedOn": "2027-01-01",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 65,
+        "ageOn": "2027-01-31"
+      }
+    },
+    {
       "id": "sjri-bengaluru-prs1-medical-icmr-omnivec-2027-01-06",
       "title": "Project Research Scientist-I (Medical), ICMR OMNIVEC project – 1 post (MBBS + MPH/MD)",
       "org": "St. John's National Academy of Health Sciences (St. John's Research Institute)",
@@ -8776,6 +8831,31 @@
       }
     },
     {
+      "id": "nit-jamshedpur-mo-contract-walkin-2027-01-07",
+      "title": "Medical Officer (contract) – 2 posts, walk-in",
+      "org": "National Institute of Technology (NIT) Jamshedpur",
+      "category": "mo",
+      "location": "Jamshedpur, Jharkhand",
+      "state": "Jharkhand",
+      "posts": 2,
+      "salary": "₹1,00,000/month consolidated",
+      "mode": "Walk-in",
+      "lastDate": "2027-01-07",
+      "eventDate": "2027-01-07",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt NITJSR/ESS/ADVT/CD/2026/1974 (8 Dec 2026): MBBS registered in a State Medical Register or the IMR; internship (CRRI) certificate among required documents; age not above 50. PG (preferably MD Medicine) and experience desirable. 6-month contract, extendable by 6 months; no accommodation. Walk-in 10:30 AM, Board Room, Administrative Building, with filled application form and originals.",
+      "officialUrl": "https://www.nitjsr.ac.in",
+      "noticePdf": "https://nitjsr.ac.in/backend/uploads/recruitments/ac21e71b-5cce-47e8-9b05-6aa8e320ff47-Walk-In-Interview_for_Medical_Officer__On_Contract_.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/nit-jamshedpur-medical-officer-on-contract-recruitment-2026-3095590",
+      "addedOn": "2027-01-01",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "eventDate",
+        "registration": "any",
+        "maxAge": 50
+      }
+    },
+    {
       "id": "renova-nigl-hyderabad-dmo-jan-2027",
       "title": "Duty Medical Officer – 1 post",
       "org": "Renova NIGL Hospital, Banjara Hills",
@@ -8956,6 +9036,30 @@
       "requirements": {}
     },
     {
+      "id": "brd-gorakhpur-jr-trauma-2027-01-12",
+      "title": "Junior Resident, Trauma Centre – 10 posts",
+      "org": "BRD Medical College, Gorakhpur",
+      "category": "jr",
+      "location": "Gorakhpur, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "posts": 10,
+      "salary": "₹15,600–39,100 + Grade Pay ₹5,400",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-09",
+      "eventDate": "2027-01-12",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice of 30 Dec 2026 (Hindi): posts UR 4, OBC 3, SC 2, EWS 1. Send the application in the prescribed format with self-attested documents to the Principal's office by registered post or in person by 9 Jan 2027, 5 PM; interview 12 Jan 2027, 10 AM, Committee Room, with originals and biodata. Maximum age 45 (relaxation as per rules); emergency/trauma experience preferred. If posts stay vacant, selection continues every Tuesday.",
+      "officialUrl": "https://brdmc.ac.in/",
+      "noticePdf": "https://brdmc.ac.in/News_content/02410notice_12312026.pdf",
+      "sourceUrl": "https://brdmc.ac.in/",
+      "addedOn": "2027-01-01",
+      "verified": true,
+      "requirements": {
+        "maxAge": 45,
+        "ageRelax": true
+      }
+    },
+    {
       "id": "icmr-nirwh-mumbai-prs2-medical-clinical-research-2027-01-10",
       "title": "Project Research Scientist-II (Medical), Dept. of Clinical Research – 1 post (MBBS + 3 years or PG/PhD)",
       "org": "ICMR-National Institute for Research on Women's Health (NIRWH), Parel",
@@ -9026,6 +9130,30 @@
         "registration": "any",
         "maxAge": 30,
         "ageRelax": true
+      }
+    },
+    {
+      "id": "rmh-ratnagiri-medical-coordinator-mjpjay-2027-01-11",
+      "title": "Medical Coordinator (MJPJAY, contract) – 1 post",
+      "org": "Regional Mental Hospital, Ratnagiri (Health Services, Maharashtra)",
+      "category": "other",
+      "location": "Ratnagiri, Maharashtra",
+      "state": "Maharashtra",
+      "posts": 1,
+      "salary": "₹28,000/month honorarium",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-11",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice of 31 Dec 2026 (Marathi): MBBS/BAMS/BHMS/dental degree with registration and computer knowledge, under the Mahatma Jyotirao Phule Jan Arogya Yojana. Applications with biodata and self-attested certificates accepted 1–11 Jan 2027 till 3:00 PM; shortlisted candidates called for interview. Age 21–38; no reservation; local candidates preferred; temporary posts.",
+      "officialUrl": "https://ratnagiri.gov.in/",
+      "noticePdf": "https://cdn.s3waas.gov.in/s376dc611d6ebaafc66cc0879c71b5db5c/uploads/2026/12/17987177203418.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/regional-mental-hospital-ratnagiri-recruitment-2026-deo-3095695",
+      "addedOn": "2027-01-01",
+      "verified": true,
+      "requirements": {
+        "registration": "any",
+        "maxAge": 38
       }
     },
     {
@@ -9221,6 +9349,26 @@
       "requirements": {
         "maxAge": 35
       }
+    },
+    {
+      "id": "zp-latur-contract-mo-walkin-2027-01-15",
+      "title": "Contractual Medical Officer, PHCs – walk-in on the 1st and 15th of each month",
+      "org": "Zilla Parishad Latur, Health Department",
+      "category": "mo",
+      "location": "Latur, Maharashtra",
+      "state": "Maharashtra",
+      "posts": null,
+      "mode": "Walk-in",
+      "lastDate": "2027-01-15",
+      "eventDate": "2027-01-15",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Notice forwarded 29 Dec 2026 (Marathi, scanned): contract MO posts at PHCs on a consolidated honorarium, for MBBS and BAMS holders. Walk-in interviews at the Health Department, ZP Latur, from 1 Jan 2027 and then on the 1st and 15th of each month for six months while PHC posts stay vacant (next working day if a holiday). Bring originals and copies. Number of posts and pay not stated.",
+      "officialUrl": "https://zplatur.gov.in/",
+      "noticePdf": "https://cdnbbsr.s3waas.gov.in/s3b557b8d9acc4c2257c1e4a8766012ccc/uploads/2026/12/202612311010734773.pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/zilla-parishad-latur-medical-officer-recruitment-2026-3095568",
+      "addedOn": "2027-01-01",
+      "verified": true,
+      "requirements": {}
     },
     {
       "id": "csir-neist-jorhat-part-time-doctor-walkin-2027-01-18",
@@ -9940,5 +10088,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T08:12:30.818Z"
+  "updatedAt": "2027-01-01T01:50:51.408Z"
 }
