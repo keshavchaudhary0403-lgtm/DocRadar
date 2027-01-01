@@ -9619,6 +9619,25 @@
       }
     },
     {
+      "id": "dhfws-puducherry-gdmo-specialist-contract-2026-12-31",
+      "title": "General Duty Medical Officer (GDMO) & Specialists, contract – notice of 31 Dec 2026, dates to be confirmed",
+      "org": "Directorate of Health & Family Welfare Services (DHFWS), Government of Puducherry",
+      "category": "mo",
+      "location": "Puducherry, Puducherry",
+      "state": "Puducherry",
+      "posts": null,
+      "salary": null,
+      "lastDate": null,
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "The department's website lists \"Filling up of the post of Specialists and GDMOs on contract basis\", dated 31-12-2026, but the PDF linked there gives a \"Page Not Found\" error (checked 1 Jan 2027). Post count, pay, qualification, last date and how to apply could not be read: check the official page or ask the department.",
+      "officialUrl": "https://health.py.gov.in/dhfws-filling-post-specialists-and-gdmos-contract-basis",
+      "sourceUrl": "https://health.py.gov.in/",
+      "addedOn": "2027-01-01",
+      "verified": false,
+      "requirements": {}
+    },
+    {
       "id": "gmc-jagdalpur-jr-demonstrator-monthly-walkin-rolling-2026",
       "title": "Junior Resident / Demonstrator / Tutor (contract) – monthly walk-in",
       "org": "Late Baliram Kashyap Memorial Government Medical College, Dimrapal, Jagdalpur",
@@ -10088,5 +10107,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T01:50:51.408Z"
+  "updatedAt": "2027-01-01T06:41:14.596Z"
 }
