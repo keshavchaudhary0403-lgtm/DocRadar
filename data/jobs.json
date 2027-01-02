@@ -8506,15 +8506,42 @@
       "lastDate": "2027-01-05",
       "eventDate": "2027-01-12",
       "eligibility": "after-internship",
-      "eligibilityNote": "Per aggregator (official PDF could not be opened): MBBS with internship completed; max age 30 on 31 Dec 2026. Applications must reach the Office of the Medical Superintendent-cum-Jt. Principal Medical Officer (Room 24), GMSH-16 by 5:00 pm on 5 Jan 2027. Provisional eligible list 8 Jan; selection by academic merit, appear with original documents at 11:00 am on 12 Jan 2027. MD/MS holders and those who have already done two house jobs are not eligible.",
+      "eligibilityNote": "MBBS with internship completed; permanent medical council registration, internship completion and attempt certificates to be attached; age not more than 30 on 31 Dec 2026. Applications must reach the Office of the Medical Superintendent-cum-Jt. Principal Medical Officer (Room 24), GMSH-16 by 5:00 pm on 5 Jan 2027. Provisional eligible list 8 Jan; selection by academic merit, appear with original documents at 11:00 am on 12 Jan 2027 (Conference Room, 3rd floor, New Administrative Block). MD/MS candidates and those who have already done two house jobs are not eligible. 22 General, 9 OBC, 5 SC, 1 PwD; unfilled reserved posts go to General.",
       "officialUrl": "https://www.nrhmchd.gov.in",
+      "noticePdf": "https://nrhmchd.gov.in/cadmin/uploads/filemanagers/1798787328.pdf",
       "sourceUrl": "https://www.freejobalert.com/articles/gmsh-16-house-surgeon-recruitment-2026-3095797",
       "addedOn": "2027-01-02",
-      "verified": false,
+      "verified": true,
       "requirements": {
         "internshipBy": "lastDate",
+        "registration": "permanent",
         "maxAge": 30,
         "ageOn": "2026-12-31"
+      }
+    },
+    {
+      "id": "gmers-valsad-tutor-jr-forensic-paediatrics-walkin-2027-01-05",
+      "title": "Tutor / Junior Resident (Forensic Medicine 1, Paediatrics 1) – 2 posts, walk-in",
+      "org": "GMERS Medical College & Hospital, Valsad",
+      "category": "jr",
+      "location": "Valsad, Gujarat",
+      "state": "Gujarat",
+      "posts": 2,
+      "salary": null,
+      "mode": "Walk-in",
+      "lastDate": "2027-01-05",
+      "eventDate": "2027-01-05",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Walk-in Tuesday 05.01.2027 for SR/JR/Tutor posts; 2 are Tutor/JR posts, the rest are Senior Resident. The Forensic Medicine post is against a Senior Resident vacancy, so the Tutor/JR is relieved if a Senior Resident is selected. Submit the filled form (downloadable from gmersmcvalsad.com) at the college office 10:30 AM–12 noon; interview 12:30 PM. Bring original documents. GMC registration certificate is mandatory.",
+      "officialUrl": "https://www.gmersmcvalsad.com/",
+      "noticePdf": "https://www.gmersmcvalsad.com/UploadedDocs/News/5-1-27.pdf",
+      "sourceUrl": "https://www.gmersmcvalsad.com/",
+      "addedOn": "2027-01-02",
+      "verified": true,
+      "requirements": {
+        "councils": [
+          "Gujarat Medical Council"
+        ]
       }
     },
     {
@@ -10188,5 +10215,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T01:52:49.798Z"
+  "updatedAt": "2027-01-02T07:27:19.050Z"
 }
