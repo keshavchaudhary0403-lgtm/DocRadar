@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "jobs": [
     {
       "id": "asacs-mo-art-ost-dmch-diphu-walkin-2026-11-13",
@@ -8305,6 +8305,36 @@
       }
     },
     {
+      "id": "bsah-delhi-jr-mbbs-adhoc-2027-01-04",
+      "title": "Junior Resident (MBBS), ad hoc – 15 posts",
+      "org": "Dr. Baba Saheb Ambedkar Hospital & Medical College (Dr. BSAH), Govt of NCT of Delhi",
+      "category": "jr",
+      "location": "Rohini, Delhi",
+      "state": "Delhi",
+      "posts": 15,
+      "salary": "As per 7th CPC, as adopted by GNCT of Delhi",
+      "mode": "Apply online",
+      "lastDate": "2027-01-04",
+      "eventDate": "2027-01-05",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Fill the Google form (https://forms.gle/HYvJcY4EzJNr3uBp8) by 12:00 noon on 4 Jan 2027, then report 9:00–10:30 AM at the Medical Director's office, Dr BSA Hospital, Sector 6, Rohini: 5 Jan 2027 for names A–M, 6 Jan 2027 for N–Z. Internship must be completed between 04.01.2026 and 04.01.2027 (FMGs: passed in the same window); age up to 30 (General) on the closing date, relaxed for SC/ST/OBC; Delhi Medical Council registration needed (applicants with a DMC acknowledgement may be interviewed). Those who have already done one year of JR in a govt institution are not eligible. 89-day terms extendable up to one year; bring the auto-generated email printout, photo, ID and original documents.",
+      "officialUrl": "https://health.delhi.gov.in/vacancy",
+      "noticePdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wbsha.pdf",
+      "sourceUrl": "https://health.delhi.gov.in/vacancy",
+      "addedOn": "2027-01-02",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "2027-01-04",
+        "registration": "any",
+        "councils": [
+          "Delhi Medical Council"
+        ],
+        "maxAge": 30,
+        "ageOn": "2027-01-04",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "cmho-bijapur-dmf-mo-walkin-2027-01-05",
       "title": "Medical Officer (DMF, contract) – 2 posts, walk-in",
       "org": "Chief Medical & Health Officer, Bijapur",
@@ -8461,6 +8491,30 @@
         "registration": "any",
         "maxAge": 65,
         "ageOn": "2027-01-31"
+      }
+    },
+    {
+      "id": "gmsh16-chandigarh-house-surgeon-2027-01-05",
+      "title": "House Surgeon (6 months, Jan–Jun 2027 session) – 37 posts",
+      "org": "Government Multi Specialty Hospital (GMSH), Sector 16, Chandigarh",
+      "category": "jr",
+      "location": "Chandigarh, Chandigarh",
+      "state": "Chandigarh",
+      "posts": 37,
+      "salary": "₹72,072/month fixed stipend",
+      "mode": "Apply offline",
+      "lastDate": "2027-01-05",
+      "eventDate": "2027-01-12",
+      "eligibility": "after-internship",
+      "eligibilityNote": "Per aggregator (official PDF could not be opened): MBBS with internship completed; max age 30 on 31 Dec 2026. Applications must reach the Office of the Medical Superintendent-cum-Jt. Principal Medical Officer (Room 24), GMSH-16 by 5:00 pm on 5 Jan 2027. Provisional eligible list 8 Jan; selection by academic merit, appear with original documents at 11:00 am on 12 Jan 2027. MD/MS holders and those who have already done two house jobs are not eligible.",
+      "officialUrl": "https://www.nrhmchd.gov.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/gmsh-16-house-surgeon-recruitment-2026-3095797",
+      "addedOn": "2027-01-02",
+      "verified": false,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "maxAge": 30,
+        "ageOn": "2026-12-31"
       }
     },
     {
@@ -9544,6 +9598,33 @@
       }
     },
     {
+      "id": "aiims-bilaspur-hp-abto-2027-01-29",
+      "title": "Assistant Blood Transfusion Officer (Group A, regular) – 1 post",
+      "org": "AIIMS Bilaspur (Himachal Pradesh)",
+      "category": "mo",
+      "location": "Bilaspur, Himachal Pradesh",
+      "state": "Himachal Pradesh",
+      "posts": 1,
+      "salary": "Level-10 (7th CPC)",
+      "mode": "Apply online",
+      "lastDate": "2027-01-29",
+      "eventDate": null,
+      "eligibility": "after-internship",
+      "eligibilityNote": "Advt AIIMBL-B/70/2026. Regular Group A non-faculty post (UR). Recognised MBBS, State Medical Council registration and 2 years' blood bank experience after registration as a medical graduate. Google Form by 5:00 pm on 29 Jan 2027, then the hard copy must reach AIIMS Bilaspur by 5:00 pm on 8 Feb 2027. Fee ₹3,540 (SC/ST/PwBD exempt) by NEFT. Selection by screening test (if needed) and interview.",
+      "officialUrl": "https://aiimsbilaspur.edu.in",
+      "noticePdf": "https://aiimsbilaspur.edu.in/sites/default/files/2026-12/Advt.%20ABTO%20Dec%202026(1).pdf",
+      "sourceUrl": "https://www.freejobalert.com/articles/aiims-bilaspur-assistant-blood-transfusion-officer-recruitment-2026-3094156",
+      "addedOn": "2027-01-02",
+      "verified": true,
+      "requirements": {
+        "internshipBy": "lastDate",
+        "registration": "any",
+        "maxAge": 30,
+        "ageOn": "2027-02-08",
+        "ageRelax": true
+      }
+    },
+    {
       "id": "ohpc-ukhep-bariniput-mo-2027-01-31",
       "title": "Medical Officer (contract), Project Hospital – 2 posts",
       "org": "Odisha Hydro Power Corporation – Upper Kolab Hydro Electric Project",
@@ -10107,5 +10188,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T06:41:14.596Z"
+  "updatedAt": "2027-01-02T01:52:49.798Z"
 }
